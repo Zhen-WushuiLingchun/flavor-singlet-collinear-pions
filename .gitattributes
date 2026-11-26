@@ -8,3 +8,5 @@ lean-toolchain -text
 /lean/double-soft-manifest.json whitespace=cr-at-eol
 /cas/general_soft/frozen_witnesses/sympy-result.json whitespace=cr-at-eol
 /cas/general_soft/frozen_witnesses/wolfram-result.txt -text whitespace=cr-at-eol
+/docs/contracts/*.lean.txt -text whitespace=cr-at-eol
+/docs/paper-lean-cas.csv -text whitespace=cr-at-eol
