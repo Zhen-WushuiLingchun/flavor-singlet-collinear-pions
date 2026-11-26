@@ -1,0 +1,86 @@
+-- Eight scalar interface signatures, extracted from YMEYM.V118TrustedContracts.
+-- Source SHA-256: ac53cf0d837f21ef56aa8077cdb0b5d729968e16839b4873f2a3a9e67cbc2e00
+-- The original source supplies surrounding namespaces, universes and imports.
+
+theorem t1_disk_source {K : Type u} [Field K] [CharZero K] {V : Type v}
+    [AddCommGroup V] [Module K V]
+    (B : LinearMap.BilinForm K V) (n : ℕ) (hn : 6 ≤ n) (hpar : n % 2 = 0)
+    (k : ℕ → V) (P : V) (hsymm : ∀ x y, B x y = B y x)
+    (hnull : ∀ i, 1 ≤ i → i ≤ n - 2 → B (k i) (k i) = 0)
+    (hP : B P P = 0)
+    (hcons : (∑ i ∈ Finset.Icc 1 (n - 2), k i) + P = 0)
+    (hreg : DiskSource.RegularChannels B k P n) :
+    DiskSource.diskSource B k P n
+      (DiskActualPeriodSpecialization.actualPeriod K n (DiskSource.mandelstam B k P n)) =
+    ChiralAction.treeSum B P ((List.range (n - 2)).map fun i => k (i + 1))
+
+theorem qtds_finite_source {K : Type u} [Field K] [CharZero K]
+    {q : Type v} [Fintype q] [DecidableEq q]
+    {g : Matrix q q K} (hg : g.IsSymm) {im : K} (him : im ^ 2 = -1)
+    (w : List (q → K)) (h4 : 4 ≤ w.length) (heven : w.length % 2 = 0)
+    (hmass : ∀ x ∈ w, Matrix.toBilin' g x x = 0)
+    (hprop : ∀ j : ℕ, ∀ z : List (q → K), z <:+: w.rotate j →
+      3 ≤ z.length → z.length % 2 = 1 → prop (Matrix.toBilin' g) z ≠ 0)
+    (s : ℕ) (hs : s < 2) :
+    (∀ s' : ℕ, s' < 2 → ChiralAction.treeSum (Matrix.toBilin' g) (-w.sum) w =
+      quarticSourceTreeSum (Matrix.toBilin' g) (-w.sum)
+        (fun x => (QTDSQuarticAction238.quarticCurrents g im x).1)
+        (fun x => (QTDSQuarticAction238.quarticCurrents g im x).2) s' w) ∧
+    (1 / 48 : K) * ((List.range w.length).map fun j =>
+      cayleyUpperRoot g im (-w.sum) s w j + cayleyLowerRoot g im (-w.sum) s w j).sum =
+      ChiralAction.treeSum (Matrix.toBilin' g) (-w.sum) w ∧
+    (1 / 24 : K) * ((List.range w.length).map fun j =>
+      quarticRoot g im (-w.sum) (fun x => (QTDSQuarticAction238.quarticCurrents g im x).1)
+        (fun x => (QTDSQuarticAction238.quarticCurrents g im x).2) s w j).sum =
+      quarticSourceTreeSum (Matrix.toBilin' g) (-w.sum)
+        (fun x => (QTDSQuarticAction238.quarticCurrents g im x).1)
+        (fun x => (QTDSQuarticAction238.quarticCurrents g im x).2) s w
+
+theorem worldsheet_BG_polynomial (m : ℕ) (Q : Equiv.Perm (CommonPoint m)) (w : Fin 3) :
+    actualBGDifference w Q = 0
+
+theorem worldsheet_BG_regular (m : ℕ) (s : CommonParameter m)
+    (Q : Equiv.Perm (CommonPoint m)) (w : Fin 3)
+    (htotal : (∑ ab : CommonPair m, s ab) = 0)
+    (hD : eval s (commonDenominator m) ≠ 0) :
+    actualCoefficient w s Q = rawBGCoefficient s Q w
+
+theorem worldsheet_Peano (m : ℕ) (s : CommonParameter m)
+    (Q : Equiv.Perm (CommonPoint m))
+    (htotal : (∑ ab : CommonPair m, s ab) = 0)
+    (hD : eval s (commonDenominator m) ≠ 0) (hcone : s ∈ convergenceCone m) :
+    HasRightCoefficients2 (fun a : ℝ => (a : ℂ)^m * actualPeriod ((a : ℂ) • s) Q)
+      (rawBGCoefficient s Q 0) 0 (rawBGCoefficient s Q 2)
+
+theorem klt_half_endpoint {V : Type u} [AddCommGroup V] [Module ℂ V]
+    {m : ℕ} (hm : 0 < m) (B : LinearMap.BilinForm ℂ V)
+    (hB : ∀ x y, B x y = B y x) (hard : ℕ → V) (P : V)
+    (hHard : ∀ i, 1 ≤ i → i ≤ m+1 → B (hard i) (hard i) = 0)
+    (hP : B P P = 0) (hconservation : (∑ i ∈ Finset.Icc 1 (m+1), hard i) + P = 0)
+    (β δ : List ℕ) (hβ : β ∈ columns (m+3)) (hδ : δ ∈ columns (m+3)) :
+    4 * eval (fun ab : FreePair m => endpointParameter B hard P ab.val)
+      (continuedPolynomial m β δ) =
+    riemannZeta 2 * DiskActualPeriodSpecialization.actualPeriod ℂ (m+3)
+      (DiskSource.mandelstam B hard P (m+3)) β δ
+
+theorem klt_full_endpoint {V : Type u} [AddCommGroup V] [Module ℂ V]
+    {m : ℕ} (hm : 0 < m) (B : LinearMap.BilinForm ℂ V)
+    (hB : ∀ x y, B x y = B y x) (hard : ℕ → V) (P : V)
+    (hHard : ∀ i, 1 ≤ i → i ≤ m+1 → B (hard i) (hard i) = 0)
+    (hP : B P P = 0) (hconservation : (∑ i ∈ Finset.Icc 1 (m+1), hard i) + P = 0)
+    (β δ : List ℕ) (hβ : β ∈ columns (m+3)) (hδ : δ ∈ columns (m+3)) :
+    eval (fun ab : FreePair m => ((2:ℂ) • endpointParameter B hard P) ab.val)
+      (continuedPolynomial m β δ) =
+    riemannZeta 2 * DiskActualPeriodSpecialization.actualPeriod ℂ (m+3)
+      (DiskSource.mandelstam B hard P (m+3)) β δ
+
+theorem klt_alpha_dictionary {V : Type u} [AddCommGroup V] [Module ℂ V]
+    {m : ℕ} (hm : 0 < m) (B : LinearMap.BilinForm ℂ V)
+    (hB : ∀ x y, B x y = B y x) (hard : ℕ → V) (P : V)
+    (hHard : ∀ i, 1 ≤ i → i ≤ m+1 → B (hard i) (hard i) = 0)
+    (hP : B P P = 0) (hconservation : (∑ i ∈ Finset.Icc 1 (m+1), hard i) + P = 0)
+    (β δ : List ℕ) (hβ : β ∈ columns (m+3)) (hδ : δ ∈ columns (m+3)) (lambda : ℂ) :
+    (2*lambda)^2 * eval (fun ab : FreePair m => endpointParameter B hard P ab.val)
+      (continuedPolynomial m β δ) =
+    lambda^2 * (riemannZeta 2 * DiskActualPeriodSpecialization.actualPeriod ℂ (m+3)
+      (DiskSource.mandelstam B hard P (m+3)) β δ)
