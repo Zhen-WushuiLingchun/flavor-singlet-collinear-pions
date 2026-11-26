@@ -1,0 +1,61 @@
+"""Verify the pinned source bytes and build the main Lean library with Lake."""
+
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+
+
+HERE = Path(__file__).resolve().parent
+LEAN = "470d5ce1400764999581fd26d5d72b00d990b0f4"
+MATHLIB = "c55e6e786f49471c72fbddbec5415808896aec1e"
+TARGET = "FlavorSingletCollinearPions"
+
+
+def read(path):
+    return json.loads((HERE / path).read_bytes())
+
+
+def verify_sources():
+    scalar = read("source-manifest.json")
+    split = scalar["derived_contract_module"]
+    pinned = {row["path"]: row["sha256"] for row in scalar["historical_modules"]}
+    pinned[split["path"]] = split["selected_module_sha256"]
+    facade = scalar["facade"]
+    if (HERE / "dr-source-manifest.json").is_file():
+        dr = read("dr-source-manifest.json")
+        facade = dr["facade"]
+        for row in dr["project_modules_in_topological_order"]:
+            path = row["path"]
+            if path in pinned and pinned[path] != row["sha256"]:
+                raise ValueError(f"Conflicting source pins for {path}")
+            pinned[path] = row["sha256"]
+    pinned[facade["path"]] = facade["sha256"]
+    for path, expected in pinned.items():
+        if sha256((HERE / path).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Source SHA-256 mismatch at {path}")
+    return len(pinned)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-only", action="store_true", help="Verify source bytes and pins without starting Lake")
+    args = parser.parse_args()
+    manifest = read("lake-manifest.json")
+    mathlib = next(row for row in manifest["packages"] if row["name"] == "mathlib")
+    if mathlib["rev"] != MATHLIB:
+        raise ValueError("The Mathlib pin differs from the manuscript project")
+    if (HERE / "lean-toolchain").read_text(encoding="utf-8").strip() != "leanprover/lean4:v4.35.0-rc3":
+        raise ValueError("Lean toolchain pin differs from the manuscript project")
+    print(f"Verified {verify_sources()} Lean source files", flush=True)
+    if args.verify_only:
+        return
+    version = subprocess.check_output(["lean", "--version"], cwd=HERE, text=True).strip()
+    if LEAN not in version:
+        raise ValueError(f"Unexpected Lean compiler: {version}")
+    subprocess.run(["lake", "build", TARGET], cwd=HERE, check=True)
+
+
+if __name__ == "__main__":
+    main()

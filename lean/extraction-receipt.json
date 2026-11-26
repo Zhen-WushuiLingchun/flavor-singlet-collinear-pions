@@ -1,0 +1,563 @@
+{
+  "audited_raw_type_packets_sha256": {
+    "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley": "358356f8289eeb8b157969e07d522044120f8db4c626ff5c7fcae35ba406c3b1",
+    "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley": "41aed6cc0efc62b606922ac22fc61c4525fa7c9f5b48b811bc4ffd6adf6d07e1"
+  },
+  "cold_build": "NOT_RUN",
+  "dr_statement_comparison": {
+    "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley": {
+      "binder_order_and_implicitness_unchanged": true,
+      "full_kernel_type_ast_byte_equivalent": true,
+      "generated_binder_label_mappings": [],
+      "generated_binder_label_occurrences_from_moved_file": 0,
+      "historical_telescope_entries": 13,
+      "intentional_fully_qualified_renames_only": [],
+      "kernel_type_ast_sha256": "57803605165b3d87112f21fbf5cc29b07ddd0c40a93bee25952e8842e8d8a274",
+      "transitive_definitions_with_bodies": 46,
+      "transitive_project_statement_nodes": 64
+    },
+    "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley": {
+      "binder_order_and_implicitness_unchanged": true,
+      "full_kernel_type_ast_byte_equivalent": true,
+      "generated_binder_label_mappings": [
+        [
+          "else._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.100",
+          "else._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.100"
+        ],
+        [
+          "else._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.105",
+          "else._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.105"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.48",
+          "h._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.48"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.50",
+          "h._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.50"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.102",
+          "h._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.102"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.107",
+          "h._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.107"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.109",
+          "h._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.109"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.111",
+          "h._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.111"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.113",
+          "h._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.113"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx._hyg.47",
+          "h._@.YMEYM.DRFrame.2513602972._hygCtx._hyg.47"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.50",
+          "h._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.50"
+        ],
+        [
+          "h._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.52",
+          "h._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.52"
+        ],
+        [
+          "i._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.36",
+          "i._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.36"
+        ],
+        [
+          "inst._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.4",
+          "inst._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.4"
+        ],
+        [
+          "inst._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.4",
+          "inst._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.4"
+        ],
+        [
+          "inst._@.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx._hyg.4",
+          "inst._@.YMEYM.DRFrame.2513602972._hygCtx._hyg.4"
+        ],
+        [
+          "inst._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.4",
+          "inst._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.4"
+        ],
+        [
+          "j._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.38",
+          "j._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.38"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.38",
+          "val._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.38"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.47",
+          "val._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.47"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.49",
+          "val._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.49"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.101",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.101"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.103",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.103"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.104",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.104"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.106",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.106"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.108",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.108"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.110",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.110"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.112",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.112"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.86",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.86"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.87",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.87"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.98",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.98"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.99",
+          "val._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.99"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx._hyg.46",
+          "val._@.YMEYM.DRFrame.2513602972._hygCtx._hyg.46"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.49",
+          "val._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.49"
+        ],
+        [
+          "val._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.51",
+          "val._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.51"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx.17.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.29",
+          "x._@.YMEYM.DRFrame.1347160930._hygCtx.17.YMEYM.DRFrame.1347160930._hygCtx._hyg.29"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.17",
+          "x._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.17"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.1347160930._hygCtx._hyg.44",
+          "x._@.YMEYM.DRFrame.1347160930._hygCtx._hyg.44"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.95",
+          "x._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.95"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.1629283504._hygCtx._hyg.96",
+          "x._@.YMEYM.DRFrame.1629283504._hygCtx._hyg.96"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx.20.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx._hyg.32",
+          "x._@.YMEYM.DRFrame.2513602972._hygCtx.20.YMEYM.DRFrame.2513602972._hygCtx._hyg.32"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx._hyg.20",
+          "x._@.YMEYM.DRFrame.2513602972._hygCtx._hyg.20"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.2513602972._hygCtx._hyg.43",
+          "x._@.YMEYM.DRFrame.2513602972._hygCtx._hyg.43"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx.20.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.32",
+          "x._@.YMEYM.DRFrame.2619604494._hygCtx.20.YMEYM.DRFrame.2619604494._hygCtx._hyg.32"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.20",
+          "x._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.20"
+        ],
+        [
+          "x._@.YMEYM.H2DiskDRFrame20261018.2619604494._hygCtx._hyg.46",
+          "x._@.YMEYM.DRFrame.2619604494._hygCtx._hyg.46"
+        ]
+      ],
+      "generated_binder_label_occurrences_from_moved_file": 92,
+      "historical_telescope_entries": 20,
+      "intentional_fully_qualified_renames_only": [
+        [
+          "YMEYM.H2DiskDR20261018.DRIndex",
+          "YMEYM.DRFrame.DRIndex"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.anchor",
+          "YMEYM.DRFrame.anchor"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.anchor.match_1",
+          "YMEYM.DRFrame.anchor.match_1"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.copy",
+          "YMEYM.DRFrame.copy"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.copy.match_1",
+          "YMEYM.DRFrame.copy.match_1"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.drMetric",
+          "YMEYM.DRFrame.drMetric"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.drMetric._sparseCasesOn_1",
+          "YMEYM.DRFrame.drMetric._sparseCasesOn_1"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.drMetric._sparseCasesOn_2",
+          "YMEYM.DRFrame.drMetric._sparseCasesOn_2"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.drMetric.match_1",
+          "YMEYM.DRFrame.drMetric.match_1"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.phys",
+          "YMEYM.DRFrame.phys"
+        ],
+        [
+          "YMEYM.H2DiskDR20261018.phys.match_1",
+          "YMEYM.DRFrame.phys.match_1"
+        ]
+      ],
+      "kernel_type_ast_sha256": "9c575ff31ff284d07e751d3d44982db0c85a89f362810faaebf9e23fd97f77f5",
+      "transitive_definitions_with_bodies": 49,
+      "transitive_project_statement_nodes": 57
+    }
+  },
+  "interface_axioms": {
+    "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.klt_alpha_dictionary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.klt_full_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.klt_half_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.qtds_finite_source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.t1_disk_source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.worldsheet_BG_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.worldsheet_BG_regular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "YMEYM.V118TrustedContracts.worldsheet_Peano": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean_binary_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "official_comparator": "NOT_RUN",
+  "original_type_metadata_receipt_sha256": "50dece13944be7473ef0bc1bf1710a2926d1a9ef08697c47adb3fc3fede43a25",
+  "package_heads": {
+    "Cli": "843844fa601dd56767b1eb22b7ada5b64d5e567a",
+    "LeanSearchClient": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+    "Qq": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+    "aesop": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+    "batteries": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+    "importGraph": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+    "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+    "plausible": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+    "proofwidgets": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1"
+  },
+  "parity_adapter": "The package-specific relocation appears in hygienic Lean binder labels. Map only the old file module token within that generated segment. Direct theorem types are compared before any mapping. All native steps are the original successful run.",
+  "reused_historical_object_bytes": 964959528,
+  "reused_historical_objects": 646,
+  "run": "warm-002",
+  "scope": "scalar+DR",
+  "six_external_checkers": "NOT_RUN",
+  "source_manifest_sha256": {
+    "dr": "0147880fdda51effa6fcd717015aced9fadcea5517c5d9621e8b4c7af8a6e204",
+    "scalar": "49433c725187758e2e6c9ed3f81f2b59253099a63e083a9679b6b23b10e91cfb"
+  },
+  "status": "WARM_EXTRACTION_CHECK_PASS",
+  "steps": {
+    "CheckDRStatements": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 23.219919499999378,
+      "source_sha256": "e783899af9b45e696ca0f7934449ba82be36758b90c5a5e871a991c607123832"
+    },
+    "CheckInterfaces": {
+      "exit_code": 0,
+      "log_sha256": "d5d9b1213aaa87f00d449a9ea681944d872572a8d3dec8b5fe4955dbd8624f3e",
+      "seconds": 17.95470690000002,
+      "source_sha256": "14031f7b225d430535aae7b5496ef817886ede0d60da2d238d895c40c2b059f9"
+    },
+    "FlavorSingletCollinearPions": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "a369179601ec8ba18d7dba5ebd5d69ac3dacb1f6f922aca42088e8ade6943998",
+      "seconds": 16.85222900000008,
+      "source_sha256": "d10f3416f1cb26f5271edd3554d4a2845dbedff2f3ae394b61685a0efc11ec6f"
+    },
+    "YMEYM.ActualDiskSoftGermDefs20261016": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "eb6bb1d12ae6be92b68b8ecb7af6f4b0d8808fe3fcd9a024d1942bba70760635",
+      "seconds": 11.09953929999756,
+      "source_sha256": "db4a96954b96d96bf83b902da55526cb9531a491cd3f662dcfc38fa868378105"
+    },
+    "YMEYM.ActualVectorCutEdge": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "2f82beb261d9472a84246dd50ef7cb7ca57451bd6e5d370b8ba3999d13abeb09",
+      "seconds": 17.395799000001716,
+      "source_sha256": "43845fc7c8b4ed82ea7800936a42ad6daacb2ae3d7f99a21e9745cdbc57e1654"
+    },
+    "YMEYM.ActualVectorCutLocal": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "ace6653fffd6d7078d6554aeee50e1efbfd00b6ed2e282b407119f666046ea43",
+      "seconds": 16.875578900002438,
+      "source_sha256": "060dfaa3446a667483dd209feddbbde7a25e1785a47d0831d92d45e3cd5d5deb"
+    },
+    "YMEYM.ActualVectorCutSewing": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "c6383d52027055b126c05ddf1feb46fc358988667c0e6d6fadf2b631d57e93f5",
+      "seconds": 18.134232899999915,
+      "source_sha256": "d3fad53cae86d1b73d1b783825c61c142b13b7a94fcc5e7b05990d103368c4b4"
+    },
+    "YMEYM.ActualVectorCyclic283F4": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "2d72b55ea52b280fc94516ae220f08c4bd4d899185973e41462bbb6edba8f937",
+      "seconds": 17.099111399998947,
+      "source_sha256": "bce354fd3853650e0dba874c814e050fd3abed726c12b396e7ec4484fabad72c"
+    },
+    "YMEYM.ActualVectorCyclic283YM": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "3449f1154f68166393236f7956ac745fe0f9ddce8e2b1abed4aafaf3cff58f6b",
+      "seconds": 16.69590849999804,
+      "source_sha256": "89963485f85a800bc8d8f85d4ee2c7375784087d42a3bd22aabd5377180ddba2"
+    },
+    "YMEYM.ActualVectorNodeLinear": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "424f2d2375c702161ccfa20f68ae53a7aba7b6f88a222b9ba13e6941c742edcb",
+      "seconds": 16.92582020000191,
+      "source_sha256": "ced065b55d93f2d9b7d09b2364bd05c1692c86810e8ace06cf1c68bc3bd54d5e"
+    },
+    "YMEYM.DRActualRecursion20261018": {
+      "exit_code": 0,
+      "log_sha256": "063ccf881ac5012b22d0392e8f72e434fdb45b031bb583ab4b762b04298b77a9",
+      "output_sha256": "6a3f736f0463813a717d2a8a1d55a55f7aed11e6bdd8097d06a8daf6bf018f8e",
+      "seconds": 17.85152510000262,
+      "source_sha256": "bcffd50c96286d7c5d49cf984bee615b81c717bf588fcdf7a868aebed88af8a2"
+    },
+    "YMEYM.DRArbitraryAnchor20261018": {
+      "exit_code": 0,
+      "log_sha256": "3ae723fbf271b79a07213d07d82df3909b12214a1a8261f3b7b285e4f3ebb3c5",
+      "output_sha256": "8516549be393dafc8dc9bf4d043f80eeb89ffcc29f99cddf0acd3048966702c1",
+      "seconds": 18.212583299999096,
+      "source_sha256": "c728e2c1d1fe1836dd852e18abbb3449bf452168b69feb737cdd5d987ef0fc60"
+    },
+    "YMEYM.DRCayleyCoefficients20261018": {
+      "exit_code": 0,
+      "log_sha256": "79a4f785b46bcafcf13101c6d1e3fe0cec78c49c9366fb9dd58ea5a92c6528f2",
+      "output_sha256": "051f8eccf55ed7484e9d764e46e0c4e2ae487efb74dcfd0f7eee2ea681220af2",
+      "seconds": 17.292809200000193,
+      "source_sha256": "57345d425d154303a0c39d83e100edfeeb253bec609489b158464186d0c50ce3"
+    },
+    "YMEYM.DRCayleyCyclic20261018": {
+      "exit_code": 0,
+      "log_sha256": "8e6e3b55be162fff1a212d29ba7e33f63c2ddf3947ed345590369657f06c13b9",
+      "output_sha256": "27ba5dafadaa9b017fb96f797fb73c3f463151c189198870c541713b92e6ae3c",
+      "seconds": 16.836913899998763,
+      "source_sha256": "e73dc38b13a0d98c7f6a9e7387cbc517895455da0f9ce35b4095b8cfe829a44c"
+    },
+    "YMEYM.DRCoupledEquations20261018": {
+      "exit_code": 0,
+      "log_sha256": "0a3fed9cd289f8f9c6ab438bfa2b84e7c1c4404b8036a1a6502f286cca5c0b8f",
+      "output_sha256": "56572c949614c8f495cba260c319fdf12b9785bda45dea547cf51b8076c24d5f",
+      "seconds": 16.89134969999941,
+      "source_sha256": "0d30db6614ae5ce0376ea844b6ee2230853a2d600a54532149b5cbd9c4ab1330"
+    },
+    "YMEYM.DRCyclicAnchors20261018": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "45b71d31667a168776677d4879c816528b04952ba365be3dad3514c367fb1008",
+      "seconds": 17.075052699998196,
+      "source_sha256": "3e12b0b456d535302d3ed95b40be0b7fd6bc9a2257ecae596fe0c505a8fe5ec1"
+    },
+    "YMEYM.DRFrame": {
+      "exit_code": 0,
+      "log_sha256": "7cc7262a8c1b2caa296ed08b29b5d9f928fdf4ed80ef836559cc853993c7f13b",
+      "output_sha256": "c397ed4bca8f64a74f5135c7550660f2599d6cf20c75f342f3a343321595a661",
+      "seconds": 17.324160899999697,
+      "source_sha256": "ec74384177e3e04706c531b415e5d0b24c82d329721ed8d173006256fcb7fc93"
+    },
+    "YMEYM.DRFrameV10": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "5cb940dc5d55b4e3791745deb03a0fd2d1d6ad36e67ae387cd9cce832b7ff9ad",
+      "seconds": 17.259122299998126,
+      "source_sha256": "605ee8f0b0c944a7fa632a666f688dc76c3b5955f0a300d53b5bea6f4d0f21a2"
+    },
+    "YMEYM.DRIsotropicVertices20261018": {
+      "exit_code": 0,
+      "log_sha256": "7ce128262f386dd1ebced160d1561e3e4054290c4b24819790fe716a6ec74052",
+      "output_sha256": "476a118107d831dd8812bf427c4a64abeb6dc207a60711a9d803c5e2d325f6ec",
+      "seconds": 16.895483800002694,
+      "source_sha256": "40c2ab98f34a05b6ba5e4e449b4becf8cadedbb601ead8cccd59d654949dfe96"
+    },
+    "YMEYM.DRPureAmplitude20261018": {
+      "exit_code": 0,
+      "log_sha256": "df4c8af98b2795df32dd1a2bfa6801c8502663492b0f4deeb17badc0dec1ab88",
+      "output_sha256": "44ae7bca24b8b93a4ff5bf3e9a34b19cc034fcdf8aa1007d53107cd9f2145cf6",
+      "seconds": 17.061434700000973,
+      "source_sha256": "aa95884ccab802271f1179b18e8dc9cdc967e6dbae8151d364759b7ac54c0f94"
+    },
+    "YMEYM.DRPureV10Amplitude20261018": {
+      "exit_code": 0,
+      "log_sha256": "d25c664d5b1349d6df92488eb28228df2404e0d8ee634171a3a6754c835f9985",
+      "output_sha256": "afd4a54b6dbff279655de60e566c980a08c9383d8bba751606b5d65f76cdd3de",
+      "seconds": 17.875204799998755,
+      "source_sha256": "7f514dd4a75ce80b660dba7f9490f28911c84b14cf1cfa692ff072a5997d99b9"
+    },
+    "YMEYM.DRWardShifts20261018": {
+      "exit_code": 0,
+      "log_sha256": "243bae67199ad184ea82ccdbf235786b13c15152e60a749b649b7afe7533adf5",
+      "output_sha256": "f1a4f535288702fd40da130555443cb9b33ba116108578876355f565f39529a8",
+      "seconds": 17.29870800000208,
+      "source_sha256": "87d1b37449687ec0ec1b2b196b1c236def9908bc69546e24544bb0cea35a36b8"
+    },
+    "YMEYM.DRWordCoefficients20261018": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "9957923e7f40dd8a0ddbd6fa1db3fd5cb9b1a8345d1b077257fd97ec3017f1cc",
+      "seconds": 16.958409599999868,
+      "source_sha256": "85fdd47b0af282630e69a789ecb45e1d41bec4b0c16ce0f68aa4441466d7909e"
+    },
+    "YMEYM.TensorGenerators275": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "2cc72b3a5a3745432cd8761ebfe074cfdeb25561f6f099e6731bef6524e133b7",
+      "seconds": 17.772683099999995,
+      "source_sha256": "7d7dd7fc1a9c29e779c78e5608a863e699d2d011c58ed29f68e012a30a13cf83"
+    },
+    "YMEYM.TensorNaturality275": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "4c1b3b736f9d2a448a3b612fe9e1a1e6405609b9984ce705c5c5c777c4f65e8f",
+      "seconds": 17.27638549999756,
+      "source_sha256": "8dcac810be0b22a1e7984b262d7a3bb4179e4ddd5d68bba8178a3f78659b3e96"
+    },
+    "YMEYM.TensorSeeds275": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "e54a6a3492d9d2140435e59dd0eeb1f160b9fd6fae7d70eed9b7c4729f26f7ba",
+      "seconds": 16.507176600000093,
+      "source_sha256": "472f9d8ec62e42afca9fcda131916b07ca024ec2662877d10b73792cfa9af491"
+    },
+    "YMEYM.TensorSpecialization281Rel": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "2cce203ab333183398246ae32db34ac1a7867acd36246d1732c9807cdbe14347",
+      "seconds": 17.188513299999613,
+      "source_sha256": "c06b70a0342843f629a7e3bb293e4760ab3d0c07771295bf42371759b893834f"
+    },
+    "YMEYM.TensorSpecialization281Transfer": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "c1aa736ad0e8e7407b894edb8312bc836677c24f12b7e0696b36fc86d2be7051",
+      "seconds": 17.088530499997432,
+      "source_sha256": "a21d7df601a3ed9fe4509865f73fb8a5ec245fe0df2aea8e96d9870f2c865963"
+    },
+    "YMEYM.TensorWardYM282": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "cd7c775994e40c507cfd9a337fc9524fc4526dc3593acc7a37d777c8f1e9682a",
+      "seconds": 16.360180800002126,
+      "source_sha256": "002bfc658e7c653f835ffba9f48839d806b2057e2e1ccde1ded72eb7c1604ea4"
+    },
+    "YMEYM.TensorWardYM282Gauge": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "17bff6154e2c94bb10d1bf810611ff23e46d31107cac8667f87c90c0ccb92bcc",
+      "seconds": 17.339304999997694,
+      "source_sha256": "33a4d4a75dc0f0823a1150bf9a84d627c93927da807d76fe6475af3352e4f3de"
+    },
+    "YMEYM.TensorWardYM282Sums": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "aae4b210d45d92900efa165c3a8c6e0dacef96c6026c36c7e761d6f7116f21a8",
+      "seconds": 18.028295799998887,
+      "source_sha256": "5624b32e7c1c84699a7510efc2ffc96495aed921fe16593c6ccaa6db6f39b8d5"
+    },
+    "YMEYM.V118TrustedContracts": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_sha256": "2368ac472ab8824ff7bb36b448a374246148134e20202ada99a48db2a44e1a5f",
+      "seconds": 17.570919200003118,
+      "source_sha256": "ac53cf0d837f21ef56aa8077cdb0b5d729968e16839b4873f2a3a9e67cbc2e00"
+    }
+  }
+}

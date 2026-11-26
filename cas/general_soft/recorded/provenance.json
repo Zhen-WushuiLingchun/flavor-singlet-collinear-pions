@@ -1,0 +1,45 @@
+{
+  "equation_labels": [
+    "eq:double-soft-expansion",
+    "eq:double-soft-leading",
+    "eq:double-soft-subleading",
+    "eq:equal-split-cancellation",
+    "eq:soft-propagator-unit",
+    "eq:parent-c-soft"
+  ],
+  "exact_comparison": "All fields of each case, including negative controls, match in both original receipts.",
+  "origins": {
+    "fixture.json": {
+      "path": ".local/codex-alignment-20261126/soft/fixture.json",
+      "sha256": "1d0e0fd08b7eee2bb4a18bfeb19eb413082395e1d60a27c05d30ae2cd0fbaed5"
+    },
+    "recorded/sympy-result.json": {
+      "path": ".local/codex-alignment-20261126/soft/sympy-result.json",
+      "sha256": "6e4758d5f0574a30005d5050c11a2abde5899ba1693496ec12c909163ff34efc"
+    },
+    "recorded/wolfram-result.json": {
+      "path": ".local/codex-alignment-20261126/soft/wolfram-result.json",
+      "sha256": "2aadb46cdb6e60b14c759f2e5b54eddb257eddb9a541f39b3ab009c7cc81265a"
+    },
+    "verify_sympy.py": {
+      "path": ".local/codex-alignment-20261126/soft/verify_sympy.py",
+      "sha256": "8410c451d6267fc06628beea36e82542d573c3db054d7edd5f2e330ef50b7846"
+    },
+    "verify_wolfram.wls": {
+      "path": ".local/codex-alignment-20261126/soft/verify_wolfram.wls",
+      "sha256": "fab959056990efd947633208eebaf0f522ee4a0e18af17dc37291894bec7f95b"
+    }
+  },
+  "sample_cases": [
+    "n6-general-1",
+    "n6-general-2",
+    "n6-general-3",
+    "n6-slice-4",
+    "n8-general-1",
+    "n8-general-2",
+    "n8-general-3",
+    "n8-slice-4"
+  ],
+  "scope": "Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.",
+  "status": "AUTHENTICATED_PAIRED_OUTPUTS_REUSED"
+}

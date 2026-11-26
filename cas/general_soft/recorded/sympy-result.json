@@ -1,0 +1,702 @@
+{
+  "system": "SymPy",
+  "version": "1.14.0",
+  "python": "3.13.5",
+  "fixture_sha256": "1d0e0fd08b7eee2bb4a18bfeb19eb413082395e1d60a27c05d30ae2cd0fbaed5",
+  "script_sha256": "8410c451d6267fc06628beea36e82542d573c3db054d7edd5f2e330ef50b7846",
+  "wall_seconds": 1.8055729000006977,
+  "cases": [
+    {
+      "id": "n6-general-1",
+      "actual": [
+        "0",
+        "240/11"
+      ],
+      "hard0": "0",
+      "soft_pair_dot": "26",
+      "endpoint_units": [
+        "11/2",
+        "-22"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "40"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "0",
+        "240/11"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "0",
+        "240/11"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "0",
+        "240/11"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "-240/11",
+      "angular_dependent": "-1456/11",
+      "hard_recoil_jet": [
+        "0",
+        "76"
+      ],
+      "wrong_sign_residual": [
+        "0",
+        "480/11"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "-1216/11"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "n6-general-2",
+      "actual": [
+        "-448/5",
+        "11888/75"
+      ],
+      "hard0": "-192",
+      "soft_pair_dot": "6",
+      "endpoint_units": [
+        "18",
+        "15"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "24"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "-448/5",
+        "11888/75"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "-448/5",
+        "11888/75"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "-448/5",
+        "11888/75"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "-336/5",
+      "angular_dependent": "-168/5",
+      "hard_recoil_jet": [
+        "-192",
+        "72"
+      ],
+      "wrong_sign_residual": [
+        "-896/5",
+        "23776/75"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "168/5"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "6848/75"
+      ]
+    },
+    {
+      "id": "n6-general-3",
+      "actual": [
+        "849/38",
+        "1888755/2888"
+      ],
+      "hard0": "3",
+      "soft_pair_dot": "-221/2",
+      "endpoint_units": [
+        "-19/2",
+        "2"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "24"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "849/38",
+        "1888755/2888"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "849/38",
+        "1888755/2888"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "849/38",
+        "1888755/2888"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "-1743/38",
+      "angular_dependent": "-479/2",
+      "hard_recoil_jet": [
+        "3",
+        "-26"
+      ],
+      "wrong_sign_residual": [
+        "849/19",
+        "1888755/1444"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "-3679/19"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "1756287/2888"
+      ]
+    },
+    {
+      "id": "n6-slice-4",
+      "actual": [
+        "0",
+        "0"
+      ],
+      "hard0": "-64",
+      "soft_pair_dot": "0",
+      "endpoint_units": [
+        "-48",
+        "-45/2"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "16"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "0",
+        "0"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "0",
+        "0"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "0",
+        "0"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "0",
+      "angular_dependent": "0",
+      "hard_recoil_jet": [
+        "-64",
+        "-60"
+      ],
+      "wrong_sign_residual": [
+        "0",
+        "0"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "0"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "n8-general-1",
+      "actual": [
+        "11264/9129",
+        "-662350336/9259849"
+      ],
+      "hard0": "-1408/3043",
+      "soft_pair_dot": "-64",
+      "endpoint_units": [
+        "-33",
+        "-12"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "-358"
+        ],
+        [
+          0,
+          5,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "-204"
+        ],
+        [
+          1,
+          5,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "-36"
+        ],
+        [
+          2,
+          5,
+          "-58"
+        ],
+        [
+          3,
+          3,
+          "-358"
+        ],
+        [
+          4,
+          3,
+          "-256"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "11264/9129",
+        "-662350336/9259849"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "11264/9129",
+        "-662350336/9259849"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "11264/9129",
+        "-662350336/9259849"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "1887337984/27779547",
+      "angular_dependent": "1498624/1634091",
+      "hard_recoil_jet": [
+        "-1408/3043",
+        "232732672/9259849"
+      ],
+      "wrong_sign_residual": [
+        "22528/9129",
+        "-1324700672/9259849"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "-1861861376/27779547"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "-32768/9129"
+      ]
+    },
+    {
+      "id": "n8-general-2",
+      "actual": [
+        "566/1829",
+        "-152062783/40142892"
+      ],
+      "hard0": "24",
+      "soft_pair_dot": "-7/2",
+      "endpoint_units": [
+        "248",
+        "-531/2"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "96"
+        ],
+        [
+          0,
+          5,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "-56"
+        ],
+        [
+          1,
+          5,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "-10"
+        ],
+        [
+          2,
+          5,
+          "-18"
+        ],
+        [
+          3,
+          3,
+          "96"
+        ],
+        [
+          4,
+          3,
+          "64"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "566/1829",
+        "-152062783/40142892"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "566/1829",
+        "-152062783/40142892"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "566/1829",
+        "-152062783/40142892"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "7775/2232",
+      "angular_dependent": "-3209/1062",
+      "hard_recoil_jet": [
+        "24",
+        "-1009/2"
+      ],
+      "wrong_sign_residual": [
+        "1132/1829",
+        "-152062783/20071446"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "-285547/43896"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "-73368673/240857352"
+      ]
+    },
+    {
+      "id": "n8-general-3",
+      "actual": [
+        "-33122790/86797",
+        "51534750484272/7533719209"
+      ],
+      "hard0": "-329580/1189",
+      "soft_pair_dot": "36",
+      "endpoint_units": [
+        "-73",
+        "6"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "2"
+        ],
+        [
+          0,
+          5,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "-29"
+        ],
+        [
+          1,
+          5,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "41"
+        ],
+        [
+          2,
+          5,
+          "-17"
+        ],
+        [
+          3,
+          3,
+          "2"
+        ],
+        [
+          4,
+          3,
+          "-24"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "-33122790/86797",
+        "51534750484272/7533719209"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "-33122790/86797",
+        "51534750484272/7533719209"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "-33122790/86797",
+        "51534750484272/7533719209"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "-367991232744/103201633",
+      "angular_dependent": "-46747581/1189",
+      "hard_recoil_jet": [
+        "-329580/1189",
+        "-36712025426/1413721"
+      ],
+      "wrong_sign_residual": [
+        "-66245580/86797",
+        "103069500968544/7533719209"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "-3689558555313/103201633"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "20749697640/6336181"
+      ]
+    },
+    {
+      "id": "n8-slice-4",
+      "actual": [
+        "0",
+        "0"
+      ],
+      "hard0": "5292/901",
+      "soft_pair_dot": "0",
+      "endpoint_units": [
+        "-3/2",
+        "4"
+      ],
+      "endpoint_interval_masses": [
+        [
+          0,
+          3,
+          "-6"
+        ],
+        [
+          0,
+          5,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "17"
+        ],
+        [
+          1,
+          5,
+          "0"
+        ],
+        [
+          2,
+          3,
+          "-53"
+        ],
+        [
+          2,
+          5,
+          "-74"
+        ],
+        [
+          3,
+          3,
+          "-6"
+        ],
+        [
+          4,
+          3,
+          "-3"
+        ]
+      ],
+      "axis_p_only": "0",
+      "axis_q_only": "0",
+      "g1": [
+        "0",
+        "0"
+      ],
+      "g1_residual": [
+        "0",
+        "0"
+      ],
+      "g2_projected": [
+        "0",
+        "0"
+      ],
+      "g2_projected_residual": [
+        "0",
+        "0"
+      ],
+      "g2_dependent": [
+        "0",
+        "0"
+      ],
+      "g2_dependent_residual": [
+        "0",
+        "0"
+      ],
+      "angular_projected": "0",
+      "angular_dependent": "0",
+      "hard_recoil_jet": [
+        "5292/901",
+        "-72/289"
+      ],
+      "wrong_sign_residual": [
+        "0",
+        "0"
+      ],
+      "mixed_extension_residual": [
+        "0",
+        "0"
+      ],
+      "omit_pair_dot_residual": [
+        "0",
+        "0"
+      ]
+    }
+  ]
+}

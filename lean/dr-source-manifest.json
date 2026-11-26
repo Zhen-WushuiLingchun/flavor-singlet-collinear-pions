@@ -1,0 +1,3208 @@
+{
+  "additional_module_removals_after_frame_split": [
+    "YMEYM.AllLineAvoidance20261016",
+    "YMEYM.AllLinePosition20261016",
+    "YMEYM.AllLineRecentering20261016",
+    "YMEYM.AllLineRescaling20261016",
+    "YMEYM.AllLineSoftChannel20261016",
+    "YMEYM.ConservedChannel",
+    "YMEYM.ConservedChannelDiscriminant",
+    "YMEYM.ConservedGenericKinematics20261016",
+    "YMEYM.ConservedShift",
+    "YMEYM.CoordinateContactPullback20261016",
+    "YMEYM.FixedSumConstraints",
+    "YMEYM.GenericAllLineDomain20261016",
+    "YMEYM.GenericCutCancellation",
+    "YMEYM.GenericNullPolynomial20261016",
+    "YMEYM.GenericNullWard20261016",
+    "YMEYM.InitialRegularChannels20261016",
+    "YMEYM.IntrinsicNullWard20261016",
+    "YMEYM.LinearElimination",
+    "YMEYM.MomentCurvePositions20261016",
+    "YMEYM.NullPolarization",
+    "YMEYM.PhysicalContactUniqueness20261016",
+    "YMEYM.QuadraticCoordinates",
+    "YMEYM.QuadricCut",
+    "YMEYM.QuadricHyperplane",
+    "YMEYM.RegularGenericKinematics20261016",
+    "YMEYM.SoftUniqueness",
+    "YMEYM.TransverseNullWard20261016",
+    "YMEYM.TwoMomentumCut",
+    "YMEYM.TwoMomentumGeometry",
+    "YMEYM.WittCoordinates"
+  ],
+  "copied_scope": "DR source overlay after owner-approved pruning of mixed source files. Shared exact originals stay in the scalar source tree.",
+  "declaration_pruning": {
+    "checked_original_consumers": 2369,
+    "checked_original_module_declaration_map_sha256": "163e46cb130f94df524c66293609d622417784fd2c0abb936f32966ce07b8b8f",
+    "historical_native_time_samples_seconds": {
+      "YMEYM.ActualVectorCutEdge": 26.384214199999406,
+      "YMEYM.ActualVectorCutLocal": 33.79565259999799,
+      "YMEYM.ActualVectorCutSewing": 31.233540500004892,
+      "YMEYM.ActualVectorCyclic283F4": 31.34576499999821,
+      "YMEYM.ActualVectorCyclic283YM": 31.983541499997955,
+      "YMEYM.ActualVectorNodeLinear": 28.691705500001262,
+      "YMEYM.DRActualRecursion20261018": 26.851471900001343,
+      "YMEYM.DRArbitraryAnchor20261018": 29.11998880000465,
+      "YMEYM.DRCayleyCoefficients20261018": 36.415982900005474,
+      "YMEYM.DRCayleyCyclic20261018": 29.18140570000105,
+      "YMEYM.DRCoupledEquations20261018": 26.412289599997166,
+      "YMEYM.DRCyclicAnchors20261018": 31.01680469999701,
+      "YMEYM.DRIsotropicVertices20261018": 27.14546490000066,
+      "YMEYM.DRPureAmplitude20261018": 31.476977199999965,
+      "YMEYM.DRPureV10Amplitude20261018": 41.62098920000426,
+      "YMEYM.DRWardShifts20261018": 37.503714300000865,
+      "YMEYM.DRWordCoefficients20261018": 34.01876770000672,
+      "YMEYM.TensorSeeds275": 31.383346700000402,
+      "YMEYM.TensorSpecialization281Rel": 30.763535300000513,
+      "YMEYM.TensorSpecialization281Transfer": 26.881762700002582,
+      "YMEYM.TensorWardYM282": 29.88787360000424,
+      "YMEYM.TensorWardYM282Gauge": 35.03381330000411,
+      "YMEYM.TensorWardYM282Sums": 24.312948899998446
+    },
+    "lexical_source_requirements": {
+      "YMEYM.TensorGenerators275.mom_nil": [
+        "YMEYM.TensorNaturality275.mom_map"
+      ],
+      "YMEYM.TensorGenerators275.splits2_nil": [
+        "YMEYM.ActualVectorCyclic283YM",
+        "YMEYM.TensorSpecialization281.numerWith_nil"
+      ],
+      "YMEYM.TensorGenerators275.splits2_pair": [
+        "YMEYM.TensorGenerators275.numer_pair"
+      ],
+      "YMEYM.TensorGenerators275.splits2_singleton": [
+        "YMEYM.TensorGenerators275.numer_singleton"
+      ],
+      "YMEYM.TensorGenerators275.splits3_nil": [
+        "YMEYM.ActualVectorCyclic283YM",
+        "YMEYM.TensorSpecialization281.numerWith_nil"
+      ],
+      "YMEYM.TensorGenerators275.splits3_pair": [
+        "YMEYM.TensorGenerators275.numer_pair"
+      ],
+      "YMEYM.TensorGenerators275.splits3_singleton": [
+        "YMEYM.TensorGenerators275.numer_singleton"
+      ]
+    },
+    "old_checked_kernel_required_declarations": [
+      "YMEYM.ActualDiskSoftGerm20261016.B10",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_anchor",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_copy",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_embed",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_copy",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_copy_anchor",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_copy_embed",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_embed",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_embed_anchor",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_embed_copy",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_expand",
+      "YMEYM.ActualDiskSoftGerm20261016.B10_symm",
+      "YMEYM.ActualDiskSoftGerm20261016.V10",
+      "YMEYM.ActualDiskSoftGerm20261016.anchor",
+      "YMEYM.ActualDiskSoftGerm20261016.copy",
+      "YMEYM.ActualDiskSoftGerm20261016.embed",
+      "YMEYM.ActualDiskSoftGerm20261016.eta10",
+      "YMEYM.ActualDiskSoftGerm20261016.sgn10",
+      "YMEYM.TensorGenerators275.bin",
+      "YMEYM.TensorGenerators275.blockAt",
+      "YMEYM.TensorGenerators275.blockFields",
+      "YMEYM.TensorGenerators275.blocksOf",
+      "YMEYM.TensorGenerators275.compositions",
+      "YMEYM.TensorGenerators275.current",
+      "YMEYM.TensorGenerators275.currentFuel",
+      "YMEYM.TensorGenerators275.currentFuel_eq_current",
+      "YMEYM.TensorGenerators275.currentFuel_succ",
+      "YMEYM.TensorGenerators275.current_nil",
+      "YMEYM.TensorGenerators275.current_of_two_le",
+      "YMEYM.TensorGenerators275.current_singleton",
+      "YMEYM.TensorGenerators275.dot",
+      "YMEYM.TensorGenerators275.dot_add_left",
+      "YMEYM.TensorGenerators275.dot_add_right",
+      "YMEYM.TensorGenerators275.dot_comm",
+      "YMEYM.TensorGenerators275.dot_neg_left",
+      "YMEYM.TensorGenerators275.dot_neg_right",
+      "YMEYM.TensorGenerators275.dot_smul_left",
+      "YMEYM.TensorGenerators275.dot_smul_right",
+      "YMEYM.TensorGenerators275.dot_sub_left",
+      "YMEYM.TensorGenerators275.dot_sub_right",
+      "YMEYM.TensorGenerators275.dot_zero_left",
+      "YMEYM.TensorGenerators275.dot_zero_right",
+      "YMEYM.TensorGenerators275.f4Amp",
+      "YMEYM.TensorGenerators275.field",
+      "YMEYM.TensorGenerators275.fieldRaw",
+      "YMEYM.TensorGenerators275.fourBlockings",
+      "YMEYM.TensorGenerators275.length_lt_of_mem_splits2",
+      "YMEYM.TensorGenerators275.length_lt_of_mem_splits3",
+      "YMEYM.TensorGenerators275.mem_splits2",
+      "YMEYM.TensorGenerators275.mem_splits3",
+      "YMEYM.TensorGenerators275.mom",
+      "YMEYM.TensorGenerators275.mom_append",
+      "YMEYM.TensorGenerators275.mom_cons",
+      "YMEYM.TensorGenerators275.mom_singleton",
+      "YMEYM.TensorGenerators275.mul_current_of_two_le",
+      "YMEYM.TensorGenerators275.numer",
+      "YMEYM.TensorGenerators275.numerWith",
+      "YMEYM.TensorGenerators275.numerWith_congr",
+      "YMEYM.TensorGenerators275.numer_eq",
+      "YMEYM.TensorGenerators275.numer_pair",
+      "YMEYM.TensorGenerators275.numer_singleton",
+      "YMEYM.TensorGenerators275.rotateWord",
+      "YMEYM.TensorGenerators275.rotations",
+      "YMEYM.TensorGenerators275.splits2",
+      "YMEYM.TensorGenerators275.splits3",
+      "YMEYM.TensorGenerators275.t8",
+      "YMEYM.TensorGenerators275.t8F",
+      "YMEYM.TensorGenerators275.tri",
+      "YMEYM.TensorGenerators275.wedge",
+      "YMEYM.TensorGenerators275.ymAmp",
+      "YMEYM.TensorGenerators275.ymAmp_append_singleton",
+      "YMEYM.TensorGenerators275.ymAmp_eq",
+      "YMEYM.TensorNaturality275.bin_map",
+      "YMEYM.TensorNaturality275.currentFuel_map",
+      "YMEYM.TensorNaturality275.current_map",
+      "YMEYM.TensorNaturality275.dot_map",
+      "YMEYM.TensorNaturality275.gram",
+      "YMEYM.TensorNaturality275.mom_map",
+      "YMEYM.TensorNaturality275.mulVec_list_sum",
+      "YMEYM.TensorNaturality275.numerWith_map",
+      "YMEYM.TensorNaturality275.numer_map",
+      "YMEYM.TensorNaturality275.slotMatrix",
+      "YMEYM.TensorNaturality275.slotMatrix_isometry",
+      "YMEYM.TensorNaturality275.tri_map",
+      "YMEYM.TensorNaturality275.ymAmp_map",
+      "YMEYM.TensorSpecialization281.FlatReg",
+      "YMEYM.TensorSpecialization281.FlatReg.infix",
+      "YMEYM.TensorSpecialization281.LocalSpec",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.add",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.div",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.finset_sum",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.inv",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.mul",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.ofNat",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.sub",
+      "YMEYM.TensorSpecialization281.LocalSpec.Rel.zero",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.add",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.list_sum",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.mul",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.mulVec",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.smul",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.sub",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.trace",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelM.zero",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.add",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.dotProduct",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.list_sum",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.smul",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.sub",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.vecMulVec",
+      "YMEYM.TensorSpecialization281.LocalSpec.RelV.zero",
+      "YMEYM.TensorSpecialization281.NumerReg",
+      "YMEYM.TensorSpecialization281.NumerReg.flatReg",
+      "YMEYM.TensorSpecialization281.currentFuel_rel",
+      "YMEYM.TensorSpecialization281.current_rel",
+      "YMEYM.TensorSpecialization281.fieldRaw_rel",
+      "YMEYM.TensorSpecialization281.field_rel",
+      "YMEYM.TensorSpecialization281.infix_of_mem_splits2",
+      "YMEYM.TensorSpecialization281.infix_of_mem_splits3",
+      "YMEYM.TensorSpecialization281.numerWith_nil",
+      "YMEYM.TensorSpecialization281.numerWith_rel",
+      "YMEYM.TensorSpecialization281.numer_rel",
+      "YMEYM.TensorSpecialization281.relM_wedge",
+      "YMEYM.TensorSpecialization281.relV_bin",
+      "YMEYM.TensorSpecialization281.relV_mom",
+      "YMEYM.TensorSpecialization281.relV_tri",
+      "YMEYM.TensorSpecialization281.rel_dot",
+      "YMEYM.TensorSpecialization281.rel_t8",
+      "YMEYM.TensorWardYM282.ymAmp_ward_body"
+    ],
+    "pruned_files": {
+      "YMEYM.ActualDiskSoftGermDefs20261016": {
+        "kept_declarations": 18,
+        "removed_declarations": 77
+      },
+      "YMEYM.TensorGenerators275": {
+        "kept_declarations": 61,
+        "removed_declarations": 56
+      },
+      "YMEYM.TensorNaturality275": {
+        "kept_declarations": 13,
+        "removed_declarations": 50
+      },
+      "YMEYM.TensorSeeds275": {
+        "kept_declarations": 0,
+        "removed_declarations": 30
+      },
+      "YMEYM.TensorSpecialization281Rel": {
+        "kept_declarations": 35,
+        "removed_declarations": 70
+      },
+      "YMEYM.TensorSpecialization281Transfer": {
+        "kept_declarations": 11,
+        "removed_declarations": 61
+      },
+      "YMEYM.TensorWardYM282": {
+        "kept_declarations": 1,
+        "removed_declarations": 15
+      }
+    }
+  },
+  "dr_module_count": 50,
+  "facade": {
+    "path": "FlavorSingletCollinearPions.lean",
+    "sha256": "d10f3416f1cb26f5271edd3554d4a2845dbedff2f3ae394b61685a0efc11ec6f"
+  },
+  "historical_dependency_comparison": {
+    "historical_packet_sha256": "c432f642e62f25db3515dea6a521124bcf2987ee88d9f298e73b0e94f9c0a9f8",
+    "historical_statements_inventory_sha256": "24dae2b5e57d45b9583d8a77b8489145cac0810295232efc582af1d8d4cade8b",
+    "roots": {
+      "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley": {
+        "actual_frame_declarations": {
+          "YMEYM.ActualDiskSoftGerm20261016.B10": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_anchor": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_anchor"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_copy": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_copy"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_embed": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_embed"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_copy": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_copy"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_copy_anchor": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_copy_anchor"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_copy_embed": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_copy_embed"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_embed": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_embed"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_embed_anchor": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_embed_anchor"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_embed_copy": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_embed_copy"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_expand": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_embed",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_expand"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.B10_symm": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_embed_anchor",
+            "YMEYM.ActualDiskSoftGerm20261016.B10_symm"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.V10": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10",
+            "YMEYM.ActualDiskSoftGerm20261016.V10"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.anchor": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10",
+            "YMEYM.ActualDiskSoftGerm20261016.anchor"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.copy": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10",
+            "YMEYM.ActualDiskSoftGerm20261016.copy"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.embed": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10",
+            "YMEYM.ActualDiskSoftGerm20261016.embed"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.eta10": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10",
+            "YMEYM.ActualDiskSoftGerm20261016.eta10"
+          ],
+          "YMEYM.ActualDiskSoftGerm20261016.sgn10": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10",
+            "YMEYM.ActualDiskSoftGerm20261016.eta10",
+            "YMEYM.ActualDiskSoftGerm20261016.sgn10"
+          ],
+          "YMEYM.H2DiskDR20261018.DRIndex": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorYM",
+            "YMEYM.H2DiskDR20261018.DRIndex"
+          ],
+          "YMEYM.H2DiskDR20261018.anchor": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorYM",
+            "YMEYM.H2DiskDR20261018.anchor"
+          ],
+          "YMEYM.H2DiskDR20261018.copy": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.H2DiskDR20261018.copy"
+          ],
+          "YMEYM.H2DiskDR20261018.dot_dr": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.PureYMDR20261018.ActualRecursion.dot_phys_phys",
+            "YMEYM.H2DiskDR20261018.dot_dr"
+          ],
+          "YMEYM.H2DiskDR20261018.drMetric": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorYM",
+            "YMEYM.H2DiskDR20261018.drMetric"
+          ],
+          "YMEYM.H2DiskDR20261018.phys": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.H2DiskDR20261018.phys"
+          ],
+          "YMEYM.H2DiskV10Frame20261018.dot_eta10": [
+            "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley",
+            "YMEYM.PureDRTransport20261018.twoAnchorV10_eq",
+            "YMEYM.PureYMDR20261018.V10Amplitude.M_isometry",
+            "YMEYM.PureYMDR20261018.V10Amplitude.frame_gram",
+            "YMEYM.H2DiskV10Frame20261018.dot_eta10"
+          ]
+        },
+        "kernel_dependency_nodes": 13621,
+        "specific_physics_declaration_paths": {}
+      },
+      "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley": {
+        "actual_frame_declarations": {
+          "YMEYM.H2DiskDR20261018.DRIndex": [
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.H2DiskDR20261018.DRIndex"
+          ],
+          "YMEYM.H2DiskDR20261018.anchor": [
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.H2DiskDR20261018.anchor"
+          ],
+          "YMEYM.H2DiskDR20261018.copy": [
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.PureYMDR20261018.PureAmplitude.copyPol",
+            "YMEYM.H2DiskDR20261018.copy"
+          ],
+          "YMEYM.H2DiskDR20261018.dot_dr": [
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.PureYMDR20261018.ActualRecursion.dot_phys_phys",
+            "YMEYM.H2DiskDR20261018.dot_dr"
+          ],
+          "YMEYM.H2DiskDR20261018.drMetric": [
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.H2DiskDR20261018.drMetric"
+          ],
+          "YMEYM.H2DiskDR20261018.phys": [
+            "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+            "YMEYM.H2DiskDR20261018.phys"
+          ]
+        },
+        "kernel_dependency_nodes": 10895,
+        "specific_physics_declaration_paths": {}
+      }
+    }
+  },
+  "historical_inventory_sha256": "538a3c894e902d67ee89735c4e9e7f5be82cdc344f317f7e5064a5f3567ec911",
+  "historical_module_count": 298,
+  "historical_modules_removed_by_frame_and_source_pruning": [
+    "YMEYM.ActionArcList20261016",
+    "YMEYM.ActionClearedNumerator20261016",
+    "YMEYM.ActionCutIdentity20261016",
+    "YMEYM.ActionCutVanishingBridge20261016",
+    "YMEYM.ActionPolynomialVertex20261016",
+    "YMEYM.ActualArcEulerOddSplits20261015",
+    "YMEYM.ActualArcOrderedBG20261015",
+    "YMEYM.ActualArcProductCoefficient20261015",
+    "YMEYM.ActualAttachmentSimple20261016",
+    "YMEYM.ActualChannelEvaluation20261016",
+    "YMEYM.ActualChiCurrent20261014",
+    "YMEYM.ActualChiSourceCoefficient20261014",
+    "YMEYM.ActualCurrentTraceBridge20261014",
+    "YMEYM.ActualCutReindex20261016",
+    "YMEYM.ActualD4CutRegularity20261016",
+    "YMEYM.ActualFourStateSeed20261018",
+    "YMEYM.ActualFourStateSource20261018",
+    "YMEYM.ActualFourierArcCoefficients20261014",
+    "YMEYM.ActualGenericPrincipalOpen20261016",
+    "YMEYM.ActualJetTraceWords20261014",
+    "YMEYM.ActualKineticEuler20261014",
+    "YMEYM.ActualMinkowskiShell20261016",
+    "YMEYM.ActualPlanarBG20261015",
+    "YMEYM.ActualShellCut20261016",
+    "YMEYM.ActualShellDomain20261016",
+    "YMEYM.ActualSimpleChannel20261016",
+    "YMEYM.AffineQuadricDimension",
+    "YMEYM.AllLineAvoidance20261016",
+    "YMEYM.AllLinePosition20261016",
+    "YMEYM.AllLineRecentering20261016",
+    "YMEYM.AllLineRescaling20261016",
+    "YMEYM.AllLineSoftChannel20261016",
+    "YMEYM.ArcOddSplits20261015",
+    "YMEYM.ArcPositionPolynomial20261014",
+    "YMEYM.ArcTraceAssembly20261014",
+    "YMEYM.ArcWordVertex20261015",
+    "YMEYM.CanonicalCircleContext20261016",
+    "YMEYM.CayleyContractedDensity20261014",
+    "YMEYM.CayleyCurrentCharge20261014",
+    "YMEYM.CayleyCurrentWords20261014",
+    "YMEYM.CayleyCyclicArcSupport20261014",
+    "YMEYM.CayleyDensityContractions20261014",
+    "YMEYM.CayleyDensityHomogeneous20261014",
+    "YMEYM.CayleyEulerCharge20261014",
+    "YMEYM.CayleyEulerDescent20261014",
+    "YMEYM.CayleyEvenDensity20261014",
+    "YMEYM.CayleyExternalCurrent20261014",
+    "YMEYM.CayleyExternalGeometry20261014",
+    "YMEYM.CayleyExternalMetric20261014",
+    "YMEYM.CayleyFiniteEulerWard20261014",
+    "YMEYM.CayleyGeneratorNaturality20261014",
+    "YMEYM.CayleyGeometricHilbert20261014",
+    "YMEYM.CayleyGeometrySubstitution20261014",
+    "YMEYM.CayleyKineticQuadratic20261014",
+    "YMEYM.CayleyLowOrders20261014",
+    "YMEYM.CayleyOddProperCurrent20261014",
+    "YMEYM.CayleyTermCount20261014",
+    "YMEYM.CayleyTraceWordAdapter20261014",
+    "YMEYM.CayleyWordMatrix20261014",
+    "YMEYM.ChiFourier20261014",
+    "YMEYM.CoefficientSubring20261015",
+    "YMEYM.ConcreteOddArcBG20261015",
+    "YMEYM.ConcreteOddArcCurrent20261015",
+    "YMEYM.ConcreteOddArcField20261015",
+    "YMEYM.ConcreteOddArcRing20261015",
+    "YMEYM.ConservedChannel",
+    "YMEYM.ConservedChannelDiscriminant",
+    "YMEYM.ConservedGenericKinematics20261016",
+    "YMEYM.ConservedPositionEquiv20261016",
+    "YMEYM.ConservedShift",
+    "YMEYM.ContextLeaves20261016",
+    "YMEYM.ContextRelabel20261016",
+    "YMEYM.ContractedCircleDictionary20261016",
+    "YMEYM.ContractedForestWeights20261016",
+    "YMEYM.ContractedMomentumDictionary20261016",
+    "YMEYM.ContractedSourceSum20261016",
+    "YMEYM.CoordinateContactPullback20261016",
+    "YMEYM.CoprimeLeading",
+    "YMEYM.CurrentPositionDictionary20261014",
+    "YMEYM.CurrentWordMap20261015",
+    "YMEYM.CutChannelSeparation",
+    "YMEYM.CycleArcCombinatorics20261014",
+    "YMEYM.CycleChargePolynomial20261014",
+    "YMEYM.CyclicColorEvaluation20261014",
+    "YMEYM.CyclicEulerJetProperties20261015",
+    "YMEYM.CyclicEulerUniqueness20261015",
+    "YMEYM.CyclicIntervalIndex20261014",
+    "YMEYM.CyclicOrbitSum20261015",
+    "YMEYM.CyclicPositionDerivation20261014",
+    "YMEYM.CyclicPositionOrbit20261015",
+    "YMEYM.CyclicSourceCounting20261014",
+    "YMEYM.CyclicSourceResponse20261014",
+    "YMEYM.CyclicWordDictionary20261016",
+    "YMEYM.D4CanonicalOtherChannel20261016",
+    "YMEYM.D4CutOrientation20261016",
+    "YMEYM.D4CutPositions20261016",
+    "YMEYM.D4MetricOtherChannel20261016",
+    "YMEYM.D4OtherChannelOrder20261016",
+    "YMEYM.DescendedEulerJet20261015",
+    "YMEYM.DescendedWordFactorization20261015",
+    "YMEYM.DiskChannelList20261016",
+    "YMEYM.DiskLowerSource20261016",
+    "YMEYM.DiskNumeratorExistence20261016",
+    "YMEYM.DiskSeedInputs20261017",
+    "YMEYM.DiskSewingResidue20261016",
+    "YMEYM.EulerCoefficientMap20261015",
+    "YMEYM.ExternalChiMetric20261014",
+    "YMEYM.FieldJetEmbedding20261014",
+    "YMEYM.FiniteStress20261014",
+    "YMEYM.FixedSumConstraints",
+    "YMEYM.FixedSumCoordinateTransfer",
+    "YMEYM.FixedSumDimension",
+    "YMEYM.FixedSumGeometryCoordinates",
+    "YMEYM.FixedSumGroebner",
+    "YMEYM.FixedSumJacobian",
+    "YMEYM.FixedSumMetricBridge",
+    "YMEYM.FixedSumPrime",
+    "YMEYM.FixedSumPrimeCoordinates",
+    "YMEYM.FixedSumPrimeIrreducible",
+    "YMEYM.FixedSumPrimeSetup",
+    "YMEYM.FixedSumRegular",
+    "YMEYM.FixedSumTheorem",
+    "YMEYM.FixedSumThirdLeg",
+    "YMEYM.FixedSumThirdLegCoordinates",
+    "YMEYM.FullCutCancellation20261016",
+    "YMEYM.FullCutVanishing20261016",
+    "YMEYM.FullShellElimination20261016",
+    "YMEYM.FullShellHomogeneousPolynomiality20261016",
+    "YMEYM.FullShellPolynomiality20261016",
+    "YMEYM.GenericAllLineDomain20261016",
+    "YMEYM.GenericChannelPolynomial20261015",
+    "YMEYM.GenericCutCancellation",
+    "YMEYM.GenericCutDeformation20261016",
+    "YMEYM.GenericNullPolynomial20261016",
+    "YMEYM.GenericNullWard20261016",
+    "YMEYM.GenericResidueAgreement20261016",
+    "YMEYM.GlobalContractedWeights20261016",
+    "YMEYM.H2DiskDRFrame20261018",
+    "YMEYM.H2DiskKinematics20261018",
+    "YMEYM.H2DiskPhysicalDomain20261018",
+    "YMEYM.H2DiskV10Frame20261018",
+    "YMEYM.HardChannelDomain",
+    "YMEYM.HomogeneousQuotientLift20261016",
+    "YMEYM.InitialRegularChannels20261016",
+    "YMEYM.IntrinsicNullWard20261016",
+    "YMEYM.JetFactorDegree20261014",
+    "YMEYM.JetFourierEvaluation20261014",
+    "YMEYM.JetFourierNoether20261014",
+    "YMEYM.JetFourierSquarefree20261014",
+    "YMEYM.LaurentChannelEndpoint20261016",
+    "YMEYM.LinearElimination",
+    "YMEYM.MappedActualCurrent20261015",
+    "YMEYM.MappedEulerJet20261015",
+    "YMEYM.MappedOrderedBG20261015",
+    "YMEYM.MarkedEdgeJet20261015",
+    "YMEYM.MixedCenterNaturality20261016",
+    "YMEYM.MomentCurvePositions20261016",
+    "YMEYM.NullParentReflection",
+    "YMEYM.NullPolarization",
+    "YMEYM.OddArcLocalization20261015",
+    "YMEYM.OrderedBGFuel20261015",
+    "YMEYM.OrderedBGMap20261015",
+    "YMEYM.OutsidePosition20261016",
+    "YMEYM.ParentChart",
+    "YMEYM.ParentChartBaseChange",
+    "YMEYM.PhysicalChannelCodimension",
+    "YMEYM.PhysicalChannelCoordinates",
+    "YMEYM.PhysicalChannelDimension",
+    "YMEYM.PhysicalChannelGroebner",
+    "YMEYM.PhysicalChannelLabels",
+    "YMEYM.PhysicalChannelMetricTransfer",
+    "YMEYM.PhysicalChannelPrime",
+    "YMEYM.PhysicalChannelRegular",
+    "YMEYM.PhysicalChannelRegularLocus",
+    "YMEYM.PhysicalChannelReindex",
+    "YMEYM.PhysicalChannelSaturation",
+    "YMEYM.PhysicalChartExtension20261016",
+    "YMEYM.PhysicalContactUniqueness20261016",
+    "YMEYM.PhysicalContactWeights20261016",
+    "YMEYM.PhysicalEulerJet20261015",
+    "YMEYM.PhysicalOddArcOrdered20261015",
+    "YMEYM.PhysicalOddArcSource20261015",
+    "YMEYM.PionOnlyStress20261014",
+    "YMEYM.PlanarContraction20261015",
+    "YMEYM.PlanarCoupling20261015",
+    "YMEYM.PlanarCutEnumeration20261015",
+    "YMEYM.PlanarCutWeights20261015",
+    "YMEYM.PlanarMarkedEdge20261015",
+    "YMEYM.PlanarPartition20261015",
+    "YMEYM.PlanarPhysicalEdges20261015",
+    "YMEYM.PlanarTreeCore20261015",
+    "YMEYM.PlanarTreeEnumeration20261015",
+    "YMEYM.PlanarTreeWeights20261015",
+    "YMEYM.PlanarTwoChiSource20261015",
+    "YMEYM.PolynomialOddComposition20261014",
+    "YMEYM.PolynomialPairProbe20261014",
+    "YMEYM.PolynomialProperOrder20261014",
+    "YMEYM.PositionalEdgeUniqueness20261016",
+    "YMEYM.PositionalTreeOrbits20261015",
+    "YMEYM.PrincipalDomain",
+    "YMEYM.ProperEulerCurrentStep20261014",
+    "YMEYM.ProperEulerFiniteCurrent20261014",
+    "YMEYM.ProperEulerFourierModes20261014",
+    "YMEYM.ProperEulerOffShell20261015",
+    "YMEYM.ProperEulerSquarefreeBridge20261014",
+    "YMEYM.QTDSFormalSeries120",
+    "YMEYM.QTDSLocalAlgebra119",
+    "YMEYM.QTDSWordDerivation121",
+    "YMEYM.QuadraticCoordinates",
+    "YMEYM.QuadricCut",
+    "YMEYM.QuadricHyperplane",
+    "YMEYM.RegularDomainWitness20261015",
+    "YMEYM.RegularGenericKinematics20261016",
+    "YMEYM.RegularImage20261016",
+    "YMEYM.RegularSequenceDimension",
+    "YMEYM.SimpleChannelPolynomial20261016",
+    "YMEYM.SixPointLift20261016",
+    "YMEYM.SoftUniqueness",
+    "YMEYM.SourceRecursionFromWords20261015",
+    "YMEYM.SquarefreeTraceCongruence20261014",
+    "YMEYM.TensorCharacterDomain",
+    "YMEYM.TraceOpenEuler20261014",
+    "YMEYM.TraceWordPDeriv20261014",
+    "YMEYM.TransverseNullWard20261016",
+    "YMEYM.TwoChiExplicitSource20261015",
+    "YMEYM.TwoChiFourState20261015",
+    "YMEYM.TwoChiIdxWords20261015",
+    "YMEYM.TwoChiMarkedSource20261015",
+    "YMEYM.TwoChiOrderedSource20261015",
+    "YMEYM.TwoChiSixState20261015",
+    "YMEYM.TwoChiSourceRecursion20261015",
+    "YMEYM.TwoChiStressWords20261015",
+    "YMEYM.TwoChiVertexEvaluation20261015",
+    "YMEYM.TwoChiWordLength20261015",
+    "YMEYM.TwoClosedInvariantHilbert20261014",
+    "YMEYM.TwoClosedSecondJetNoether20261014",
+    "YMEYM.TwoMomentumCut",
+    "YMEYM.TwoMomentumDimension",
+    "YMEYM.TwoMomentumGeometry",
+    "YMEYM.TwoMomentumRegular",
+    "YMEYM.TwoMomentumResidue",
+    "YMEYM.UsedEdgeSupport20261016",
+    "YMEYM.VariableMetricBaseChange20261014",
+    "YMEYM.VariableMetricConnection20261014",
+    "YMEYM.VariableMetricDensity20261014",
+    "YMEYM.VariableMetricGeometry20261014",
+    "YMEYM.VariableMetricIBP20261014",
+    "YMEYM.WeightedOrder",
+    "YMEYM.WittCoordinates",
+    "YMEYM.WittLocalization"
+  ],
+  "must_rebuild_from_source": [
+    "YMEYM.TensorGenerators275",
+    "YMEYM.TensorWardYM282Sums",
+    "YMEYM.DRWordCoefficients20261018",
+    "YMEYM.DRCayleyCoefficients20261018",
+    "YMEYM.TensorWardYM282Gauge",
+    "YMEYM.DRCoupledEquations20261018",
+    "YMEYM.DRFrame",
+    "YMEYM.DRIsotropicVertices20261018",
+    "YMEYM.DRActualRecursion20261018",
+    "YMEYM.TensorWardYM282",
+    "YMEYM.TensorSeeds275",
+    "YMEYM.TensorSpecialization281Rel",
+    "YMEYM.TensorSpecialization281Transfer",
+    "YMEYM.ActualVectorCutLocal",
+    "YMEYM.ActualVectorCutEdge",
+    "YMEYM.ActualVectorCutSewing",
+    "YMEYM.ActualVectorNodeLinear",
+    "YMEYM.DRWardShifts20261018",
+    "YMEYM.DRPureAmplitude20261018",
+    "YMEYM.ActualDiskSoftGermDefs20261016",
+    "YMEYM.DRFrameV10",
+    "YMEYM.TensorNaturality275",
+    "YMEYM.DRPureV10Amplitude20261018",
+    "YMEYM.DRArbitraryAnchor20261018",
+    "YMEYM.ActualVectorCyclic283F4",
+    "YMEYM.ActualVectorCyclic283YM",
+    "YMEYM.DRCayleyCyclic20261018",
+    "YMEYM.DRCyclicAnchors20261018"
+  ],
+  "name_resolution_alias": {
+    "YMEYM.H2DiskV10Frame20261018.dot_eta10": "YMEYM.DRFrameV10.dot_eta10"
+  },
+  "overlap_with_scalar": [
+    "YMEYM.CayleyDegree",
+    "YMEYM.CayleyEndpoint",
+    "YMEYM.CayleyReroot",
+    "YMEYM.CayleyRerootSplits",
+    "YMEYM.CayleyRowIdentity",
+    "YMEYM.CayleyShuffleReverse",
+    "YMEYM.CayleyShuffleSplits",
+    "YMEYM.CayleySingleSoft",
+    "YMEYM.CayleySoftRegular",
+    "YMEYM.CayleyTrees",
+    "YMEYM.ChiralAction",
+    "YMEYM.ChiralBridge",
+    "YMEYM.ChiralDegree",
+    "YMEYM.ChiralSoftRegular",
+    "YMEYM.DiskKernelRows",
+    "YMEYM.SixPointPhysical",
+    "YMEYM.SixPointScalar"
+  ],
+  "project_modules_in_topological_order": [
+    {
+      "bytes": 4343,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/SixPointScalar.lean",
+      "historical_source_sha256": "9a23e9555eff939543e643c0673fcc6b12a812abc5a307c7bd4105dbe039d689",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Tactic"
+      ],
+      "module": "YMEYM.SixPointScalar",
+      "path": "YMEYM/SixPointScalar.lean",
+      "sha256": "9a23e9555eff939543e643c0673fcc6b12a812abc5a307c7bd4105dbe039d689"
+    },
+    {
+      "bytes": 25275,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/CayleyTrees.lean",
+      "historical_source_sha256": "188131c5fa88e0fac72789fc22522602bdb6d1c475b996940e9a7535eeed0c06",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.List.Basic",
+        "Mathlib.Algebra.BigOperators.GroupWithZero.Action",
+        "Mathlib.Data.List.Nodup",
+        "Mathlib.LinearAlgebra.BilinearMap",
+        "Mathlib.Tactic",
+        "YMEYM.SixPointScalar"
+      ],
+      "module": "YMEYM.CayleyTrees",
+      "path": "YMEYM/CayleyTrees.lean",
+      "sha256": "188131c5fa88e0fac72789fc22522602bdb6d1c475b996940e9a7535eeed0c06"
+    },
+    {
+      "bytes": 58696,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/CayleySingleSoft.lean",
+      "historical_source_sha256": "0a582b4c8079d4f387f3149f8c08da45e71f9fa4110a706e0b8d2836dc7ee72f",
+      "imports": [
+        "Mathlib.Tactic",
+        "YMEYM.CayleyTrees"
+      ],
+      "module": "YMEYM.CayleySingleSoft",
+      "path": "YMEYM/CayleySingleSoft.lean",
+      "sha256": "0a582b4c8079d4f387f3149f8c08da45e71f9fa4110a706e0b8d2836dc7ee72f"
+    },
+    {
+      "bytes": 6122,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/CayleyEndpoint.lean",
+      "historical_source_sha256": "ba449ce6cc2a73f91ea016926c4ef5608150674fde7c7aeb166faccdeff1b916",
+      "imports": [
+        "YMEYM.CayleyTrees"
+      ],
+      "module": "YMEYM.CayleyEndpoint",
+      "path": "YMEYM/CayleyEndpoint.lean",
+      "sha256": "ba449ce6cc2a73f91ea016926c4ef5608150674fde7c7aeb166faccdeff1b916"
+    },
+    {
+      "bytes": 27657,
+      "changes": [],
+      "historical_source": "formal/continuations/disk-kernel-period-source-029/DiskKernelRows.lean",
+      "historical_source_sha256": "46c297a702f78aa348afdeaaec34bca03aef97925bfdc22f8e3c4745fc0f1b65",
+      "imports": [
+        "YMEYM.CayleyEndpoint"
+      ],
+      "module": "YMEYM.DiskKernelRows",
+      "path": "YMEYM/DiskKernelRows.lean",
+      "sha256": "46c297a702f78aa348afdeaaec34bca03aef97925bfdc22f8e3c4745fc0f1b65"
+    },
+    {
+      "bytes": 71693,
+      "changes": [],
+      "historical_source": "formal/continuations/cayley-row-identity-035/CayleyRowIdentity.lean",
+      "historical_source_sha256": "3fe7f4f2be1499deef055ff69eb88446fc1bbe03073e6dce6ce384812abbf8b6",
+      "imports": [
+        "Mathlib.Tactic",
+        "YMEYM.CayleySingleSoft",
+        "YMEYM.DiskKernelRows"
+      ],
+      "module": "YMEYM.CayleyRowIdentity",
+      "path": "YMEYM/CayleyRowIdentity.lean",
+      "sha256": "3fe7f4f2be1499deef055ff69eb88446fc1bbe03073e6dce6ce384812abbf8b6"
+    },
+    {
+      "bytes": 8197,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRWordSeries20261018.lean",
+      "historical_source_sha256": "c8ffe27877e9ab80f9e802b070e419c671e5fc8e587793010fd2d7e04f45dc56",
+      "imports": [
+        "YMEYM.CayleyRowIdentity"
+      ],
+      "module": "YMEYM.DRWordSeries20261018",
+      "path": "YMEYM/DRWordSeries20261018.lean",
+      "sha256": "c8ffe27877e9ab80f9e802b070e419c671e5fc8e587793010fd2d7e04f45dc56"
+    },
+    {
+      "bytes": 2976,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRMaurerAlgebra20261018.lean",
+      "historical_source_sha256": "16c99fb8954fda700fe01a1ba35ae11af82215ff1fcdd9ca756da958e56a2419",
+      "imports": [
+        "YMEYM.DRWordSeries20261018"
+      ],
+      "module": "YMEYM.DRMaurerAlgebra20261018",
+      "path": "YMEYM/DRMaurerAlgebra20261018.lean",
+      "sha256": "16c99fb8954fda700fe01a1ba35ae11af82215ff1fcdd9ca756da958e56a2419"
+    },
+    {
+      "bytes": 29714,
+      "changes": [],
+      "historical_source": "formal/continuations/cayley-shuffle-ordinary-039/CayleyShuffleSplits.lean",
+      "historical_source_sha256": "3f5abb8f4003550f64b5721bbc3754007f77ade1bdad7cf24533cf48d8a6c300",
+      "imports": [
+        "Mathlib.Tactic",
+        "YMEYM.CayleyRowIdentity"
+      ],
+      "module": "YMEYM.CayleyShuffleSplits",
+      "path": "YMEYM/CayleyShuffleSplits.lean",
+      "sha256": "3f5abb8f4003550f64b5721bbc3754007f77ade1bdad7cf24533cf48d8a6c300"
+    },
+    {
+      "bytes": 22456,
+      "changes": [],
+      "historical_source": "formal/continuations/cayley-shuffle-ordinary-039/CayleyShuffleReverse.lean",
+      "historical_source_sha256": "15db9bbc937e5f82292eedea747e18fe25116db4c418f96bcaa31276b406bd6b",
+      "imports": [
+        "Mathlib.Tactic",
+        "YMEYM.CayleyShuffleSplits"
+      ],
+      "module": "YMEYM.CayleyShuffleReverse",
+      "path": "YMEYM/CayleyShuffleReverse.lean",
+      "sha256": "15db9bbc937e5f82292eedea747e18fe25116db4c418f96bcaa31276b406bd6b"
+    },
+    {
+      "bytes": 4643,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/CayleyRootDefect20261018.lean",
+      "historical_source_sha256": "1bb32a88564f416553d24aa7039f6839e99b497e55ad95595f7a71afe9789fd3",
+      "imports": [
+        "YMEYM.CayleyShuffleReverse"
+      ],
+      "module": "YMEYM.CayleyRootDefect20261018",
+      "path": "YMEYM/CayleyRootDefect20261018.lean",
+      "sha256": "1bb32a88564f416553d24aa7039f6839e99b497e55ad95595f7a71afe9789fd3"
+    },
+    {
+      "bytes": 7039,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRCayleySeries20261018.lean",
+      "historical_source_sha256": "49d3e665f51c832b6ab86f062d35f6174dde764acf31df913389e20c96c7b008",
+      "imports": [
+        "YMEYM.DRMaurerAlgebra20261018",
+        "YMEYM.CayleyRootDefect20261018"
+      ],
+      "module": "YMEYM.DRCayleySeries20261018",
+      "path": "YMEYM/DRCayleySeries20261018.lean",
+      "sha256": "49d3e665f51c832b6ab86f062d35f6174dde764acf31df913389e20c96c7b008"
+    },
+    {
+      "bytes": 12337,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {
+          "YMEYM.TensorGenerators275.bin": {
+            "original_bytes": [
+              2183,
+              2325
+            ],
+            "original_line": 46,
+            "sha256": "da1d943bfc45b3fd162bbe7087dbd8b7d8363d6047a5166c5cd08d48e68568da"
+          },
+          "YMEYM.TensorGenerators275.blockAt": {
+            "original_bytes": [
+              6398,
+              6472
+            ],
+            "original_line": 129,
+            "sha256": "c2fef9a034c83e6a5050915bc1ba82a559b3a492937b8880d4b3ccf85cd148a9"
+          },
+          "YMEYM.TensorGenerators275.blockFields": {
+            "original_bytes": [
+              6522,
+              6675
+            ],
+            "original_line": 132,
+            "sha256": "750c5b1e3ed7aceb3c4d036c52b5617ace18303d407660e737456e911bbca080"
+          },
+          "YMEYM.TensorGenerators275.blocksOf": {
+            "original_bytes": [
+              5977,
+              6103
+            ],
+            "original_line": 120,
+            "sha256": "a815360b852edc3804e3f774a280659e3abbfcddef9be00fde88653fcc2d05bd"
+          },
+          "YMEYM.TensorGenerators275.compositions": {
+            "original_bytes": [
+              5653,
+              5892
+            ],
+            "original_line": 113,
+            "sha256": "684cd6ab960aeafa8a82dccdde8d58b7dc4a93afb852a19a0f2a41de590e501f"
+          },
+          "YMEYM.TensorGenerators275.current": {
+            "original_bytes": [
+              3967,
+              4085
+            ],
+            "original_line": 79,
+            "sha256": "15a38a50f186298359829629ed63bd9a79385738ee1bd192147dc8e98ed72fbb"
+          },
+          "YMEYM.TensorGenerators275.currentFuel": {
+            "original_bytes": [
+              3560,
+              3807
+            ],
+            "original_line": 71,
+            "sha256": "94d1ec461f3632e0f4eda0cf4804eb62a7005420086c231af0fb30de48807816"
+          },
+          "YMEYM.TensorGenerators275.currentFuel_eq_current": {
+            "original_bytes": [
+              20914,
+              21389
+            ],
+            "original_line": 442,
+            "sha256": "94988121f921b78cab20475b532dbba7375ce29e037542f3dae73b756d921a29"
+          },
+          "YMEYM.TensorGenerators275.currentFuel_succ": {
+            "original_bytes": [
+              20353,
+              20843
+            ],
+            "original_line": 427,
+            "sha256": "1dbaa60a94c773f2958c02eb447108e6427e78dd105bedda7885477ba45fc417"
+          },
+          "YMEYM.TensorGenerators275.current_nil": {
+            "original_bytes": [
+              21390,
+              21486
+            ],
+            "original_line": 452,
+            "sha256": "06dfe78078d4043d552aaae1b928be2666dfb62f792183a35c3a7950382329d6"
+          },
+          "YMEYM.TensorGenerators275.current_of_two_le": {
+            "original_bytes": [
+              21690,
+              22205
+            ],
+            "original_line": 458,
+            "sha256": "e1ecb0ff99efadc0b039487d2b70a026040b64bf5508111ab671c0e4665ec3cc"
+          },
+          "YMEYM.TensorGenerators275.current_singleton": {
+            "original_bytes": [
+              21487,
+              21606
+            ],
+            "original_line": 454,
+            "sha256": "c2dbe5181736981ffaa1a3be5a3f55ca3ce6a7ffb565bacd2ce59c91af0263f2"
+          },
+          "YMEYM.TensorGenerators275.dot": {
+            "original_bytes": [
+              1738,
+              1811
+            ],
+            "original_line": 37,
+            "sha256": "f6ab81d3f2adbd53abc283de2c375b21ea7e89f156d9a0184c1a0d9aa17f4700"
+          },
+          "YMEYM.TensorGenerators275.dot_add_left": {
+            "original_bytes": [
+              14318,
+              14456
+            ],
+            "original_line": 270,
+            "sha256": "8a1411eeeeaac6fd27fc8e345f14d9d4109965c482b08b7881b20727e1e706ee"
+          },
+          "YMEYM.TensorGenerators275.dot_add_right": {
+            "original_bytes": [
+              14457,
+              14615
+            ],
+            "original_line": 273,
+            "sha256": "97861d84354728508f5a47ec86d31cc2c6c6b00ac4e50768c917924fccdcee23"
+          },
+          "YMEYM.TensorGenerators275.dot_comm": {
+            "original_bytes": [
+              15723,
+              15922
+            ],
+            "original_line": 301,
+            "sha256": "14705d7d5a9acbf6abd3b2d12cbbc4b208ef920df81e476581865e52774f478b"
+          },
+          "YMEYM.TensorGenerators275.dot_neg_left": {
+            "original_bytes": [
+              14914,
+              15036
+            ],
+            "original_line": 282,
+            "sha256": "1a8671c253100a697933bf17aaf8ffb445f65869876e0a2b8d90e3b1502a57ef"
+          },
+          "YMEYM.TensorGenerators275.dot_neg_right": {
+            "original_bytes": [
+              15037,
+              15179
+            ],
+            "original_line": 285,
+            "sha256": "43cbb1cbf2bc74fd33383cf84a7dd2ab91d60a36859587980bb3d83858b251bc"
+          },
+          "YMEYM.TensorGenerators275.dot_smul_left": {
+            "original_bytes": [
+              15180,
+              15320
+            ],
+            "original_line": 288,
+            "sha256": "7f7edd080ff6ae31af3ceddeb40f143baa8e8d7fa3b1b02f3bd425ba49919dc5"
+          },
+          "YMEYM.TensorGenerators275.dot_smul_right": {
+            "original_bytes": [
+              15321,
+              15482
+            ],
+            "original_line": 291,
+            "sha256": "1890c17bcbe30c6dd59a24579d657dd396f543e56047d4bd8a2e73dd2246f3eb"
+          },
+          "YMEYM.TensorGenerators275.dot_sub_left": {
+            "original_bytes": [
+              14616,
+              14754
+            ],
+            "original_line": 276,
+            "sha256": "384d1ac0a1e2b7d18efd2e18894de218c4ad2c46b4fdfdbb4b84f3b1770c1b00"
+          },
+          "YMEYM.TensorGenerators275.dot_sub_right": {
+            "original_bytes": [
+              14755,
+              14913
+            ],
+            "original_line": 279,
+            "sha256": "cc6f1a9743374cd913b7f7292654356158188f161355617c73566eaa2ad0fde0"
+          },
+          "YMEYM.TensorGenerators275.dot_zero_left": {
+            "original_bytes": [
+              15483,
+              15576
+            ],
+            "original_line": 294,
+            "sha256": "9072ee5ba454a71942901035c2b646292e56549297e6809131ba5f7baa792192"
+          },
+          "YMEYM.TensorGenerators275.dot_zero_right": {
+            "original_bytes": [
+              15577,
+              15671
+            ],
+            "original_line": 297,
+            "sha256": "ac6cb7e3aa605b59e5bc035223d0140802774b686bf1815e22da200df862f602"
+          },
+          "YMEYM.TensorGenerators275.f4Amp": {
+            "original_bytes": [
+              7067,
+              7224
+            ],
+            "original_line": 141,
+            "sha256": "9324ceb0adfdd2dbbc885c87b20b4a7dd757d2b840112ee78a3b4a1dd5b0e5b8"
+          },
+          "YMEYM.TensorGenerators275.field": {
+            "original_bytes": [
+              4654,
+              4768
+            ],
+            "original_line": 92,
+            "sha256": "d1ed034a32dd56ad1cb84e2c28c22ea4fa3bb6829313a480c0ba17033ba95302"
+          },
+          "YMEYM.TensorGenerators275.fieldRaw": {
+            "original_bytes": [
+              4379,
+              4595
+            ],
+            "original_line": 87,
+            "sha256": "d0010255780c419ec24d3df480dce3933758e58f91225d2ffee16275e0a4df6d"
+          },
+          "YMEYM.TensorGenerators275.fourBlockings": {
+            "original_bytes": [
+              6207,
+              6356
+            ],
+            "original_line": 125,
+            "sha256": "cfd08e907da0053bde1bc7dde117bab0be23ac9fdf783383a1544d83b17880d7"
+          },
+          "YMEYM.TensorGenerators275.length_lt_of_mem_splits2": {
+            "original_bytes": [
+              17542,
+              17880
+            ],
+            "original_line": 348,
+            "sha256": "0d40bd4024505980ff5b0a78c3d3d0206e23fa75c98b7fc735524bbcb4beb768"
+          },
+          "YMEYM.TensorGenerators275.length_lt_of_mem_splits3": {
+            "original_bytes": [
+              17881,
+              18334
+            ],
+            "original_line": 356,
+            "sha256": "39f537ba4b8a836f8ddddb1f111f853e8c1eca61a1f9533a788da17c3e3e2fa2"
+          },
+          "YMEYM.TensorGenerators275.mem_splits2": {
+            "original_bytes": [
+              15946,
+              16758
+            ],
+            "original_line": 307,
+            "sha256": "874e59c038ae17d7da18e9961ef1c3782027b632d5d5a97992a1540e874f29ab"
+          },
+          "YMEYM.TensorGenerators275.mem_splits3": {
+            "original_bytes": [
+              16759,
+              17541
+            ],
+            "original_line": 330,
+            "sha256": "c6e38aa74a057c0c856e5255b81b3b3e17aa4ded25acdbb59ef448ec37c4e296"
+          },
+          "YMEYM.TensorGenerators275.mom": {
+            "original_bytes": [
+              1883,
+              1957
+            ],
+            "original_line": 40,
+            "sha256": "0ae0c8304b7e78dff25ae491eea0b866a541fd7c6e649f9a1295858ba6eb2cba"
+          },
+          "YMEYM.TensorGenerators275.mom_append": {
+            "original_bytes": [
+              19210,
+              19325
+            ],
+            "original_line": 395,
+            "sha256": "c979d5279c39b7a966994e704005043a9086f9961111ecc45709fb84af83fa88"
+          },
+          "YMEYM.TensorGenerators275.mom_cons": {
+            "original_bytes": [
+              18999,
+              19116
+            ],
+            "original_line": 389,
+            "sha256": "caaff1aaca12ef5bffe842b600790472f8b23ceaeb4ea81c2318f6d8079c58bd"
+          },
+          "YMEYM.TensorGenerators275.mom_nil": {
+            "original_bytes": [
+              18937,
+              18998
+            ],
+            "original_line": 387,
+            "sha256": "84d3ee66f621c63240d0306e68ec3dcc7bd3c9ebcb759aa9d984dfb8b6a00067"
+          },
+          "YMEYM.TensorGenerators275.mom_singleton": {
+            "original_bytes": [
+              19117,
+              19209
+            ],
+            "original_line": 392,
+            "sha256": "c4429abdf9bf425979b9a10140d222ed306c274000c257275e0e36eecf0f03eb"
+          },
+          "YMEYM.TensorGenerators275.mul_current_of_two_le": {
+            "original_bytes": [
+              22306,
+              22617
+            ],
+            "original_line": 475,
+            "sha256": "59a1ed0fed78e025d316330bc4c54da5bf3fb19cc57d26a8ff52a455dcead9ac"
+          },
+          "YMEYM.TensorGenerators275.numer": {
+            "original_bytes": [
+              4145,
+              4264
+            ],
+            "original_line": 83,
+            "sha256": "e91cf8203628674a57f9681433945e04b5354f1967eddf8783a158ac88043821"
+          },
+          "YMEYM.TensorGenerators275.numerWith": {
+            "original_bytes": [
+              3196,
+              3474
+            ],
+            "original_line": 66,
+            "sha256": "94103efc7beffe37366923b02f1816586986888f9156d728f27adac037c38067"
+          },
+          "YMEYM.TensorGenerators275.numerWith_congr": {
+            "original_bytes": [
+              19671,
+              20352
+            ],
+            "original_line": 409,
+            "sha256": "36c693c5aad3137af0eccc1d3a63efb2f0087f05e3b39a3faa9ac2a257d14748"
+          },
+          "YMEYM.TensorGenerators275.numer_eq": {
+            "original_bytes": [
+              22685,
+              23043
+            ],
+            "original_line": 481,
+            "sha256": "f828ee1cff018bb3cdae2e44807522f993b77ea7d04402a3b1f87ba00436499b"
+          },
+          "YMEYM.TensorGenerators275.numer_pair": {
+            "original_bytes": [
+              29248,
+              29476
+            ],
+            "original_line": 618,
+            "sha256": "bc7edc11637492030cf721e94dc8750aa2557f6a24714d1334968ac98b40fa8c"
+          },
+          "YMEYM.TensorGenerators275.numer_singleton": {
+            "original_bytes": [
+              29075,
+              29247
+            ],
+            "original_line": 615,
+            "sha256": "650574d4e9deff9f4fe12519fef7ea7d5e657d5bdbb4ff91275f9bfe917499d6"
+          },
+          "YMEYM.TensorGenerators275.rotateWord": {
+            "original_bytes": [
+              5265,
+              5340
+            ],
+            "original_line": 106,
+            "sha256": "2626f4048878f228bd2d618ef49b79969421398eea2ba4235ccc7d8328fc8d95"
+          },
+          "YMEYM.TensorGenerators275.rotations": {
+            "original_bytes": [
+              5408,
+              5499
+            ],
+            "original_line": 109,
+            "sha256": "4c0bcc977bcce1f9f0a1a34fd6bfbf561b06dd8205bcddc56d91dd65f3764731"
+          },
+          "YMEYM.TensorGenerators275.splits2": {
+            "original_bytes": [
+              2647,
+              2783
+            ],
+            "original_line": 55,
+            "sha256": "8ff7e7b524cb01da237d7dd53c8c8b75fe9997591de92ff7a2e9a1a13de9b879"
+          },
+          "YMEYM.TensorGenerators275.splits2_nil": {
+            "original_bytes": [
+              18335,
+              18380
+            ],
+            "original_line": 365,
+            "sha256": "ebe96e512f57bcc46bb6c6eea188e1adef367580cfe486725d6ef3ae618605de"
+          },
+          "YMEYM.TensorGenerators275.splits2_pair": {
+            "original_bytes": [
+              18444,
+              18516
+            ],
+            "original_line": 369,
+            "sha256": "014c733412315bd994e5ed1208c51a57a5cbc25ff541f6b445c855ced5163e44"
+          },
+          "YMEYM.TensorGenerators275.splits2_singleton": {
+            "original_bytes": [
+              18381,
+              18443
+            ],
+            "original_line": 367,
+            "sha256": "37b004816fe949f54f964551dd48b1ccdb0c42f7c1c0b9c522da151223c44a5f"
+          },
+          "YMEYM.TensorGenerators275.splits3": {
+            "original_bytes": [
+              2912,
+              3064
+            ],
+            "original_line": 60,
+            "sha256": "4a2ed2eaa88a312bf7c74ab846d8e2b03041d056792f6b7a9296da663b470be3"
+          },
+          "YMEYM.TensorGenerators275.splits3_nil": {
+            "original_bytes": [
+              18615,
+              18660
+            ],
+            "original_line": 373,
+            "sha256": "3698df809c6e0fc8b34ea42543cfff7e147ec1fa2fcbc53fc8b5eb191b7caa4b"
+          },
+          "YMEYM.TensorGenerators275.splits3_pair": {
+            "original_bytes": [
+              18724,
+              18786
+            ],
+            "original_line": 377,
+            "sha256": "a08446aa02d23988c05daaac733df77f6613cb7141054c36d46a06ebeeba460a"
+          },
+          "YMEYM.TensorGenerators275.splits3_singleton": {
+            "original_bytes": [
+              18661,
+              18723
+            ],
+            "original_line": 375,
+            "sha256": "eceff0ecaeb86f2818a97b8e2923f0c10757812c67cbd79087ae3b6a0e1ff397"
+          },
+          "YMEYM.TensorGenerators275.t8": {
+            "original_bytes": [
+              4894,
+              5101
+            ],
+            "original_line": 98,
+            "sha256": "20b0954e8dc833743f89cee08f47a5fd2dd474248449974998c493cd251bc587"
+          },
+          "YMEYM.TensorGenerators275.t8F": {
+            "original_bytes": [
+              5151,
+              5224
+            ],
+            "original_line": 103,
+            "sha256": "50d1fed17d5f77898bef7605caba3af516998719fcd605f3876d0261de22dae6"
+          },
+          "YMEYM.TensorGenerators275.tri": {
+            "original_bytes": [
+              2406,
+              2528
+            ],
+            "original_line": 50,
+            "sha256": "2351ad799e0bb2e717b93895cf597d57096cffcca537b0193bcf6af15bff366f"
+          },
+          "YMEYM.TensorGenerators275.wedge": {
+            "original_bytes": [
+              2017,
+              2094
+            ],
+            "original_line": 43,
+            "sha256": "a2b42078143fe251bbc95cb84824fa32d51f37a3eb87824a1815ba5702d9b388"
+          },
+          "YMEYM.TensorGenerators275.ymAmp": {
+            "original_bytes": [
+              6778,
+              6920
+            ],
+            "original_line": 136,
+            "sha256": "5f1769424f000a6776bf0d29e2b648dfa988c1de731d72a48f85e1bab004b143"
+          },
+          "YMEYM.TensorGenerators275.ymAmp_append_singleton": {
+            "original_bytes": [
+              32159,
+              32341
+            ],
+            "original_line": 671,
+            "sha256": "91e8b98a9b925062de434ef604b47af929a4bf9ed704eb321adbbc4fd1cbec4d"
+          },
+          "YMEYM.TensorGenerators275.ymAmp_eq": {
+            "original_bytes": [
+              28640,
+              28813
+            ],
+            "original_line": 606,
+            "sha256": "fee192006901b2992fa98503aa20840184119fd1e6655381dc11a20c74927807"
+          }
+        },
+        "removed_declarations": [
+          "YMEYM.TensorGenerators275.density",
+          "YMEYM.TensorGenerators275.hnumerWith",
+          "YMEYM.TensorGenerators275.hcurrentFuel",
+          "YMEYM.TensorGenerators275.hcurrent",
+          "YMEYM.TensorGenerators275.hnumer",
+          "YMEYM.TensorGenerators275.hfieldRaw",
+          "YMEYM.TensorGenerators275.hfield",
+          "YMEYM.TensorGenerators275.mixedYM",
+          "YMEYM.TensorGenerators275.volPiece",
+          "YMEYM.TensorGenerators275.metPiece",
+          "YMEYM.TensorGenerators275.respPiece",
+          "YMEYM.TensorGenerators275.mixedF4",
+          "YMEYM.TensorGenerators275.sepWords",
+          "YMEYM.TensorGenerators275.qOmega",
+          "YMEYM.TensorGenerators275.Pdisk",
+          "YMEYM.TensorGenerators275.splitMom",
+          "YMEYM.TensorGenerators275.splitPol",
+          "YMEYM.TensorGenerators275.Tdisk",
+          "YMEYM.TensorGenerators275.Ecov",
+          "YMEYM.TensorGenerators275.Delta",
+          "YMEYM.TensorGenerators275.splits2_triple",
+          "YMEYM.TensorGenerators275.splits3_triple",
+          "YMEYM.TensorGenerators275.mom_pair",
+          "YMEYM.TensorGenerators275.mom_triple",
+          "YMEYM.TensorGenerators275.fieldRaw_eq",
+          "YMEYM.TensorGenerators275.field_eq",
+          "YMEYM.TensorGenerators275.hnumerWith_congr",
+          "YMEYM.TensorGenerators275.hcurrentFuel_succ",
+          "YMEYM.TensorGenerators275.hcurrentFuel_eq_hcurrent",
+          "YMEYM.TensorGenerators275.fieldRaw_nil",
+          "YMEYM.TensorGenerators275.density_nil",
+          "YMEYM.TensorGenerators275.hnumer_nil",
+          "YMEYM.TensorGenerators275.hcurrent_eq",
+          "YMEYM.TensorGenerators275.mul_hcurrent",
+          "YMEYM.TensorGenerators275.hnumer_eq",
+          "YMEYM.TensorGenerators275.hfieldRaw_eq",
+          "YMEYM.TensorGenerators275.hfield_eq",
+          "YMEYM.TensorGenerators275.mixedF4_eq",
+          "YMEYM.TensorGenerators275.mixedYM_eq",
+          "YMEYM.TensorGenerators275.current_pair",
+          "YMEYM.TensorGenerators275.fieldRaw_singleton",
+          "YMEYM.TensorGenerators275.field_singleton",
+          "YMEYM.TensorGenerators275.fieldRaw_pair",
+          "YMEYM.TensorGenerators275.numer_triple",
+          "YMEYM.TensorGenerators275.density_singleton",
+          "YMEYM.TensorGenerators275.hnumer_singleton",
+          "YMEYM.TensorGenerators275.hcurrent_singleton",
+          "YMEYM.TensorGenerators275.hnumer_pair",
+          "YMEYM.TensorGenerators275.mixedYM_append_singleton",
+          "YMEYM.TensorGenerators275.ymAmp_four",
+          "YMEYM.TensorGenerators275.compositions_four_four",
+          "YMEYM.TensorGenerators275.compositions_five_four",
+          "YMEYM.TensorGenerators275.compositions_six_four",
+          "YMEYM.TensorGenerators275.rotations_four",
+          "YMEYM.TensorGenerators275.fourBlockings_four",
+          "YMEYM.TensorGenerators275.f4Amp_four"
+        ]
+      },
+      "historical_source": "formal/continuations/tensor-generators-275/TensorGenerators275.lean",
+      "historical_source_sha256": "b283290daf7863492e56039a67744713c4ad3bd1eb0c567c39444db16353d93f",
+      "imports": [
+        "Mathlib"
+      ],
+      "module": "YMEYM.TensorGenerators275",
+      "path": "YMEYM/TensorGenerators275.lean",
+      "sha256": "7d7dd7fc1a9c29e779c78e5608a863e699d2d011c58ed29f68e012a30a13cf83"
+    },
+    {
+      "bytes": 32406,
+      "changes": [],
+      "historical_source": "formal/continuations/tensor-ward-ym-282/TensorWardYM282Sums.lean",
+      "historical_source_sha256": "5624b32e7c1c84699a7510efc2ffc96495aed921fe16593c6ccaa6db6f39b8d5",
+      "imports": [
+        "YMEYM.TensorGenerators275"
+      ],
+      "module": "YMEYM.TensorWardYM282Sums",
+      "path": "YMEYM/TensorWardYM282Sums.lean",
+      "sha256": "5624b32e7c1c84699a7510efc2ffc96495aed921fe16593c6ccaa6db6f39b8d5"
+    },
+    {
+      "bytes": 8757,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRWordCoefficients20261018.lean",
+      "historical_source_sha256": "85fdd47b0af282630e69a789ecb45e1d41bec4b0c16ce0f68aa4441466d7909e",
+      "imports": [
+        "YMEYM.DRMaurerAlgebra20261018",
+        "YMEYM.TensorWardYM282Sums"
+      ],
+      "module": "YMEYM.DRWordCoefficients20261018",
+      "path": "YMEYM/DRWordCoefficients20261018.lean",
+      "sha256": "85fdd47b0af282630e69a789ecb45e1d41bec4b0c16ce0f68aa4441466d7909e"
+    },
+    {
+      "bytes": 4889,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRCayleyCoefficients20261018.lean",
+      "historical_source_sha256": "57345d425d154303a0c39d83e100edfeeb253bec609489b158464186d0c50ce3",
+      "imports": [
+        "YMEYM.DRCayleySeries20261018",
+        "YMEYM.DRWordCoefficients20261018"
+      ],
+      "module": "YMEYM.DRCayleyCoefficients20261018",
+      "path": "YMEYM/DRCayleyCoefficients20261018.lean",
+      "sha256": "57345d425d154303a0c39d83e100edfeeb253bec609489b158464186d0c50ce3"
+    },
+    {
+      "bytes": 28051,
+      "changes": [],
+      "historical_source": "formal/continuations/tensor-ward-ym-282/TensorWardYM282Gauge.lean",
+      "historical_source_sha256": "33a4d4a75dc0f0823a1150bf9a84d627c93927da807d76fe6475af3352e4f3de",
+      "imports": [
+        "YMEYM.TensorWardYM282Sums"
+      ],
+      "module": "YMEYM.TensorWardYM282Gauge",
+      "path": "YMEYM/TensorWardYM282Gauge.lean",
+      "sha256": "33a4d4a75dc0f0823a1150bf9a84d627c93927da807d76fe6475af3352e4f3de"
+    },
+    {
+      "bytes": 9118,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRCoupledEquations20261018.lean",
+      "historical_source_sha256": "0d30db6614ae5ce0376ea844b6ee2230853a2d600a54532149b5cbd9c4ab1330",
+      "imports": [
+        "YMEYM.DRCayleyCoefficients20261018",
+        "YMEYM.TensorWardYM282Gauge"
+      ],
+      "module": "YMEYM.DRCoupledEquations20261018",
+      "path": "YMEYM/DRCoupledEquations20261018.lean",
+      "sha256": "0d30db6614ae5ce0376ea844b6ee2230853a2d600a54532149b5cbd9c4ab1330"
+    },
+    {
+      "bytes": 1226,
+      "copied_byte_interval": [
+        525,
+        1409
+      ],
+      "copied_interval_sha256": "70a0ca5fc0891a0cf530875a3d9d823b33af089e50bf4662ef96e7c920380fd8",
+      "exact_copied_declarations": [
+        "DRIndex",
+        "drMetric",
+        "phys",
+        "copy",
+        "anchor",
+        "dot_dr"
+      ],
+      "historical_source": "formal/extensions/actual-h2-disk-row-20261018/H2DiskDRFrame20261018.lean",
+      "historical_source_sha256": "57f6778ae02241eac413f94e4337e1a72c4db97604d0932c2a4d3610ad5d8b7b",
+      "imports": [
+        "YMEYM.TensorGenerators275"
+      ],
+      "module": "YMEYM.DRFrame",
+      "path": "YMEYM/DRFrame.lean",
+      "sha256": "ec74384177e3e04706c531b415e5d0b24c82d329721ed8d173006256fcb7fc93"
+    },
+    {
+      "bytes": 3910,
+      "changes": [
+        {
+          "original": "import YMEYM.H2DiskDRFrame20261018",
+          "successor": "import YMEYM.DRFrame"
+        },
+        {
+          "original": "open Matrix TensorGenerators275 H2DiskDR20261018",
+          "successor": "open Matrix TensorGenerators275 DRFrame"
+        }
+      ],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRIsotropicVertices20261018.lean",
+      "historical_source_sha256": "446d9a8a3d1e3d41cac1da41aad58af334b627997dae37ce5158bb3650dc95a4",
+      "imports": [
+        "YMEYM.DRFrame",
+        "YMEYM.TensorWardYM282Sums"
+      ],
+      "module": "YMEYM.DRIsotropicVertices20261018",
+      "path": "YMEYM/DRIsotropicVertices20261018.lean",
+      "sha256": "40c2ab98f34a05b6ba5e4e449b4becf8cadedbb601ead8cccd59d654949dfe96"
+    },
+    {
+      "bytes": 10603,
+      "changes": [
+        {
+          "original": "open Matrix TensorGenerators275 TensorWardYM282 H2DiskDR20261018",
+          "successor": "open Matrix TensorGenerators275 TensorWardYM282 DRFrame"
+        }
+      ],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRActualRecursion20261018.lean",
+      "historical_source_sha256": "473c2303674df8cbf5d353af461eb3e36b7d71f35fd19e76142c12db1f223981",
+      "imports": [
+        "YMEYM.DRCoupledEquations20261018",
+        "YMEYM.DRIsotropicVertices20261018"
+      ],
+      "module": "YMEYM.DRActualRecursion20261018",
+      "path": "YMEYM/DRActualRecursion20261018.lean",
+      "sha256": "bcffd50c96286d7c5d49cf984bee615b81c717bf588fcdf7a868aebed88af8a2"
+    },
+    {
+      "bytes": 1265,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {
+          "YMEYM.TensorWardYM282.ymAmp_ward_body": {
+            "original_bytes": [
+              1510,
+              2343
+            ],
+            "original_line": 33,
+            "sha256": "5501ddb17fbd9010747effd3d2e226cd537977d064ea3c0761e30f73f48b2c4f"
+          }
+        },
+        "removed_declarations": [
+          "YMEYM.TensorWardYM282.ymAmp_ward_last",
+          "YMEYM.TensorWardYM282.ymAmp_ward",
+          "YMEYM.TensorWardYM282.count_rangeFrom",
+          "YMEYM.TensorWardYM282.sepWords_perm",
+          "YMEYM.TensorWardYM282.mem_sepWords_nodup",
+          "YMEYM.TensorWardYM282.mem_sepWords_iff",
+          "YMEYM.TensorWardYM282.splitMom_of_le",
+          "YMEYM.TensorWardYM282.splitMom_of_split",
+          "YMEYM.TensorWardYM282.splitPol_of_le",
+          "YMEYM.TensorWardYM282.splitPol_a",
+          "YMEYM.TensorWardYM282.splitPol_b",
+          "YMEYM.TensorWardYM282.splitPol_update",
+          "YMEYM.TensorWardYM282.mom_splitMom_labels",
+          "YMEYM.TensorWardYM282.ymAmp_split_ward",
+          "YMEYM.TensorWardYM282.Tdisk_ymPart_ward"
+        ]
+      },
+      "historical_source": "formal/continuations/tensor-ward-ym-282/TensorWardYM282.lean",
+      "historical_source_sha256": "a1bf09b13bc3261b86ad37a051690fdade822145af174fa0dfb3567c956c9ffc",
+      "imports": [
+        "YMEYM.TensorWardYM282Gauge"
+      ],
+      "module": "YMEYM.TensorWardYM282",
+      "path": "YMEYM/TensorWardYM282.lean",
+      "sha256": "002bfc658e7c653f835ffba9f48839d806b2057e2e1ccde1ded72eb7c1604ea4"
+    },
+    {
+      "bytes": 437,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {},
+        "removed_declarations": [
+          "YMEYM.TensorSeeds275.compositions_eq_nil_of_lt",
+          "YMEYM.TensorSeeds275.fourBlockings_eq_nil",
+          "YMEYM.TensorSeeds275.f4Amp_eq_zero_of_length_lt",
+          "YMEYM.TensorSeeds275.volPiece_eq_zero_of_length_lt",
+          "YMEYM.TensorSeeds275.metPiece_eq_zero_of_length_lt",
+          "YMEYM.TensorSeeds275.respPiece_eq_zero_of_length_lt",
+          "YMEYM.TensorSeeds275.mixedF4_eq_zero_of_length_lt",
+          "YMEYM.TensorSeeds275.Ecov_eq_zero_of_lt",
+          "YMEYM.TensorSeeds275.Ecov_two",
+          "YMEYM.TensorSeeds275.Ecov_three",
+          "YMEYM.TensorSeeds275.sepWords_two",
+          "YMEYM.TensorSeeds275.sepWords_three",
+          "YMEYM.TensorSeeds275.sepWords_four",
+          "YMEYM.TensorSeeds275.sepWords_lengths",
+          "YMEYM.TensorSeeds275.cycAdjacent",
+          "YMEYM.TensorSeeds275.enclosed",
+          "YMEYM.TensorSeeds275.sepWords_structure",
+          "YMEYM.TensorSeeds275.Tdisk_three",
+          "YMEYM.TensorSeeds275.Tdisk_four",
+          "YMEYM.TensorSeeds275.Tdisk_two",
+          "YMEYM.TensorSeeds275.Delta_two",
+          "YMEYM.TensorSeeds275.SeedThree",
+          "YMEYM.TensorSeeds275.LeadingThree",
+          "YMEYM.TensorSeeds275.SeedFour",
+          "YMEYM.TensorSeeds275.inv_eight_mul_inv_two_mul_two",
+          "YMEYM.TensorSeeds275.inv_eight_mul_four",
+          "YMEYM.TensorSeeds275.Tdisk_three_eq_zero_of_seed",
+          "YMEYM.TensorSeeds275.Delta_three_eq_zero_of_seed",
+          "YMEYM.TensorSeeds275.Delta_four_eq",
+          "YMEYM.TensorSeeds275.Delta_four_eq_zero_of_seed"
+        ]
+      },
+      "historical_source": "formal/continuations/tensor-generators-275/TensorSeeds275.lean",
+      "historical_source_sha256": "0159e7b451691a1b3387f50a122e3fd8eb9461dc9da50fe8b6ea1448f32cff19",
+      "imports": [
+        "YMEYM.TensorGenerators275"
+      ],
+      "module": "YMEYM.TensorSeeds275",
+      "path": "YMEYM/TensorSeeds275.lean",
+      "sha256": "472f9d8ec62e42afca9fcda131916b07ca024ec2662877d10b73792cfa9af491"
+    },
+    {
+      "bytes": 9030,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {
+          "YMEYM.TensorSpecialization281.LocalSpec": {
+            "original_bytes": [
+              2263,
+              2630
+            ],
+            "original_line": 37,
+            "sha256": "5bed16d7f89657a119614c2c879a08ca653962b1ad4727f1c1cbc35e82067be2"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel": {
+            "original_bytes": [
+              2773,
+              2869
+            ],
+            "original_line": 50,
+            "sha256": "53eb22279e50e8aa932975d033dad96e8e7f136eb43546677608f6d2081605a8"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.add": {
+            "original_bytes": [
+              3689,
+              3909
+            ],
+            "original_line": 74,
+            "sha256": "55a24d0da15574a77a52ca19cbe4e6a0821d69931895032f401af9276e44bec0"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.div": {
+            "original_bytes": [
+              5009,
+              5198
+            ],
+            "original_line": 103,
+            "sha256": "9bb8d3d58d82187c3fac13125ed4b29699b5312d06c24652347f07fc0b0dfcf2"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.finset_sum": {
+            "original_bytes": [
+              5558,
+              6014
+            ],
+            "original_line": 116,
+            "sha256": "67a6536e473c290e6c80decba3a2d06d668b2f7b98f7cfe15bad64a22ce08160"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.inv": {
+            "original_bytes": [
+              4776,
+              5008
+            ],
+            "original_line": 98,
+            "sha256": "04279432cf7fb90ec71ffdba881064fd02f85aee2ce35a6b06a9b130e03d4f6a"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.mul": {
+            "original_bytes": [
+              4279,
+              4499
+            ],
+            "original_line": 88,
+            "sha256": "37ffa0f6dd4c024e7b6c87eb6193712018d1622f8d08bbe39bdbeaaaa7f74b76"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.ofNat": {
+            "original_bytes": [
+              3542,
+              3688
+            ],
+            "original_line": 71,
+            "sha256": "4efdb117d0edc51f98021f1c8b9baf9f248a71f93cbb760f2cead25e2c39b54a"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.sub": {
+            "original_bytes": [
+              4058,
+              4278
+            ],
+            "original_line": 83,
+            "sha256": "df325c436c3978d8a38d9e49ffef20c25711371c494cd0c29153650fc9787d65"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.zero": {
+            "original_bytes": [
+              3315,
+              3379
+            ],
+            "original_line": 65,
+            "sha256": "fbede4ffd6f7645e864d72929811a1b00659bf5aa83236979cf2feef2c51c820"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM": {
+            "original_bytes": [
+              3057,
+              3189
+            ],
+            "original_line": 56,
+            "sha256": "7c05d266fcd112db8a3e2e54ffe09665cece70af4ad9098b9aa60e8f1f145e62"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.add": {
+            "original_bytes": [
+              8340,
+              8508
+            ],
+            "original_line": 184,
+            "sha256": "a946527f3efdb98c7d77fe16ca33c0e5a5c8dc4f3c0999947303fb0bcfa1cbdb"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.list_sum": {
+            "original_bytes": [
+              9975,
+              10363
+            ],
+            "original_line": 215,
+            "sha256": "b14918cf1b095cee9c95dcb29a81332b97c228cb4928157ed82c908cc9e395a6"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.mul": {
+            "original_bytes": [
+              9099,
+              9358
+            ],
+            "original_line": 199,
+            "sha256": "e8e413ead81b42a9ddefc43e5ad11dad31c8453e05bef905d4c20b14343135c9"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.mulVec": {
+            "original_bytes": [
+              9359,
+              9584
+            ],
+            "original_line": 203,
+            "sha256": "e0397c6d35645ba78e654bfda68317ab68ea7d83e95e0e941fe70a28aed2553c"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.smul": {
+            "original_bytes": [
+              8802,
+              8974
+            ],
+            "original_line": 193,
+            "sha256": "640ee076fac6ba82e41d14fef1be01196afb078ad141bd86ed7eed9ce2d99290"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.sub": {
+            "original_bytes": [
+              8633,
+              8801
+            ],
+            "original_line": 190,
+            "sha256": "61b9210a1874dd50b6257dd5097f8d9d9e167d4dcb72c2d3a53fbc4f135bde8b"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.trace": {
+            "original_bytes": [
+              9788,
+              9974
+            ],
+            "original_line": 211,
+            "sha256": "41234e6110e371889bdbf8aab6f3b56df492076926d9a60a1f26ee07062cf524"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.zero": {
+            "original_bytes": [
+              8247,
+              8339
+            ],
+            "original_line": 182,
+            "sha256": "bc60400090692ede41ba9f187615f069d233ed91c896c589a48b5410f442a80a"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV": {
+            "original_bytes": [
+              2908,
+              3017
+            ],
+            "original_line": 53,
+            "sha256": "a15586080da0dab56bc22d6e6358c1921646f1a8f39b9c2b1e3236ce88f5537a"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.add": {
+            "original_bytes": [
+              6723,
+              6873
+            ],
+            "original_line": 145,
+            "sha256": "4607c75153c794fa66aeaed3dc4ff7f593af6ad3aba7b245e63be0c3c4567f17"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.dotProduct": {
+            "original_bytes": [
+              7956,
+              8166
+            ],
+            "original_line": 170,
+            "sha256": "0f1469751c6bcfb1da27da9d3431d42fd1f465f13c3ef8ec55d1ce78c35387d4"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.list_sum": {
+            "original_bytes": [
+              7288,
+              7664
+            ],
+            "original_line": 156,
+            "sha256": "1a8d78a85d51cfd4b207c172007e65a14e2430f90b60c9c169c7e230439943fc"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.smul": {
+            "original_bytes": [
+              7131,
+              7287
+            ],
+            "original_line": 153,
+            "sha256": "0ac5e582558d1e8fe14e84a30db269afbd79bd31eaf5f03d1d56f71796bbbb3f"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.sub": {
+            "original_bytes": [
+              6980,
+              7130
+            ],
+            "original_line": 150,
+            "sha256": "faeac61be5b8ed6b7c0f919be811596af954565da695b687f49cff1fa5c9cf15"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.vecMulVec": {
+            "original_bytes": [
+              9585,
+              9787
+            ],
+            "original_line": 207,
+            "sha256": "516084238974bbba76b3db66ec60ec54367fcd20bb45321036ed1ce6b3ab1753"
+          },
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.zero": {
+            "original_bytes": [
+              6644,
+              6722
+            ],
+            "original_line": 143,
+            "sha256": "ec5774a0d8a6ec9be453d9d047508beb9a8ebd2027343b5aca8ce6dae614497e"
+          },
+          "YMEYM.TensorSpecialization281.infix_of_mem_splits2": {
+            "original_bytes": [
+              13613,
+              13890
+            ],
+            "original_line": 300,
+            "sha256": "3428cb7d923c747db7f39614192e4aef251cc07e41269fd0ecc175990d16436f"
+          },
+          "YMEYM.TensorSpecialization281.infix_of_mem_splits3": {
+            "original_bytes": [
+              13891,
+              14270
+            ],
+            "original_line": 306,
+            "sha256": "93dfa98790bf2448fffa0b89e78a435ce682abb23a797340e2d0cf1be28820ed"
+          },
+          "YMEYM.TensorSpecialization281.relM_wedge": {
+            "original_bytes": [
+              11319,
+              11517
+            ],
+            "original_line": 250,
+            "sha256": "8df784fcb8a9012a2d572ad7c8ba2fdf5d431650156033768a5f65f3c4194a31"
+          },
+          "YMEYM.TensorSpecialization281.relV_bin": {
+            "original_bytes": [
+              11518,
+              11990
+            ],
+            "original_line": 255,
+            "sha256": "9b79bf24c3429d6eaa237a6fb2ca5fe5fdb1330606ff15d8946f9bf7be9d226d"
+          },
+          "YMEYM.TensorSpecialization281.relV_mom": {
+            "original_bytes": [
+              11110,
+              11318
+            ],
+            "original_line": 245,
+            "sha256": "a4f4524d1c5beb686aee343894546b3963ae07a186f576e144dae159c565a541"
+          },
+          "YMEYM.TensorSpecialization281.relV_tri": {
+            "original_bytes": [
+              11991,
+              12383
+            ],
+            "original_line": 263,
+            "sha256": "87627fb5c365f83113ecae2995f81e36e2018c03dde4ae8cb83040fac70e7a3a"
+          },
+          "YMEYM.TensorSpecialization281.rel_dot": {
+            "original_bytes": [
+              10881,
+              11109
+            ],
+            "original_line": 241,
+            "sha256": "9fd495c1f5bb25c8e5fab4c4bdbdf63be441e4a16266dc72ce77e4b9bdb31104"
+          },
+          "YMEYM.TensorSpecialization281.rel_t8": {
+            "original_bytes": [
+              12384,
+              12935
+            ],
+            "original_line": 270,
+            "sha256": "0e052be138c35d84f4ccbeeadaa87340c551d624ed44f2c8fdabffd6599588a3"
+          }
+        },
+        "removed_declarations": [
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.of",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.one",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.natCast",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.neg",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.pow",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.list_sum",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.eq_zero",
+          "YMEYM.TensorSpecialization281.LocalSpec.Rel.eq_of_eq",
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.neg",
+          "YMEYM.TensorSpecialization281.LocalSpec.RelV.finset_sum",
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.neg",
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.transpose",
+          "YMEYM.TensorSpecialization281.LocalSpec.RelM.finset_sum",
+          "YMEYM.TensorSpecialization281.rel_t8F",
+          "YMEYM.TensorSpecialization281.relM_update",
+          "YMEYM.TensorSpecialization281.compositions_bound",
+          "YMEYM.TensorSpecialization281.mem_blocksOf",
+          "YMEYM.TensorSpecialization281.getD_mem_or_nil",
+          "YMEYM.TensorSpecialization281.four_le_of_mem_fourBlockings",
+          "YMEYM.TensorSpecialization281.blockAt_infix",
+          "YMEYM.TensorSpecialization281.infix_tail_or_dropLast",
+          "YMEYM.TensorSpecialization281.tail_mem_splits2",
+          "YMEYM.TensorSpecialization281.dropLast_mem_splits2",
+          "YMEYM.TensorSpecialization281.curWords",
+          "YMEYM.TensorSpecialization281.mem_curWords",
+          "YMEYM.TensorSpecialization281.mem_curWords_length",
+          "YMEYM.TensorSpecialization281.numerWords",
+          "YMEYM.TensorSpecialization281.mem_numerWords",
+          "YMEYM.TensorSpecialization281.DenTag",
+          "YMEYM.TensorSpecialization281.curTags",
+          "YMEYM.TensorSpecialization281.fieldRawTags",
+          "YMEYM.TensorSpecialization281.densityTags",
+          "YMEYM.TensorSpecialization281.hnumerWithTags",
+          "YMEYM.TensorSpecialization281.hcurTags",
+          "YMEYM.TensorSpecialization281.hnumerTags",
+          "YMEYM.TensorSpecialization281.hfieldRawTags",
+          "YMEYM.TensorSpecialization281.FTagOf",
+          "YMEYM.TensorSpecialization281.HNumTagOf",
+          "YMEYM.TensorSpecialization281.HTagOf",
+          "YMEYM.TensorSpecialization281.FTagOf.mono",
+          "YMEYM.TensorSpecialization281.HTagOf.of_lt",
+          "YMEYM.TensorSpecialization281.HNumTagOf.htag",
+          "YMEYM.TensorSpecialization281.ftag_of_curTags",
+          "YMEYM.TensorSpecialization281.ftag_of_fieldRawTags",
+          "YMEYM.TensorSpecialization281.ftag_of_densityTags",
+          "YMEYM.TensorSpecialization281.hnumtag_of_hnumerWithTags",
+          "YMEYM.TensorSpecialization281.flat_mem_curTags",
+          "YMEYM.TensorSpecialization281.mem_densityTags_of_ftag",
+          "YMEYM.TensorSpecialization281.h_mem_hnumerWithTags",
+          "YMEYM.TensorSpecialization281.mem_hcurTags",
+          "YMEYM.TensorSpecialization281.mem_hcurTags_length",
+          "YMEYM.TensorSpecialization281.mem_hnumerTags",
+          "YMEYM.TensorSpecialization281.mem_hfieldRawTags",
+          "YMEYM.TensorSpecialization281.mem_fieldRawTags",
+          "YMEYM.TensorSpecialization281.mem_compositions_four",
+          "YMEYM.TensorSpecialization281.rotateWord_eq_rotate",
+          "YMEYM.TensorSpecialization281.rotate_mem_rotations",
+          "YMEYM.TensorSpecialization281.exists_block_of_cyclic",
+          "YMEYM.TensorSpecialization281.fourBlockings_ne_nil_iff",
+          "YMEYM.TensorSpecialization281.f4Tags",
+          "YMEYM.TensorSpecialization281.mixedF4Tags",
+          "YMEYM.TensorSpecialization281.tdiskTags",
+          "YMEYM.TensorSpecialization281.ecovTags",
+          "YMEYM.TensorSpecialization281.F4TagOf",
+          "YMEYM.TensorSpecialization281.MixedF4TagOf",
+          "YMEYM.TensorSpecialization281.TdiskTagOf",
+          "YMEYM.TensorSpecialization281.mem_f4Tags",
+          "YMEYM.TensorSpecialization281.mem_mixedF4Tags",
+          "YMEYM.TensorSpecialization281.mem_tdiskTags",
+          "YMEYM.TensorSpecialization281.mem_ecovTags"
+        ]
+      },
+      "historical_source": "formal/continuations/tensor-specialization-281/TensorSpecialization281Rel.lean",
+      "historical_source_sha256": "2e899fb137d51258ab8b2786277fd59fc50aac79edafeefddeb7439100d61e6d",
+      "imports": [
+        "Mathlib",
+        "YMEYM.TensorSeeds275"
+      ],
+      "module": "YMEYM.TensorSpecialization281Rel",
+      "path": "YMEYM/TensorSpecialization281Rel.lean",
+      "sha256": "c06b70a0342843f629a7e3bb293e4760ab3d0c07771295bf42371759b893834f"
+    },
+    {
+      "bytes": 4870,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {
+          "YMEYM.TensorSpecialization281.FlatReg": {
+            "original_bytes": [
+              2669,
+              2834
+            ],
+            "original_line": 46,
+            "sha256": "92f5ad23256408d594d896a2de4a26b38a81ce5ca81d43cd4938ef43c2c03305"
+          },
+          "YMEYM.TensorSpecialization281.FlatReg.infix": {
+            "original_bytes": [
+              6031,
+              6146
+            ],
+            "original_line": 101,
+            "sha256": "95930f494b132c61eb51fc869cb27ccd0b2370d03658fd6c7fe3c0739dd96b20"
+          },
+          "YMEYM.TensorSpecialization281.NumerReg": {
+            "original_bytes": [
+              2918,
+              3108
+            ],
+            "original_line": 50,
+            "sha256": "c1bcdc94bdad0e139a0fad09773f3c8c4815946fbecdcc2bb04fa8aae453962f"
+          },
+          "YMEYM.TensorSpecialization281.NumerReg.flatReg": {
+            "original_bytes": [
+              6147,
+              6332
+            ],
+            "original_line": 104,
+            "sha256": "562ddebe14136bcefac39260725690acb4886dbc40f393d21dcea71c91982af0"
+          },
+          "YMEYM.TensorSpecialization281.currentFuel_rel": {
+            "original_bytes": [
+              18474,
+              19327
+            ],
+            "original_line": 370,
+            "sha256": "01a221954cc0daca3eea76c5af0a73a07282341efadaf4bf7e662745af92843d"
+          },
+          "YMEYM.TensorSpecialization281.current_rel": {
+            "original_bytes": [
+              19328,
+              19579
+            ],
+            "original_line": 392,
+            "sha256": "b401dfeaa8a42104b88aa710c3ed18b23b5b2dc36bf99ce9c456991ab860c21d"
+          },
+          "YMEYM.TensorSpecialization281.fieldRaw_rel": {
+            "original_bytes": [
+              19867,
+              20347
+            ],
+            "original_line": 402,
+            "sha256": "61d9f9fdd9e09011826b8d6b75514b9bdb471e622026e1fc7b22be6c7358be24"
+          },
+          "YMEYM.TensorSpecialization281.field_rel": {
+            "original_bytes": [
+              20348,
+              20588
+            ],
+            "original_line": 410,
+            "sha256": "dc03de01c7662c47061829f2eb4a1aa3dce3ac6abf9f6b50e765cc64e4375444"
+          },
+          "YMEYM.TensorSpecialization281.numerWith_nil": {
+            "original_bytes": [
+              16790,
+              16964
+            ],
+            "original_line": 336,
+            "sha256": "b1da0531632443edc26cb46207021b7e10f445471019571b09a7380140388b1f"
+          },
+          "YMEYM.TensorSpecialization281.numerWith_rel": {
+            "original_bytes": [
+              17476,
+              18384
+            ],
+            "original_line": 354,
+            "sha256": "49bbbd35447a6306c3812e62cf3c9b2ee446972fd8a08f40ebdb88ccf15175ec"
+          },
+          "YMEYM.TensorSpecialization281.numer_rel": {
+            "original_bytes": [
+              19580,
+              19866
+            ],
+            "original_line": 397,
+            "sha256": "86f313c85bdbefc028bb856bb9f2e0e85385e9fe1de8bfc17ebd7f3e961db937"
+          }
+        },
+        "removed_declarations": [
+          "YMEYM.TensorSpecialization281.HDenReg",
+          "YMEYM.TensorSpecialization281.HCurrentReg",
+          "YMEYM.TensorSpecialization281.HNumerReg",
+          "YMEYM.TensorSpecialization281.CycFlatReg",
+          "YMEYM.TensorSpecialization281.CycHDenReg",
+          "YMEYM.TensorSpecialization281.F4Reg",
+          "YMEYM.TensorSpecialization281.MixedF4Reg",
+          "YMEYM.TensorSpecialization281.TdiskRegular",
+          "YMEYM.TensorSpecialization281.EcovRegular",
+          "YMEYM.TensorSpecialization281.DeltaRegular",
+          "YMEYM.TensorSpecialization281.HDenReg.infix",
+          "YMEYM.TensorSpecialization281.HCurrentReg.infix",
+          "YMEYM.TensorSpecialization281.HNumerReg.hCurrentReg",
+          "YMEYM.TensorSpecialization281.ne_nil_of_two_le",
+          "YMEYM.TensorSpecialization281.CycFlatReg.flatReg_block",
+          "YMEYM.TensorSpecialization281.CycHDenReg.hDenReg_block",
+          "YMEYM.TensorSpecialization281.MixedF4Reg.hCurrentReg_block",
+          "YMEYM.TensorSpecialization281.flatReg_iff_curWords",
+          "YMEYM.TensorSpecialization281.numerReg_iff_numerWords",
+          "YMEYM.TensorSpecialization281.cycFlatReg_iff_blocks",
+          "YMEYM.TensorSpecialization281.cycHDenReg_iff_blocks",
+          "YMEYM.TensorSpecialization281.f4Reg_iff_blocks",
+          "YMEYM.TensorSpecialization281.TagOK",
+          "YMEYM.TensorSpecialization281.flatReg_iff_fieldRawTags",
+          "YMEYM.TensorSpecialization281.hCurrentReg_iff_hcurTags",
+          "YMEYM.TensorSpecialization281.hCurrentReg_iff_hfieldRawTags",
+          "YMEYM.TensorSpecialization281.hNumerReg_iff_hnumerTags",
+          "YMEYM.TensorSpecialization281.f4Reg_iff_f4Tags",
+          "YMEYM.TensorSpecialization281.mixedF4Reg_iff_mixedF4Tags",
+          "YMEYM.TensorSpecialization281.tdiskRegular_iff_tdiskTags",
+          "YMEYM.TensorSpecialization281.ecovRegular_iff_ecovTags",
+          "YMEYM.TensorSpecialization281.deltaRegular_iff_tags",
+          "YMEYM.TensorSpecialization281.four_ne_zero_iff_two",
+          "YMEYM.TensorSpecialization281.eight_ne_zero_iff_two",
+          "YMEYM.TensorSpecialization281.four_ne_zero_of_two",
+          "YMEYM.TensorSpecialization281.eight_ne_zero_of_two",
+          "YMEYM.TensorSpecialization281.hnumerWith_nil",
+          "YMEYM.TensorSpecialization281.blockFields_rel",
+          "YMEYM.TensorSpecialization281.f4Amp_rel",
+          "YMEYM.TensorSpecialization281.ymAmp_rel",
+          "YMEYM.TensorSpecialization281.density_rel",
+          "YMEYM.TensorSpecialization281.hnumerWith_rel",
+          "YMEYM.TensorSpecialization281.hcurrentFuel_rel",
+          "YMEYM.TensorSpecialization281.hcurrent_rel",
+          "YMEYM.TensorSpecialization281.hnumer_rel",
+          "YMEYM.TensorSpecialization281.hfieldRaw_rel",
+          "YMEYM.TensorSpecialization281.hfield_rel",
+          "YMEYM.TensorSpecialization281.mixedYM_rel",
+          "YMEYM.TensorSpecialization281.volPiece_rel",
+          "YMEYM.TensorSpecialization281.metPiece_rel",
+          "YMEYM.TensorSpecialization281.respPiece_rel",
+          "YMEYM.TensorSpecialization281.mixedF4_rel",
+          "YMEYM.TensorSpecialization281.Pdisk_rel",
+          "YMEYM.TensorSpecialization281.splitMom_rel",
+          "YMEYM.TensorSpecialization281.splitPol_rel",
+          "YMEYM.TensorSpecialization281.qOmega_rel",
+          "YMEYM.TensorSpecialization281.tdisk_transfer",
+          "YMEYM.TensorSpecialization281.ecov_transfer",
+          "YMEYM.TensorSpecialization281.delta_transfer",
+          "YMEYM.TensorSpecialization281.delta_eq_zero_of_formal",
+          "YMEYM.TensorSpecialization281.tdisk_eq_ecov_of_formal"
+        ]
+      },
+      "historical_source": "formal/continuations/tensor-specialization-281/TensorSpecialization281Transfer.lean",
+      "historical_source_sha256": "4f7ecbed99890aa62cc6248324396279812982013c282690231ac45d923187bd",
+      "imports": [
+        "YMEYM.TensorSpecialization281Rel"
+      ],
+      "module": "YMEYM.TensorSpecialization281Transfer",
+      "path": "YMEYM/TensorSpecialization281Transfer.lean",
+      "sha256": "a21d7df601a3ed9fe4509865f73fb8a5ec245fe0df2aea8e96d9870f2c865963"
+    },
+    {
+      "bytes": 79830,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/ChiralAction.lean",
+      "historical_source_sha256": "c9508f4aefd008327c63a00d10d671ddcaa13fc659dbfa1e6d9530d50028a971",
+      "imports": [
+        "Mathlib.Algebra.Ring.GeomSum",
+        "Mathlib.RingTheory.MvPowerSeries.Inverse",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Data.Matrix.Basis",
+        "Mathlib.Data.Finsupp.Weight",
+        "Mathlib.Algebra.Order.Antidiag.FinsuppEquiv",
+        "Mathlib.Data.List.GetD",
+        "Mathlib.Tactic",
+        "YMEYM.CayleyTrees"
+      ],
+      "module": "YMEYM.ChiralAction",
+      "path": "YMEYM/ChiralAction.lean",
+      "sha256": "c9508f4aefd008327c63a00d10d671ddcaa13fc659dbfa1e6d9530d50028a971"
+    },
+    {
+      "bytes": 5350,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/SixPointPhysical.lean",
+      "historical_source_sha256": "8a24fcea6812201fccd2182bc6c4b3d79468e148c1f2b8e2f1d3c9e49ab3e70f",
+      "imports": [
+        "YMEYM.CayleyEndpoint"
+      ],
+      "module": "YMEYM.SixPointPhysical",
+      "path": "YMEYM/SixPointPhysical.lean",
+      "sha256": "8a24fcea6812201fccd2182bc6c4b3d79468e148c1f2b8e2f1d3c9e49ab3e70f"
+    },
+    {
+      "bytes": 4067,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/ChiralBridge.lean",
+      "historical_source_sha256": "693e49924e928798df9d39a72038724f93d874bc67860f23c0ccc9778b0f28c5",
+      "imports": [
+        "YMEYM.ChiralAction",
+        "YMEYM.SixPointPhysical"
+      ],
+      "module": "YMEYM.ChiralBridge",
+      "path": "YMEYM/ChiralBridge.lean",
+      "sha256": "693e49924e928798df9d39a72038724f93d874bc67860f23c0ccc9778b0f28c5"
+    },
+    {
+      "bytes": 8232,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/CayleyDegree.lean",
+      "historical_source_sha256": "c9bcfe4ac33e4013c24579683c47ae2a60baa15bda6a850ec300b9dfc5f461d5",
+      "imports": [
+        "YMEYM.CayleyTrees",
+        "Mathlib.FieldTheory.RatFunc.Degree",
+        "Mathlib.LinearAlgebra.Matrix.BilinearForm"
+      ],
+      "module": "YMEYM.CayleyDegree",
+      "path": "YMEYM/CayleyDegree.lean",
+      "sha256": "c9bcfe4ac33e4013c24579683c47ae2a60baa15bda6a850ec300b9dfc5f461d5"
+    },
+    {
+      "bytes": 5570,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/ChiralDegree.lean",
+      "historical_source_sha256": "6aedb812badbd51484e9801691a911bbde84dbda1c2fecd6b55926306a5e5af3",
+      "imports": [
+        "YMEYM.ChiralAction",
+        "YMEYM.CayleyDegree"
+      ],
+      "module": "YMEYM.ChiralDegree",
+      "path": "YMEYM/ChiralDegree.lean",
+      "sha256": "6aedb812badbd51484e9801691a911bbde84dbda1c2fecd6b55926306a5e5af3"
+    },
+    {
+      "bytes": 9696,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/ChiralSoftRegular.lean",
+      "historical_source_sha256": "36031235c018dafebbdda8d50e6d0b81cb600ddd926cb77a273e46486b69fdc6",
+      "imports": [
+        "YMEYM.ChiralBridge",
+        "YMEYM.ChiralDegree",
+        "Mathlib.RingTheory.LaurentSeries",
+        "Mathlib.RingTheory.PowerSeries.Inverse"
+      ],
+      "module": "YMEYM.ChiralSoftRegular",
+      "path": "YMEYM/ChiralSoftRegular.lean",
+      "sha256": "36031235c018dafebbdda8d50e6d0b81cb600ddd926cb77a273e46486b69fdc6"
+    },
+    {
+      "bytes": 9509,
+      "changes": [],
+      "historical_source": "formal/lean/YMEYM/CayleySoftRegular.lean",
+      "historical_source_sha256": "a516b0a6f5c1eef9b85dc9cc18ba44e8ca08a7fc4602294aa87b682c2120fad4",
+      "imports": [
+        "YMEYM.ChiralSoftRegular",
+        "YMEYM.CayleySingleSoft"
+      ],
+      "module": "YMEYM.CayleySoftRegular",
+      "path": "YMEYM/CayleySoftRegular.lean",
+      "sha256": "a516b0a6f5c1eef9b85dc9cc18ba44e8ca08a7fc4602294aa87b682c2120fad4"
+    },
+    {
+      "bytes": 8422,
+      "changes": [],
+      "historical_source": "formal/continuations/actual-vector-cut-local-20261002/ActualVectorCutLocal.lean",
+      "historical_source_sha256": "060dfaa3446a667483dd209feddbbde7a25e1785a47d0831d92d45e3cd5d5deb",
+      "imports": [
+        "YMEYM.TensorSpecialization281Transfer",
+        "YMEYM.CayleySoftRegular"
+      ],
+      "module": "YMEYM.ActualVectorCutLocal",
+      "path": "YMEYM/ActualVectorCutLocal.lean",
+      "sha256": "060dfaa3446a667483dd209feddbbde7a25e1785a47d0831d92d45e3cd5d5deb"
+    },
+    {
+      "bytes": 7880,
+      "changes": [],
+      "historical_source": "formal/continuations/actual-vector-cut-local-20261002/ActualVectorCutEdge.lean",
+      "historical_source_sha256": "43845fc7c8b4ed82ea7800936a42ad6daacb2ae3d7f99a21e9745cdbc57e1654",
+      "imports": [
+        "YMEYM.ActualVectorCutLocal"
+      ],
+      "module": "YMEYM.ActualVectorCutEdge",
+      "path": "YMEYM/ActualVectorCutEdge.lean",
+      "sha256": "43845fc7c8b4ed82ea7800936a42ad6daacb2ae3d7f99a21e9745cdbc57e1654"
+    },
+    {
+      "bytes": 10298,
+      "changes": [],
+      "historical_source": "formal/continuations/actual-vector-cut-local-20261002/ActualVectorCutSewing.lean",
+      "historical_source_sha256": "d3fad53cae86d1b73d1b783825c61c142b13b7a94fcc5e7b05990d103368c4b4",
+      "imports": [
+        "YMEYM.ActualVectorCutEdge"
+      ],
+      "module": "YMEYM.ActualVectorCutSewing",
+      "path": "YMEYM/ActualVectorCutSewing.lean",
+      "sha256": "d3fad53cae86d1b73d1b783825c61c142b13b7a94fcc5e7b05990d103368c4b4"
+    },
+    {
+      "bytes": 12109,
+      "changes": [],
+      "historical_source": "formal/continuations/actual-vector-node-sewing-20261002/ActualVectorNodeLinear.lean",
+      "historical_source_sha256": "ced065b55d93f2d9b7d09b2364bd05c1692c86810e8ace06cf1c68bc3bd54d5e",
+      "imports": [
+        "YMEYM.ActualVectorCutSewing"
+      ],
+      "module": "YMEYM.ActualVectorNodeLinear",
+      "path": "YMEYM/ActualVectorNodeLinear.lean",
+      "sha256": "ced065b55d93f2d9b7d09b2364bd05c1692c86810e8ace06cf1c68bc3bd54d5e"
+    },
+    {
+      "bytes": 3302,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRWardShifts20261018.lean",
+      "historical_source_sha256": "87d1b37449687ec0ec1b2b196b1c236def9908bc69546e24544bb0cea35a36b8",
+      "imports": [
+        "YMEYM.TensorWardYM282",
+        "YMEYM.ActualVectorNodeLinear"
+      ],
+      "module": "YMEYM.DRWardShifts20261018",
+      "path": "YMEYM/DRWardShifts20261018.lean",
+      "sha256": "87d1b37449687ec0ec1b2b196b1c236def9908bc69546e24544bb0cea35a36b8"
+    },
+    {
+      "bytes": 6776,
+      "changes": [
+        {
+          "original": "open Matrix TensorGenerators275 TensorWardYM282 H2DiskDR20261018",
+          "successor": "open Matrix TensorGenerators275 TensorWardYM282 DRFrame"
+        }
+      ],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRPureAmplitude20261018.lean",
+      "historical_source_sha256": "6212b82b4a2a41e248b9bccbe0ea420455922b70bfcd8c76c25d8976b829ed53",
+      "imports": [
+        "YMEYM.DRActualRecursion20261018",
+        "YMEYM.DRWardShifts20261018"
+      ],
+      "module": "YMEYM.DRPureAmplitude20261018",
+      "path": "YMEYM/DRPureAmplitude20261018.lean",
+      "sha256": "aa95884ccab802271f1179b18e8dc9cdc967e6dbae8151d364759b7ac54c0f94"
+    },
+    {
+      "bytes": 3792,
+      "changes": [],
+      "historical_source": "formal/extensions/two-closed-generic-kinematics-20261016/MinkowskiMomentCurve20261016.lean",
+      "historical_source_sha256": "65784071c719af79b02115c5d4862f8a7550500836ca1ec2b1a8cc6a80a45559",
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.LinearAlgebra.Matrix.BilinearForm",
+        "Mathlib.LinearAlgebra.Vandermonde",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+        "Mathlib.Tactic"
+      ],
+      "module": "YMEYM.MinkowskiMomentCurve20261016",
+      "path": "YMEYM/MinkowskiMomentCurve20261016.lean",
+      "sha256": "65784071c719af79b02115c5d4862f8a7550500836ca1ec2b1a8cc6a80a45559"
+    },
+    {
+      "bytes": 2671,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {
+          "YMEYM.ActualDiskSoftGerm20261016.B10": {
+            "original_bytes": [
+              2279,
+              2342
+            ],
+            "original_line": 45,
+            "sha256": "bf43e1ae943e4e24dc027a83d293117fe88c60ad00121a01cf47738283ee3070"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_anchor": {
+            "original_bytes": [
+              4951,
+              5041
+            ],
+            "original_line": 123,
+            "sha256": "13bb0d8fc06f4e44e414aa78e58e98cffb7d28c835471e931f5117327c6315d9"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_copy": {
+            "original_bytes": [
+              5253,
+              5358
+            ],
+            "original_line": 134,
+            "sha256": "f3a688c69d86ac5cbf0640c1e5f7998025c78cedaca6a16bbd13173f7cb6060d"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_anchor_embed": {
+            "original_bytes": [
+              5042,
+              5150
+            ],
+            "original_line": 127,
+            "sha256": "b081b6a2dd3649863562dacaa5e12265a609edfa892888c75799497ebbe06dbc"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_copy": {
+            "original_bytes": [
+              4587,
+              4739
+            ],
+            "original_line": 109,
+            "sha256": "4ff174e9f354e59bb5c9c82825626f0d38e5f663f1242a2eb1355e5a741d79bb"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_copy_anchor": {
+            "original_bytes": [
+              5359,
+              5457
+            ],
+            "original_line": 138,
+            "sha256": "f02b6b5cbcac57cde07c2d39ea078f5b2e19c925710e22fdb15b188a92835de8"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_copy_embed": {
+            "original_bytes": [
+              4849,
+              4950
+            ],
+            "original_line": 120,
+            "sha256": "eba0f7ad2ffac492dd35d448b59ee02acbe76e40e8d731d4c6da884f823037c5"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_embed": {
+            "original_bytes": [
+              4475,
+              4586
+            ],
+            "original_line": 105,
+            "sha256": "d0abfc69acab1f4f1d833ffd85c7204ec0e93e4a391ed07b74bdb5ecd1a4033a"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_embed_anchor": {
+            "original_bytes": [
+              5151,
+              5252
+            ],
+            "original_line": 131,
+            "sha256": "18b19ae4f229a594ea8b42ff3eacc22d59c5589f29b35638b258934929be6076"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_embed_copy": {
+            "original_bytes": [
+              4740,
+              4848
+            ],
+            "original_line": 116,
+            "sha256": "06aea415f66a4703205076f323d367cb3b87d08bb7720177c80226ccdafcfe83"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_expand": {
+            "original_bytes": [
+              2343,
+              2640
+            ],
+            "original_line": 47,
+            "sha256": "49f8dc1bc7ef6c059d6729395b886b012de86897a5f6f770532b6469cda9cd4b"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.B10_symm": {
+            "original_bytes": [
+              2864,
+              2956
+            ],
+            "original_line": 59,
+            "sha256": "ae6cba9c7e9d7cd62a4fb51d4410798eba35d1313d3f1572516d51b52545b4e8"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.V10": {
+            "original_bytes": [
+              1983,
+              2012
+            ],
+            "original_line": 37,
+            "sha256": "82c74ef59e6f0312993b4116cef5af0a7bef33d807c5ffd1a12c213c2a933bd8"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.anchor": {
+            "original_bytes": [
+              4422,
+              4474
+            ],
+            "original_line": 103,
+            "sha256": "b6268d50f93c3aee6ab78f13d54b97d379ac965a1acff656c8220f20d4a0138e"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.copy": {
+            "original_bytes": [
+              4119,
+              4379
+            ],
+            "original_line": 93,
+            "sha256": "bd910eadb00b6b811ddc03d16530545ae846a79ee61a65acf107d43491038c81"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.embed": {
+            "original_bytes": [
+              3835,
+              4042
+            ],
+            "original_line": 83,
+            "sha256": "03e83d78da1d3ae269438b07a2630b07fcf405ea660ca111d07a02b7a272aea4"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.eta10": {
+            "original_bytes": [
+              2128,
+              2194
+            ],
+            "original_line": 42,
+            "sha256": "0f5e2b19a98e9c13fbce03f54c26c23b3de4db53170385c19f297bad3ad0b3be"
+          },
+          "YMEYM.ActualDiskSoftGerm20261016.sgn10": {
+            "original_bytes": [
+              2069,
+              2127
+            ],
+            "original_line": 40,
+            "sha256": "50e1fdb924292e1c3f7eedf196440352404d4f15124c21a3791a17fd49b689e4"
+          }
+        },
+        "removed_declarations": [
+          "YMEYM.ActualDiskSoftGerm20261016.B10_apply_sum",
+          "YMEYM.ActualDiskSoftGerm20261016.B10_nondegenerate",
+          "YMEYM.ActualDiskSoftGerm20261016.finrank_V10",
+          "YMEYM.ActualDiskSoftGerm20261016.embed_ne_zero",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_add",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_sub",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_sum",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_mul_left",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_div_right",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_form",
+          "YMEYM.ActualDiskSoftGerm20261016.polarize_lin_mul",
+          "YMEYM.ActualDiskSoftGerm20261016.spinGen",
+          "YMEYM.ActualDiskSoftGerm20261016.uopLeg",
+          "YMEYM.ActualDiskSoftGerm20261016.cwLeg",
+          "YMEYM.ActualDiskSoftGerm20261016.lorentzLeg",
+          "YMEYM.ActualDiskSoftGerm20261016.Uop",
+          "YMEYM.ActualDiskSoftGerm20261016.CW",
+          "YMEYM.ActualDiskSoftGerm20261016.lorentzDefect",
+          "YMEYM.ActualDiskSoftGerm20261016.prop",
+          "YMEYM.ActualDiskSoftGerm20261016.remTerm",
+          "YMEYM.ActualDiskSoftGerm20261016.gaugeTerm",
+          "YMEYM.ActualDiskSoftGerm20261016.k13Rep",
+          "YMEYM.ActualDiskSoftGerm20261016.cwForm",
+          "YMEYM.ActualDiskSoftGerm20261016.deltaForm",
+          "YMEYM.ActualDiskSoftGerm20261016.cwForm_apply",
+          "YMEYM.ActualDiskSoftGerm20261016.deltaForm_apply",
+          "YMEYM.ActualDiskSoftGerm20261016.deltaForm_symm",
+          "YMEYM.ActualDiskSoftGerm20261016.CW_eq_cwForm",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Alpha",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_eq",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_sum",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_other",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_null_l",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_null_r",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Alpha_zero",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_zero",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Alpha_analytic",
+          "YMEYM.ActualDiskSoftGerm20261016.k9Recoil_analytic",
+          "YMEYM.ActualDiskSoftGerm20261016.Hard",
+          "YMEYM.ActualDiskSoftGerm20261016.endpointFull",
+          "YMEYM.ActualDiskSoftGerm20261016.endpointHard",
+          "YMEYM.ActualDiskSoftGerm20261016.litHard",
+          "YMEYM.ActualDiskSoftGerm20261016.litSoft",
+          "YMEYM.ActualDiskSoftGerm20261016.copyWave",
+          "YMEYM.ActualDiskSoftGerm20261016.u0",
+          "YMEYM.ActualDiskSoftGerm20261016.uLit",
+          "YMEYM.ActualDiskSoftGerm20261016.leg0",
+          "YMEYM.ActualDiskSoftGerm20261016.leg1",
+          "YMEYM.ActualDiskSoftGerm20261016.wardHard",
+          "YMEYM.ActualDiskSoftGerm20261016.uW",
+          "YMEYM.ActualDiskSoftGerm20261016.leg0_ne_leg1",
+          "YMEYM.ActualDiskSoftGerm20261016.shifted_zero",
+          "YMEYM.ActualDiskSoftGerm20261016.null_of_admissible",
+          "YMEYM.ActualDiskSoftGerm20261016.litSoft_eq",
+          "YMEYM.ActualDiskSoftGerm20261016.copyWave_eq",
+          "YMEYM.ActualDiskSoftGerm20261016.u0_embed",
+          "YMEYM.ActualDiskSoftGerm20261016.u0_null",
+          "YMEYM.ActualDiskSoftGerm20261016.copyWave_hard",
+          "YMEYM.ActualDiskSoftGerm20261016.copyWave_soft",
+          "YMEYM.ActualDiskSoftGerm20261016.copyWave_null",
+          "YMEYM.ActualDiskSoftGerm20261016.litSoft_null",
+          "YMEYM.ActualDiskSoftGerm20261016.litHard_null",
+          "YMEYM.ActualDiskSoftGerm20261016.prop_lit",
+          "YMEYM.ActualDiskSoftGerm20261016.uLit_analytic",
+          "YMEYM.ActualDiskSoftGerm20261016.uLit_zero_ne",
+          "YMEYM.ActualDiskSoftGerm20261016.litHard_zero",
+          "YMEYM.ActualDiskSoftGerm20261016.endpointHard_ne_zero",
+          "YMEYM.ActualDiskSoftGerm20261016.endpointFull_soft",
+          "YMEYM.ActualDiskSoftGerm20261016.endpointFull_sum",
+          "YMEYM.ActualDiskSoftGerm20261016.endpointFull_null",
+          "YMEYM.ActualDiskSoftGerm20261016.endpoint_pair_ne",
+          "YMEYM.ActualDiskSoftGerm20261016.ymNumerator",
+          "YMEYM.ActualDiskSoftGerm20261016.fLinear",
+          "YMEYM.ActualDiskSoftGerm20261016.hardWave",
+          "YMEYM.ActualDiskSoftGerm20261016.hardRep"
+        ]
+      },
+      "historical_source": "formal/extensions/actual-disk-soft-germ-20261016/ActualDiskSoftGermDefs20261016.lean",
+      "historical_source_sha256": "4efc88e5a73e2006a6efd2a349ce74dbfa1458b651ce0aa23973018ed0f6579e",
+      "imports": [
+        "YMEYM.MinkowskiMomentCurve20261016"
+      ],
+      "module": "YMEYM.ActualDiskSoftGermDefs20261016",
+      "path": "YMEYM/ActualDiskSoftGermDefs20261016.lean",
+      "sha256": "db4a96954b96d96bf83b902da55526cb9531a491cd3f662dcfc38fa868378105"
+    },
+    {
+      "bytes": 687,
+      "copied_byte_interval": [
+        1075,
+        1185
+      ],
+      "copied_interval_sha256": "dec9557c3492d8c6fea8cf61c25bd380e78b8806b473fdee8809a9092dbb17c3",
+      "exact_copied_declarations": [
+        "dot_eta10"
+      ],
+      "historical_source": "formal/extensions/actual-h2-disk-row-20261018/H2DiskV10Frame20261018.lean",
+      "historical_source_sha256": "54e860e371e4c026914ffe52cee34f96f3573ddcd5a01eac7d39c020da0eaf58",
+      "imports": [
+        "YMEYM.TensorGenerators275",
+        "YMEYM.ActualDiskSoftGermDefs20261016"
+      ],
+      "module": "YMEYM.DRFrameV10",
+      "path": "YMEYM/DRFrameV10.lean",
+      "sha256": "605ee8f0b0c944a7fa632a666f688dc76c3b5955f0a300d53b5bea6f4d0f21a2"
+    },
+    {
+      "bytes": 4372,
+      "changes": [],
+      "declaration_level_pruning": {
+        "kept_declarations": {
+          "YMEYM.TensorNaturality275.bin_map": {
+            "original_bytes": [
+              3423,
+              3665
+            ],
+            "original_line": 79,
+            "sha256": "a19667ba4b0b95e33e829fbdae7caf1f79a641a8e8592d4ff0a587800a1efda7"
+          },
+          "YMEYM.TensorNaturality275.currentFuel_map": {
+            "original_bytes": [
+              6988,
+              7409
+            ],
+            "original_line": 155,
+            "sha256": "2e2a390303d4d3c095c58519fbef3f0832bc10f956502c5041c17dae37f5f8fc"
+          },
+          "YMEYM.TensorNaturality275.current_map": {
+            "original_bytes": [
+              7410,
+              7622
+            ],
+            "original_line": 165,
+            "sha256": "37bd019159722fcee438d4998d80cdf90bcc290b1002ab4582da97f46ced48fb"
+          },
+          "YMEYM.TensorNaturality275.dot_map": {
+            "original_bytes": [
+              2726,
+              2979
+            ],
+            "original_line": 63,
+            "sha256": "18cce3e393e3960aff98c547acbe7473ea6e2aedd4c251484195c8da4953241d"
+          },
+          "YMEYM.TensorNaturality275.gram": {
+            "original_bytes": [
+              16690,
+              16801
+            ],
+            "original_line": 379,
+            "sha256": "9d23217eaf684a7e6f9ec13bd1cae059fdccd300ae443405ed14746526899285"
+          },
+          "YMEYM.TensorNaturality275.mom_map": {
+            "original_bytes": [
+              2980,
+              3219
+            ],
+            "original_line": 68,
+            "sha256": "479bad16371571978ca4db113fe90595a5591ce1ff438ce2d89ade6eda741003"
+          },
+          "YMEYM.TensorNaturality275.mulVec_list_sum": {
+            "original_bytes": [
+              1641,
+              1906
+            ],
+            "original_line": 35,
+            "sha256": "3364430ac4d6abda4dab5187e20697f8c46f473113d31f6e68fc9cd8cb945db0"
+          },
+          "YMEYM.TensorNaturality275.numerWith_map": {
+            "original_bytes": [
+              6447,
+              6987
+            ],
+            "original_line": 140,
+            "sha256": "6b9b5be3409dc2fb101c6c35bfb90db2091776b29cd4736ef21377a1e617186c"
+          },
+          "YMEYM.TensorNaturality275.numer_map": {
+            "original_bytes": [
+              7623,
+              7837
+            ],
+            "original_line": 169,
+            "sha256": "681b4cef1ae7bef9abc86843ac1c03d63f5a15b164270833f14653bd77846f3b"
+          },
+          "YMEYM.TensorNaturality275.slotMatrix": {
+            "original_bytes": [
+              16847,
+              16933
+            ],
+            "original_line": 382,
+            "sha256": "d5d20c054b4683ad481fb5279e682f8ed8bcaf00c86b5e650d7933d605c53d71"
+          },
+          "YMEYM.TensorNaturality275.slotMatrix_isometry": {
+            "original_bytes": [
+              16934,
+              17468
+            ],
+            "original_line": 384,
+            "sha256": "e53210eb6ce12590ac4062aa78a891999d159a354f9ed76e53dd71990d09bb6f"
+          },
+          "YMEYM.TensorNaturality275.tri_map": {
+            "original_bytes": [
+              3666,
+              3868
+            ],
+            "original_line": 83,
+            "sha256": "34f606fa839c173108cb48786d91b67c6be1fa5221140c9a86c982ea6a256dd0"
+          },
+          "YMEYM.TensorNaturality275.ymAmp_map": {
+            "original_bytes": [
+              8737,
+              8967
+            ],
+            "original_line": 192,
+            "sha256": "a6d8aae1f67c0815bec36a3825216e4b0272004e91790b3dd58b11fe37184c2f"
+          }
+        },
+        "removed_declarations": [
+          "YMEYM.TensorNaturality275.conj_list_sum",
+          "YMEYM.TensorNaturality275.vecMulVec_map",
+          "YMEYM.TensorNaturality275.wedge_map",
+          "YMEYM.TensorNaturality275.mom_add_map",
+          "YMEYM.TensorNaturality275.conj_mul_conj",
+          "YMEYM.TensorNaturality275.trace_conj",
+          "YMEYM.TensorNaturality275.tmul_map",
+          "YMEYM.TensorNaturality275.phi_mul",
+          "YMEYM.TensorNaturality275.trace_phi",
+          "YMEYM.TensorNaturality275.t8_conj",
+          "YMEYM.TensorNaturality275.t8F_conj",
+          "YMEYM.TensorNaturality275.comp_update",
+          "YMEYM.TensorNaturality275.t8F_update_conj",
+          "YMEYM.TensorNaturality275.fieldRaw_map",
+          "YMEYM.TensorNaturality275.field_map",
+          "YMEYM.TensorNaturality275.blockFields_map",
+          "YMEYM.TensorNaturality275.f4Amp_map",
+          "YMEYM.TensorNaturality275.density_map",
+          "YMEYM.TensorNaturality275.hnumerWith_map",
+          "YMEYM.TensorNaturality275.hcurrentFuel_map",
+          "YMEYM.TensorNaturality275.hcurrent_map",
+          "YMEYM.TensorNaturality275.hnumer_map",
+          "YMEYM.TensorNaturality275.hfieldRaw_map",
+          "YMEYM.TensorNaturality275.mixedYM_map",
+          "YMEYM.TensorNaturality275.volPiece_map",
+          "YMEYM.TensorNaturality275.metPiece_map",
+          "YMEYM.TensorNaturality275.respPiece_map",
+          "YMEYM.TensorNaturality275.mixedF4_map",
+          "YMEYM.TensorNaturality275.Pdisk_map",
+          "YMEYM.TensorNaturality275.splitMom_map",
+          "YMEYM.TensorNaturality275.splitPol_map",
+          "YMEYM.TensorNaturality275.qOmega_map",
+          "YMEYM.TensorNaturality275.Tdisk_map",
+          "YMEYM.TensorNaturality275.Ecov_map",
+          "YMEYM.TensorNaturality275.Delta_map",
+          "YMEYM.TensorNaturality275.slotMatrix_mulVec_single",
+          "YMEYM.TensorNaturality275.ymAmp_slot",
+          "YMEYM.TensorNaturality275.f4Amp_slot",
+          "YMEYM.TensorNaturality275.mixedYM_slot",
+          "YMEYM.TensorNaturality275.mixedF4_slot",
+          "YMEYM.TensorNaturality275.Tdisk_slot",
+          "YMEYM.TensorNaturality275.Ecov_slot",
+          "YMEYM.TensorNaturality275.Delta_slot",
+          "YMEYM.TensorNaturality275.ymAmp_eq_of_gram_eq",
+          "YMEYM.TensorNaturality275.f4Amp_eq_of_gram_eq",
+          "YMEYM.TensorNaturality275.mixedYM_eq_of_gram_eq",
+          "YMEYM.TensorNaturality275.mixedF4_eq_of_gram_eq",
+          "YMEYM.TensorNaturality275.Tdisk_eq_of_gram_eq",
+          "YMEYM.TensorNaturality275.Ecov_eq_of_gram_eq",
+          "YMEYM.TensorNaturality275.Delta_eq_of_gram_eq"
+        ]
+      },
+      "historical_source": "formal/continuations/tensor-generators-275/TensorNaturality275.lean",
+      "historical_source_sha256": "d9e3cd9a3fea818a000b8c4ad645297974b255e99873358be28f5033d4c36643",
+      "imports": [
+        "YMEYM.TensorGenerators275"
+      ],
+      "module": "YMEYM.TensorNaturality275",
+      "path": "YMEYM/TensorNaturality275.lean",
+      "sha256": "8dcac810be0b22a1e7984b262d7a3bb4179e4ddd5d68bba8178a3f78659b3e96"
+    },
+    {
+      "bytes": 7492,
+      "changes": [
+        {
+          "original": "import YMEYM.H2DiskV10Frame20261018",
+          "successor": "import YMEYM.DRFrameV10\nimport YMEYM.TensorNaturality275"
+        },
+        {
+          "original": "open Matrix TensorGenerators275 TensorNaturality275 H2DiskDR20261018",
+          "successor": "open Matrix TensorGenerators275 TensorNaturality275 DRFrame"
+        }
+      ],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-alln-20261018/DRPureV10Amplitude20261018.lean",
+      "historical_source_sha256": "5e129f7e9b05502663239a81cc29dcc1609c289130dc058864f43c98401fc742",
+      "imports": [
+        "YMEYM.DRPureAmplitude20261018",
+        "YMEYM.DRFrameV10",
+        "YMEYM.TensorNaturality275"
+      ],
+      "module": "YMEYM.DRPureV10Amplitude20261018",
+      "path": "YMEYM/DRPureV10Amplitude20261018.lean",
+      "sha256": "7f514dd4a75ce80b660dba7f9490f28911c84b14cf1cfa692ff072a5997d99b9"
+    },
+    {
+      "bytes": 5016,
+      "changes": [
+        {
+          "original": "open Matrix TensorGenerators275 H2DiskDR20261018",
+          "successor": "open Matrix TensorGenerators275 DRFrame"
+        }
+      ],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-transport-20261018/DRArbitraryAnchor20261018.lean",
+      "historical_source_sha256": "960de969fc2526e53ce30120585ed6fcf52397ac3760d3189afd1310e621776c",
+      "imports": [
+        "YMEYM.DRPureV10Amplitude20261018"
+      ],
+      "module": "YMEYM.DRArbitraryAnchor20261018",
+      "path": "YMEYM/DRArbitraryAnchor20261018.lean",
+      "sha256": "c728e2c1d1fe1836dd852e18abbb3449bf452168b69feb737cdd5d987ef0fc60"
+    },
+    {
+      "bytes": 13990,
+      "changes": [],
+      "historical_source": "formal/continuations/cayley-reroot-010/CayleyRerootSplits.lean",
+      "historical_source_sha256": "ba4d36f0c83a47ea00a7cf4b091bfd1287a49b40003e6fbd96c566aebea265bc",
+      "imports": [
+        "YMEYM.CayleyTrees"
+      ],
+      "module": "YMEYM.CayleyRerootSplits",
+      "path": "YMEYM/CayleyRerootSplits.lean",
+      "sha256": "ba4d36f0c83a47ea00a7cf4b091bfd1287a49b40003e6fbd96c566aebea265bc"
+    },
+    {
+      "bytes": 15930,
+      "changes": [],
+      "historical_source": "formal/continuations/cayley-reroot-010/CayleyReroot.lean",
+      "historical_source_sha256": "2ac7d0e6d08a23b03c06b3bba2c1a13de39945cd1152deb15cb086b878545204",
+      "imports": [
+        "YMEYM.CayleyRerootSplits"
+      ],
+      "module": "YMEYM.CayleyReroot",
+      "path": "YMEYM/CayleyReroot.lean",
+      "sha256": "2ac7d0e6d08a23b03c06b3bba2c1a13de39945cd1152deb15cb086b878545204"
+    },
+    {
+      "bytes": 3704,
+      "changes": [],
+      "historical_source": "formal/continuations/actual-vector-cyclic-283-20261002/ActualVectorCyclic283F4.lean",
+      "historical_source_sha256": "bce354fd3853650e0dba874c814e050fd3abed726c12b396e7ec4484fabad72c",
+      "imports": [
+        "YMEYM.TensorGenerators275"
+      ],
+      "module": "YMEYM.ActualVectorCyclic283F4",
+      "path": "YMEYM/ActualVectorCyclic283F4.lean",
+      "sha256": "bce354fd3853650e0dba874c814e050fd3abed726c12b396e7ec4484fabad72c"
+    },
+    {
+      "bytes": 13092,
+      "changes": [],
+      "historical_source": "formal/continuations/actual-vector-cyclic-283-20261002/ActualVectorCyclic283YM.lean",
+      "historical_source_sha256": "89963485f85a800bc8d8f85d4ee2c7375784087d42a3bd22aabd5377180ddba2",
+      "imports": [
+        "YMEYM.ActualVectorCyclic283F4",
+        "YMEYM.TensorWardYM282Gauge"
+      ],
+      "module": "YMEYM.ActualVectorCyclic283YM",
+      "path": "YMEYM/ActualVectorCyclic283YM.lean",
+      "sha256": "89963485f85a800bc8d8f85d4ee2c7375784087d42a3bd22aabd5377180ddba2"
+    },
+    {
+      "bytes": 2357,
+      "changes": [],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-transport-20261018/DRCayleyCyclic20261018.lean",
+      "historical_source_sha256": "e73dc38b13a0d98c7f6a9e7387cbc517895455da0f9ce35b4095b8cfe829a44c",
+      "imports": [
+        "YMEYM.CayleyReroot",
+        "YMEYM.ActualVectorCyclic283YM"
+      ],
+      "module": "YMEYM.DRCayleyCyclic20261018",
+      "path": "YMEYM/DRCayleyCyclic20261018.lean",
+      "sha256": "e73dc38b13a0d98c7f6a9e7387cbc517895455da0f9ce35b4095b8cfe829a44c"
+    },
+    {
+      "bytes": 7365,
+      "changes": [
+        {
+          "original": "open Matrix TensorGenerators275 H2DiskDR20261018",
+          "successor": "open Matrix TensorGenerators275 DRFrame"
+        }
+      ],
+      "historical_source": "formal/extensions/actual-pure-ym-dr-transport-20261018/DRCyclicAnchors20261018.lean",
+      "historical_source_sha256": "3572ce1a42a0948eb52c1cd24dc768ec9351dc81a7e8f5b21adb2faaebc74173",
+      "imports": [
+        "YMEYM.DRArbitraryAnchor20261018",
+        "YMEYM.DRCayleyCyclic20261018"
+      ],
+      "module": "YMEYM.DRCyclicAnchors20261018",
+      "path": "YMEYM/DRCyclicAnchors20261018.lean",
+      "sha256": "3e12b0b456d535302d3ed95b40be0b7fd6bc9a2257ecae596fe0c505a8fe5ec1"
+    }
+  ],
+  "removed_historical_modules": [
+    "YMEYM.ActionArcList20261016",
+    "YMEYM.ActionClearedNumerator20261016",
+    "YMEYM.ActionCutIdentity20261016",
+    "YMEYM.ActionCutVanishingBridge20261016",
+    "YMEYM.ActionPolynomialVertex20261016",
+    "YMEYM.ActualArcEulerOddSplits20261015",
+    "YMEYM.ActualArcOrderedBG20261015",
+    "YMEYM.ActualArcProductCoefficient20261015",
+    "YMEYM.ActualAttachmentSimple20261016",
+    "YMEYM.ActualChannelEvaluation20261016",
+    "YMEYM.ActualChiCurrent20261014",
+    "YMEYM.ActualChiSourceCoefficient20261014",
+    "YMEYM.ActualCurrentTraceBridge20261014",
+    "YMEYM.ActualCutReindex20261016",
+    "YMEYM.ActualD4CutRegularity20261016",
+    "YMEYM.ActualFourStateSeed20261018",
+    "YMEYM.ActualFourStateSource20261018",
+    "YMEYM.ActualFourierArcCoefficients20261014",
+    "YMEYM.ActualGenericPrincipalOpen20261016",
+    "YMEYM.ActualJetTraceWords20261014",
+    "YMEYM.ActualKineticEuler20261014",
+    "YMEYM.ActualMinkowskiShell20261016",
+    "YMEYM.ActualPlanarBG20261015",
+    "YMEYM.ActualShellCut20261016",
+    "YMEYM.ActualShellDomain20261016",
+    "YMEYM.ActualSimpleChannel20261016",
+    "YMEYM.AffineQuadricDimension",
+    "YMEYM.ArcOddSplits20261015",
+    "YMEYM.ArcPositionPolynomial20261014",
+    "YMEYM.ArcTraceAssembly20261014",
+    "YMEYM.ArcWordVertex20261015",
+    "YMEYM.CanonicalCircleContext20261016",
+    "YMEYM.CayleyContractedDensity20261014",
+    "YMEYM.CayleyCurrentCharge20261014",
+    "YMEYM.CayleyCurrentWords20261014",
+    "YMEYM.CayleyCyclicArcSupport20261014",
+    "YMEYM.CayleyDensityContractions20261014",
+    "YMEYM.CayleyDensityHomogeneous20261014",
+    "YMEYM.CayleyEulerCharge20261014",
+    "YMEYM.CayleyEulerDescent20261014",
+    "YMEYM.CayleyEvenDensity20261014",
+    "YMEYM.CayleyExternalCurrent20261014",
+    "YMEYM.CayleyExternalGeometry20261014",
+    "YMEYM.CayleyExternalMetric20261014",
+    "YMEYM.CayleyFiniteEulerWard20261014",
+    "YMEYM.CayleyGeneratorNaturality20261014",
+    "YMEYM.CayleyGeometricHilbert20261014",
+    "YMEYM.CayleyGeometrySubstitution20261014",
+    "YMEYM.CayleyKineticQuadratic20261014",
+    "YMEYM.CayleyLowOrders20261014",
+    "YMEYM.CayleyOddProperCurrent20261014",
+    "YMEYM.CayleyTermCount20261014",
+    "YMEYM.CayleyTraceWordAdapter20261014",
+    "YMEYM.CayleyWordMatrix20261014",
+    "YMEYM.ChiFourier20261014",
+    "YMEYM.CoefficientSubring20261015",
+    "YMEYM.ConcreteOddArcBG20261015",
+    "YMEYM.ConcreteOddArcCurrent20261015",
+    "YMEYM.ConcreteOddArcField20261015",
+    "YMEYM.ConcreteOddArcRing20261015",
+    "YMEYM.ConservedPositionEquiv20261016",
+    "YMEYM.ContextLeaves20261016",
+    "YMEYM.ContextRelabel20261016",
+    "YMEYM.ContractedCircleDictionary20261016",
+    "YMEYM.ContractedForestWeights20261016",
+    "YMEYM.ContractedMomentumDictionary20261016",
+    "YMEYM.ContractedSourceSum20261016",
+    "YMEYM.CoprimeLeading",
+    "YMEYM.CurrentPositionDictionary20261014",
+    "YMEYM.CurrentWordMap20261015",
+    "YMEYM.CutChannelSeparation",
+    "YMEYM.CycleArcCombinatorics20261014",
+    "YMEYM.CycleChargePolynomial20261014",
+    "YMEYM.CyclicColorEvaluation20261014",
+    "YMEYM.CyclicEulerJetProperties20261015",
+    "YMEYM.CyclicEulerUniqueness20261015",
+    "YMEYM.CyclicIntervalIndex20261014",
+    "YMEYM.CyclicOrbitSum20261015",
+    "YMEYM.CyclicPositionDerivation20261014",
+    "YMEYM.CyclicPositionOrbit20261015",
+    "YMEYM.CyclicSourceCounting20261014",
+    "YMEYM.CyclicSourceResponse20261014",
+    "YMEYM.CyclicWordDictionary20261016",
+    "YMEYM.D4CanonicalOtherChannel20261016",
+    "YMEYM.D4CutOrientation20261016",
+    "YMEYM.D4CutPositions20261016",
+    "YMEYM.D4MetricOtherChannel20261016",
+    "YMEYM.D4OtherChannelOrder20261016",
+    "YMEYM.DescendedEulerJet20261015",
+    "YMEYM.DescendedWordFactorization20261015",
+    "YMEYM.DiskChannelList20261016",
+    "YMEYM.DiskLowerSource20261016",
+    "YMEYM.DiskNumeratorExistence20261016",
+    "YMEYM.DiskSeedInputs20261017",
+    "YMEYM.DiskSewingResidue20261016",
+    "YMEYM.EulerCoefficientMap20261015",
+    "YMEYM.ExternalChiMetric20261014",
+    "YMEYM.FieldJetEmbedding20261014",
+    "YMEYM.FiniteStress20261014",
+    "YMEYM.FixedSumCoordinateTransfer",
+    "YMEYM.FixedSumDimension",
+    "YMEYM.FixedSumGeometryCoordinates",
+    "YMEYM.FixedSumGroebner",
+    "YMEYM.FixedSumJacobian",
+    "YMEYM.FixedSumMetricBridge",
+    "YMEYM.FixedSumPrime",
+    "YMEYM.FixedSumPrimeCoordinates",
+    "YMEYM.FixedSumPrimeIrreducible",
+    "YMEYM.FixedSumPrimeSetup",
+    "YMEYM.FixedSumRegular",
+    "YMEYM.FixedSumTheorem",
+    "YMEYM.FixedSumThirdLeg",
+    "YMEYM.FixedSumThirdLegCoordinates",
+    "YMEYM.FullCutCancellation20261016",
+    "YMEYM.FullCutVanishing20261016",
+    "YMEYM.FullShellElimination20261016",
+    "YMEYM.FullShellHomogeneousPolynomiality20261016",
+    "YMEYM.FullShellPolynomiality20261016",
+    "YMEYM.GenericChannelPolynomial20261015",
+    "YMEYM.GenericCutDeformation20261016",
+    "YMEYM.GenericResidueAgreement20261016",
+    "YMEYM.GlobalContractedWeights20261016",
+    "YMEYM.H2DiskDRFrame20261018",
+    "YMEYM.H2DiskKinematics20261018",
+    "YMEYM.H2DiskPhysicalDomain20261018",
+    "YMEYM.H2DiskV10Frame20261018",
+    "YMEYM.HardChannelDomain",
+    "YMEYM.HomogeneousQuotientLift20261016",
+    "YMEYM.JetFactorDegree20261014",
+    "YMEYM.JetFourierEvaluation20261014",
+    "YMEYM.JetFourierNoether20261014",
+    "YMEYM.JetFourierSquarefree20261014",
+    "YMEYM.LaurentChannelEndpoint20261016",
+    "YMEYM.MappedActualCurrent20261015",
+    "YMEYM.MappedEulerJet20261015",
+    "YMEYM.MappedOrderedBG20261015",
+    "YMEYM.MarkedEdgeJet20261015",
+    "YMEYM.MixedCenterNaturality20261016",
+    "YMEYM.NullParentReflection",
+    "YMEYM.OddArcLocalization20261015",
+    "YMEYM.OrderedBGFuel20261015",
+    "YMEYM.OrderedBGMap20261015",
+    "YMEYM.OutsidePosition20261016",
+    "YMEYM.ParentChart",
+    "YMEYM.ParentChartBaseChange",
+    "YMEYM.PhysicalChannelCodimension",
+    "YMEYM.PhysicalChannelCoordinates",
+    "YMEYM.PhysicalChannelDimension",
+    "YMEYM.PhysicalChannelGroebner",
+    "YMEYM.PhysicalChannelLabels",
+    "YMEYM.PhysicalChannelMetricTransfer",
+    "YMEYM.PhysicalChannelPrime",
+    "YMEYM.PhysicalChannelRegular",
+    "YMEYM.PhysicalChannelRegularLocus",
+    "YMEYM.PhysicalChannelReindex",
+    "YMEYM.PhysicalChannelSaturation",
+    "YMEYM.PhysicalChartExtension20261016",
+    "YMEYM.PhysicalContactWeights20261016",
+    "YMEYM.PhysicalEulerJet20261015",
+    "YMEYM.PhysicalOddArcOrdered20261015",
+    "YMEYM.PhysicalOddArcSource20261015",
+    "YMEYM.PionOnlyStress20261014",
+    "YMEYM.PlanarContraction20261015",
+    "YMEYM.PlanarCoupling20261015",
+    "YMEYM.PlanarCutEnumeration20261015",
+    "YMEYM.PlanarCutWeights20261015",
+    "YMEYM.PlanarMarkedEdge20261015",
+    "YMEYM.PlanarPartition20261015",
+    "YMEYM.PlanarPhysicalEdges20261015",
+    "YMEYM.PlanarTreeCore20261015",
+    "YMEYM.PlanarTreeEnumeration20261015",
+    "YMEYM.PlanarTreeWeights20261015",
+    "YMEYM.PlanarTwoChiSource20261015",
+    "YMEYM.PolynomialOddComposition20261014",
+    "YMEYM.PolynomialPairProbe20261014",
+    "YMEYM.PolynomialProperOrder20261014",
+    "YMEYM.PositionalEdgeUniqueness20261016",
+    "YMEYM.PositionalTreeOrbits20261015",
+    "YMEYM.PrincipalDomain",
+    "YMEYM.ProperEulerCurrentStep20261014",
+    "YMEYM.ProperEulerFiniteCurrent20261014",
+    "YMEYM.ProperEulerFourierModes20261014",
+    "YMEYM.ProperEulerOffShell20261015",
+    "YMEYM.ProperEulerSquarefreeBridge20261014",
+    "YMEYM.QTDSFormalSeries120",
+    "YMEYM.QTDSLocalAlgebra119",
+    "YMEYM.QTDSWordDerivation121",
+    "YMEYM.RegularDomainWitness20261015",
+    "YMEYM.RegularImage20261016",
+    "YMEYM.RegularSequenceDimension",
+    "YMEYM.SimpleChannelPolynomial20261016",
+    "YMEYM.SixPointLift20261016",
+    "YMEYM.SourceRecursionFromWords20261015",
+    "YMEYM.SquarefreeTraceCongruence20261014",
+    "YMEYM.TensorCharacterDomain",
+    "YMEYM.TraceOpenEuler20261014",
+    "YMEYM.TraceWordPDeriv20261014",
+    "YMEYM.TwoChiExplicitSource20261015",
+    "YMEYM.TwoChiFourState20261015",
+    "YMEYM.TwoChiIdxWords20261015",
+    "YMEYM.TwoChiMarkedSource20261015",
+    "YMEYM.TwoChiOrderedSource20261015",
+    "YMEYM.TwoChiSixState20261015",
+    "YMEYM.TwoChiSourceRecursion20261015",
+    "YMEYM.TwoChiStressWords20261015",
+    "YMEYM.TwoChiVertexEvaluation20261015",
+    "YMEYM.TwoChiWordLength20261015",
+    "YMEYM.TwoClosedInvariantHilbert20261014",
+    "YMEYM.TwoClosedSecondJetNoether20261014",
+    "YMEYM.TwoMomentumDimension",
+    "YMEYM.TwoMomentumRegular",
+    "YMEYM.TwoMomentumResidue",
+    "YMEYM.UsedEdgeSupport20261016",
+    "YMEYM.VariableMetricBaseChange20261014",
+    "YMEYM.VariableMetricConnection20261014",
+    "YMEYM.VariableMetricDensity20261014",
+    "YMEYM.VariableMetricGeometry20261014",
+    "YMEYM.VariableMetricIBP20261014",
+    "YMEYM.WeightedOrder",
+    "YMEYM.WittLocalization"
+  ],
+  "roots": [
+    "YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley",
+    "YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley"
+  ],
+  "union_with_scalar_module_count": 674
+}

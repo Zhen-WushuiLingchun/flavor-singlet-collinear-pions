@@ -1,0 +1,217 @@
+{
+  "groups": {
+    "disk_bg": {
+      "assertions_each": 62,
+      "exact_common_blocks": [
+        "beta",
+        "n4",
+        "n5",
+        "singular_endpoint",
+        "vertex_word_terms"
+      ],
+      "status": "CROSS_CAS_CHECKED",
+      "steps": {
+        "sympy": {
+          "exit_code": 0,
+          "seconds": 2.97,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "92632dac98601525d56ec926d9d0a37e7e174f247e88a884a47de95e29ca9d42"
+        },
+        "wolfram": {
+          "exit_code": 0,
+          "seconds": 3.701,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "dbed5936d2879a47ad2d72f9def78d6ac2ae58715e338affb0c7c9741f987d61"
+        }
+      },
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+    },
+    "dr_action": {
+      "assertions": {
+        "sympy": 316,
+        "wolfram": 100
+      },
+      "compared_values": 53,
+      "exact_cut": {
+        "cut8.cayley_left": "70",
+        "cut8.cayley_product": "-295470/233",
+        "cut8.cayley_residue": "295470/233",
+        "cut8.cayley_right": "-4221/233",
+        "cut8.other_channels_nonzero": "19",
+        "cut8.s123": "tau",
+        "cut8.vector_projector": "295470/233",
+        "cut8.ym_left": "70",
+        "cut8.ym_product": "295470/233",
+        "cut8.ym_residue": "295470/233",
+        "cut8.ym_right": "4221/233"
+      },
+      "status": "CROSS_CAS_CHECKED",
+      "steps": {
+        "sympy": {
+          "exit_code": 0,
+          "seconds": 1.169,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "c7562dbc76010432a35b3ab936863bf669363a507449912bf7a3ba737ba4b410"
+        },
+        "wolfram": {
+          "exit_code": 0,
+          "seconds": 2.412,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "54320c9c8515245a3283164f5223f6ea1fc07b3e3762bd9572e333aa80db927e"
+        }
+      },
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+    },
+    "gap": {
+      "exact_results": [
+        {
+          "H1C_residual": "0",
+          "divider_leading_residuals": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gap_leading_residuals": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "leading_terms": 16,
+          "mixed_gram_rank": 6,
+          "n": 8,
+          "nonzero_odd_channels": 37,
+          "omit_first_H1_term_residual": "599573862856965229434643993/1352589816602873931264"
+        },
+        {
+          "H1C_residual": "0",
+          "divider_leading_residuals": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gap_leading_residuals": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "leading_terms": 64,
+          "mixed_gram_rank": 8,
+          "n": 10,
+          "nonzero_odd_channels": 94,
+          "omit_first_H1_term_residual": "-36781544215607186491225945755647613931260509724271539723697414299536647456185798483996636361597/160810997426282281180545333609616882170400076094603041701724697436562552335251241943040"
+        }
+      ],
+      "status": "CROSS_CAS_CHECKED",
+      "steps": {
+        "sympy": {
+          "exit_code": 0,
+          "seconds": 1.001,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "acdefac95ed527df2f66f6783c10a2e0c54ad66a5dac1119f1b7156d037130b1"
+        },
+        "wolfram": {
+          "exit_code": 0,
+          "seconds": 2.242,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "02095d627339e8aeada305647a01e306ab090ffd876e1e448e146adecd8bc7c2"
+        }
+      },
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+    },
+    "phase_soft": {
+      "compared_values": 61,
+      "explicit_output_normalizations": [
+        "current_three_claim_residual",
+        "phase_flip_exponent_only_control_at_zero",
+        "disk_four_gluon_orderings",
+        "adjacent_naive_zero_negative_control",
+        "soft_n6_small_blocks",
+        "soft_n8_small_blocks"
+      ],
+      "soft_eps2_witnesses": {
+        "soft_n6_equal_split_eps2_witness": "27/13",
+        "soft_n8_equal_split_eps2_witness": "-172010771/13057902"
+      },
+      "status": "CROSS_CAS_CHECKED",
+      "steps": {
+        "sympy": {
+          "exit_code": 0,
+          "seconds": 1.617,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "22c49fbd2f92f5017a2cb973c9fdd2e6382b8b38f253dbe8c3d35b63af994ed0"
+        },
+        "wolfram": {
+          "exit_code": 0,
+          "seconds": 2.156,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b65a18d984d784e514d3159c2790d444022925fd318782b0dc1f01b2987e4153"
+        }
+      },
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+    },
+    "qtds": {
+      "exact_fields": [
+        "current_residual",
+        "six_pion_residual",
+        "wrong_current_sign_residual",
+        "wrong_exchange_sign_detected",
+        "contact_difference_coefficients",
+        "current_local_pieces_coefficients"
+      ],
+      "monomials": 9,
+      "status": "CROSS_CAS_CHECKED",
+      "steps": {
+        "dual": {
+          "exit_code": 0,
+          "seconds": 2.77,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2fb7d9e1427f0d68ae38c97a24466bbc9751b62eb213007526308f7d60c8fa57"
+        }
+      },
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+    },
+    "seed": {
+      "comparison_sha256": "26104035e7bacabd4c2df047fa6efccfde8460ed9cd85b491f5c9252199818c4",
+      "lean_table_sha256": "46c297a702f78aa348afdeaaec34bca03aef97925bfdc22f8e3c4745fc0f1b65",
+      "status": "CROSS_CAS_CHECKED",
+      "steps": {
+        "compare": {
+          "exit_code": 0,
+          "seconds": 1.056,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "26104035e7bacabd4c2df047fa6efccfde8460ed9cd85b491f5c9252199818c4"
+        },
+        "sympy": {
+          "exit_code": 0,
+          "seconds": 10.919,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "de13cf0644abb0b5dc6514485b26a026bc6abd22d23e97d6e3310a1d207cc8cd"
+        },
+        "wolfram": {
+          "exit_code": 0,
+          "seconds": 4.832,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "538dec1253eba01dfb58694b95a63b5df81bb75299b149cdf7d3c7a5ab265184"
+        }
+      }
+    }
+  },
+  "python": "3.13.5",
+  "source_provenance_sha256": "6641eeef9661ee5696ec3c8206bc62b10f9dccdb43da38bde053016f252b5615",
+  "status": "CROSS_CAS_CHECKED",
+  "sympy": "1.14.0"
+}

@@ -1,0 +1,175 @@
+{
+  "checks": {
+    "disk_bg": {
+      "checked_scope": "Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.",
+      "equation_labels": [
+        "eq:period-computation",
+        "eq:open-four-period",
+        "eq:gd-z-normalization",
+        "eq:period-constant-insertion",
+        "eq:klt-one-propagator",
+        "eq:klt-product-residue"
+      ],
+      "files": [
+        {
+          "change": null,
+          "historical_sha256": "c524840d643e7e35fac73f43d026b1e9679adc541d2a31f36141033af7677d21",
+          "historical_source": "publication/v1.20/cas/disk_bg/generate.py",
+          "path": "disk_bg/generate.py",
+          "sha256": "c524840d643e7e35fac73f43d026b1e9679adc541d2a31f36141033af7677d21"
+        },
+        {
+          "change": null,
+          "historical_sha256": "cda991c8dd8bb81442631c13773d0a027219f979c998d647ff2ddd6c17271b05",
+          "historical_source": "publication/v1.20/cas/disk_bg/generate.wl",
+          "path": "disk_bg/generate.wl",
+          "sha256": "cda991c8dd8bb81442631c13773d0a027219f979c998d647ff2ddd6c17271b05"
+        }
+      ]
+    },
+    "dr_action": {
+      "checked_scope": "Independent tree generators for Klein-signature Yang–Mills copy/anchor and Cayley at regular n=4,6,8 and for the 4-by-6 cut at n=8. Ref07 helicity runs are separate vertex normalization controls. No CHY generation in this calculation.",
+      "equation_labels": [
+        "eq:chy-four-calibration",
+        "eq:chy-action-conversion",
+        "eq:scalar-pure-pion-cut-coefficients",
+        "eq:scalar-cut-phase"
+      ],
+      "files": [
+        {
+          "change": null,
+          "historical_sha256": "d0ed389443ed8bb3a99553381df0fb109ca1103a04ae23479e18091f8ad52535",
+          "historical_source": ".local/codex-block-revision-20261126/checks/ym/bg_sympy.py",
+          "path": "dr_action/bg_sympy.py",
+          "sha256": "d0ed389443ed8bb3a99553381df0fb109ca1103a04ae23479e18091f8ad52535"
+        },
+        {
+          "change": null,
+          "historical_sha256": "85ebec5aca7f15d15dcca0ea48e0596c35c71558cf7910cfbdff9471b4de447a",
+          "historical_source": ".local/codex-block-revision-20261126/checks/ym/planar_wolfram.wls",
+          "path": "dr_action/planar_wolfram.wls",
+          "sha256": "85ebec5aca7f15d15dcca0ea48e0596c35c71558cf7910cfbdff9471b4de447a"
+        }
+      ]
+    },
+    "gap": {
+      "checked_scope": "Exact leading kernel, fixed-gap row sums and divider sums on rank-6 and rank-8 Gram inputs at n=8,10. The half-residue proof remains separate.",
+      "equation_labels": [
+        "eq:scalar-same-side-gap-sum",
+        "eq:gd-cross-sum",
+        "eq:gd-source",
+        "eq:gd-half-zero"
+      ],
+      "files": [
+        {
+          "change": null,
+          "historical_sha256": "ec9953120aacd4fda7798470f92374c4a5c335072254d208f56a71d8df5b7045",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/phase-soft/leading_gap_sympy.py",
+          "path": "phase_soft/leading_gap_sympy.py",
+          "sha256": "ec9953120aacd4fda7798470f92374c4a5c335072254d208f56a71d8df5b7045"
+        },
+        {
+          "change": null,
+          "historical_sha256": "8654397865540d3a17d36988367ca5cd061ab8a5fb9f752b801e7fc0409dbcc2",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/phase-soft/leading_gap_wolfram.wls",
+          "path": "phase_soft/leading_gap_wolfram.wls",
+          "sha256": "8654397865540d3a17d36988367ca5cd061ab8a5fb9f752b801e7fc0409dbcc2"
+        }
+      ]
+    },
+    "phase_soft": {
+      "checked_scope": "Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.",
+      "equation_labels": [
+        "eq:disk-four-gluon-example",
+        "eq:gd-cross-sum",
+        "eq:scalar-gap-amplitude-expansion",
+        "eq:scalar-gap-normalization",
+        "eq:scalar-cut-phase",
+        "eq:chy-vector-matrix",
+        "eq:dr-pfaffian-phase",
+        "eq:chy-scale",
+        "eq:chy-four-calibration",
+        "eq:scalar-disk-conversion",
+        "eq:parent-c-soft"
+      ],
+      "files": [
+        {
+          "change": null,
+          "historical_sha256": "652da6e0f09b46beb989f44eaed73925bd5ae0c1045a3ca1f498d6edc51ce90b",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/phase-soft/phase_soft_sympy.py",
+          "path": "phase_soft/phase_soft_sympy.py",
+          "sha256": "652da6e0f09b46beb989f44eaed73925bd5ae0c1045a3ca1f498d6edc51ce90b"
+        },
+        {
+          "change": null,
+          "historical_sha256": "a99bed155f6db141b02d62e23daffe762a87094c246a8c41ac60f8d3c7604ae4",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/phase-soft/phase_soft_wolfram.wls",
+          "path": "phase_soft/phase_soft_wolfram.wls",
+          "sha256": "a99bed155f6db141b02d62e23daffe762a87094c246a8c41ac60f8d3c7604ae4"
+        }
+      ]
+    },
+    "qtds": {
+      "checked_scope": "Regular three-pion current and six-pion contact/exchange redistribution with exact monomial coefficients.",
+      "equation_labels": [
+        "eq:qtds-map",
+        "eq:qtds-vertices",
+        "eq:qtds-block-current",
+        "eq:qtds-current-dictionary"
+      ],
+      "files": [
+        {
+          "change": "Repository working directory parent index; calculation unchanged",
+          "historical_sha256": "304953c9d598e91d73c10086474339c59110d56f83a19b19531c995d02b78a30",
+          "historical_source": "publication/v1.20/cas/finite_source/examples/check.py",
+          "path": "finite_source/examples/check.py",
+          "sha256": "b091ea619b37523ab08db0a1b573c553381e147650817bcfd68f3e075a57588f"
+        },
+        {
+          "change": null,
+          "historical_sha256": "4d542dbaf2e25baa383280260895f6f43d72434ac187391e3a188fef2b1e14cb",
+          "historical_source": "publication/v1.20/cas/finite_source/examples/check_example.wl",
+          "path": "finite_source/examples/check_example.wl",
+          "sha256": "4d542dbaf2e25baa383280260895f6f43d72434ac187391e3a188fef2b1e14cb"
+        }
+      ]
+    },
+    "seed": {
+      "checked_scope": "Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.",
+      "equation_labels": [
+        "eq:five-state-normalization",
+        "eq:cayley-current-rules",
+        "eq:vector",
+        "eq:seed-absolute-normalization",
+        "eq:seed-cubic-pair",
+        "eq:seed-row-definitions",
+        "eq:main"
+      ],
+      "files": [
+        {
+          "change": null,
+          "historical_sha256": "32114fa7d825b94131a1c58cdc67bf154ccb8c0be89db7bddd65c03f707b85f5",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/seed/seed_sympy.py",
+          "path": "seed/seed_sympy.py",
+          "sha256": "32114fa7d825b94131a1c58cdc67bf154ccb8c0be89db7bddd65c03f707b85f5"
+        },
+        {
+          "change": null,
+          "historical_sha256": "a19120eebd35f124a0c90cf20ddae782ce39b6d75f03db98bb5a4414d122c371",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/seed/seed_wolfram.wls",
+          "path": "seed/seed_wolfram.wls",
+          "sha256": "a19120eebd35f124a0c90cf20ddae782ce39b6d75f03db98bb5a4414d122c371"
+        },
+        {
+          "change": null,
+          "historical_sha256": "5a72099ce770c044bf301686e53bccc2cd6b56c1188b1976c7509b44a58258a7",
+          "historical_source": ".local/codex-advisor-revision-20261126/cas/seed/compare_seed.py",
+          "path": "seed/compare_seed.py",
+          "sha256": "5a72099ce770c044bf301686e53bccc2cd6b56c1188b1976c7509b44a58258a7"
+        }
+      ]
+    }
+  },
+  "paper_candidate_sha256": "30d2f70e8608b93fad69c687c0f35eac9dc5bd5b2adf55a2341f84f41d361192",
+  "scope": "Finite and local scalar witnesses in the pre-hidden-zero manuscript"
+}

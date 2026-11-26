@@ -1,0 +1,7 @@
+*.lean -text whitespace=cr-at-eol
+*.py -text
+*.wl -text
+*.wls -text
+*.json -text
+*.tsv -text
+lean-toolchain -text
