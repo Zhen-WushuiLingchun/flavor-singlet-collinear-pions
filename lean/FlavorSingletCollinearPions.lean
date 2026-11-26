@@ -38,6 +38,7 @@ import YMEYM.HiddenZerosBulk
 import YMEYM.HiddenZerosDiskGeneric
 import YMEYM.HiddenZerosDiskPoints
 import YMEYM.HiddenZerosEight
+import YMEYM.HiddenZerosRootedSkinny
 import YMEYM.HiddenZerosSeven
 import YMEYM.HiddenZerosSevenReleases
 import YMEYM.HiddenZerosSource

@@ -19,6 +19,7 @@ run_cmd do
     (``PionProjection.HiddenZeros.sevenHardRelease, ``PionProjection.HiddenZeros.SevenHardReleaseContract),
     (``PionProjection.HiddenZeros.sevenReduced, ``PionProjection.HiddenZeros.SevenReducedContract),
     (``PionProjection.HiddenZeros.sevenSum, ``PionProjection.HiddenZeros.SevenSumContract),
+    (``PionProjection.HiddenZeros.skinnyZero, ``PionProjection.HiddenZeros.SkinnyZeroContract),
     (``PionProjection.HiddenZeros.skinny_reach, ``PionProjection.HiddenZeros.SkinnyReachContract),
     (``PionProjection.HiddenZeros.sourceRepresentationContract, ``PionProjection.HiddenZeros.SourceRepresentationContract),
     (``PionProjection.HiddenZeros.transportContract, ``PionProjection.HiddenZeros.TransportContract),

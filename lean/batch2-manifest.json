@@ -4,7 +4,7 @@
   "facade": {
     "path": "FlavorSingletCollinearPions.lean",
     "previous_sha256": "e499145285f3668ceaac75fecf36e6295d04233f4f2d8aee312629fb295e7674",
-    "sha256": "5571228ae616b931beaa4b207ef6398e1a70721cf11da11690fe7a92facf2ce9"
+    "sha256": "b5909246d89fbaacb70182e08e862c14490c34bdbd51280754254f08041e86f1"
   },
   "modules": {
     "YMEYM/HiddenZerosFixtures.lean": "d4a02650965e8d7702361067f33cde454c7e25c55928e72074a4f7ba05ce8bfd",
@@ -43,8 +43,15 @@
     "YMEYM/HiddenZerosEightRect4.lean": "52acda4c7a78c7bcdae5bda1e2188be86b77d5f98a8ca4157b314ed2c78e49bd",
     "YMEYM/HiddenZerosEightRotation.lean": "b07962f69377e4bafd00f6eec716cd17820bc1dc7833574b0d5c460a8fde98b9",
     "YMEYM/HiddenZerosEight.lean": "3681d076a93575e044e6404787d2899abcd7e6e5b056168c2097ba5a52815c59",
-    "YMEYM/HiddenZerosSevenReleases.lean": "3cbc26f485b42daffc963e3be075f65a734d628030aad6253c6ce51ba9f6fcb7",
     "YMEYM/HiddenZerosSourceLocal.lean": "28bedc5b4d77e2c5ba895c6c0ae74429d301a38ec12059029270c62f7d84b76d",
+    "YMEYM/HiddenZerosRootedInputs.lean": "8d9c9a6fe488daec531be63291b7865be33af156b68f5d56a219e4da9ec2318a",
+    "YMEYM/HiddenZerosRootedCuts.lean": "0d936b566f30f329a349b9445af58af929bbe4b2633138b5508b45e9de1bcd59",
+    "YMEYM/HiddenZerosRootedDirect.lean": "ce761b058d8c9cb4e017bf6fa2c09f9f1750c391289c2de9c9a0ee0932777a29",
+    "YMEYM/HiddenZerosRootedSkinnyGeometry.lean": "31a12db11bb53eb963be4433b3029cf6fb8790ec60e2891f7133de61db6b9950",
+    "YMEYM/HiddenZerosRootedSkinnyCurrent.lean": "eb8fde46fd9bf2df2952cfa14f6372ea60836bcdf4762e468ac7b3ee85863c81",
+    "YMEYM/HiddenZerosRootedFieldMap.lean": "66c6bee5095b434967504f2d29299427eaa9c405dbed101349ceade1208fe7ec",
+    "YMEYM/HiddenZerosRootedSkinny.lean": "04a4c72d669ad241d7680c547966dc5f77cd4c35f1677c143aded915da1c05c8",
+    "YMEYM/HiddenZerosSevenReleases.lean": "3cbc26f485b42daffc963e3be075f65a734d628030aad6253c6ce51ba9f6fcb7",
     "YMEYM/HiddenZerosSource.lean": "239267634bfa55fad3dc5436e8bc13d2a6a48bc806d9d3e3126e0081f75870da",
     "YMEYM/HiddenZerosQuarticNaturality.lean": "ddf4f8313da34a65b78cefb2979b90a3304e2916d1ca8b09751ffe4a2f364daa",
     "YMEYM/HiddenZerosTwoRoot.lean": "0efdf13cf0b17724231e660ad80dd51272cd11dc3e79ce619aa7e3c0d80d6d63",
@@ -74,6 +81,7 @@
     "PionProjection.HiddenZeros.SevenHardReleaseContract": "PionProjection.HiddenZeros.sevenHardRelease",
     "PionProjection.HiddenZeros.SevenReducedContract": "PionProjection.HiddenZeros.sevenReduced",
     "PionProjection.HiddenZeros.SevenSumContract": "PionProjection.HiddenZeros.sevenSum",
+    "PionProjection.HiddenZeros.SkinnyZeroContract": "PionProjection.HiddenZeros.skinnyZero",
     "PionProjection.HiddenZeros.SkinnyReachContract": "PionProjection.HiddenZeros.skinny_reach",
     "PionProjection.HiddenZeros.SourceRepresentationContract": "PionProjection.HiddenZeros.sourceRepresentationContract",
     "PionProjection.HiddenZeros.TransportContract": "PionProjection.HiddenZeros.transportContract",
@@ -86,7 +94,6 @@
     "PionProjection.SevenVertex.SevenVertexContract": "PionProjection.SevenVertex.seven_vertex"
   },
   "open": [
-    "PionProjection.HiddenZeros.SkinnyZeroContract",
     "PionProjection.HiddenZeros.RootedContract",
     "PionProjection.HiddenZeros.SkinnyReleaseContract",
     "PionProjection.HiddenZeros.TwoRootContract",
@@ -179,6 +186,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PionProjection.HiddenZeros.skinnyZero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PionProjection.HiddenZeros.skinny_reach": [
       "propext",
       "Classical.choice",
@@ -230,21 +242,486 @@
       "Quot.sound"
     ]
   },
+  "native_modules": {
+    "YMEYM.HiddenZerosFixtures": {
+      "object_sha256": "5743ba627f7163aa80c2761e1b3b252d77ef241ea8dd59a37516b4b02c7111c1",
+      "direct_imports": {
+        "Mathlib.Data.Rat.Lemmas": "22dbc2b618e32623409f14832b218e65314c0b0de67804ea25449eaa7ee41963"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosFrozen": {
+      "object_sha256": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFixtures": "5743ba627f7163aa80c2761e1b3b252d77ef241ea8dd59a37516b4b02c7111c1",
+        "YMEYM.PionProjection": "3ee3b03e1c85ffd5f1232140281c93d7a4da700977751a4d2490e8afff8bfaa3",
+        "YMEYM.QTDSQuarticAction238": "88018edaea1e9256a0432ab8b454f90a7b0b4769dcb964afd988ba7250bffe63",
+        "YMEYM.QTDSQuarticTreeSum237": "21aa1b4f827e05337fce9d09ecc2ee8d1ece8508a182a1b17287982443280b30",
+        "YMEYM.DiskActualPeriodSpecialization": "860e5ea3c02fb27d2aa5d34af04e8025acb3c34548023965aa15755af3cc43bb",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic": "7ce5151fe503da244e38648b7a9a76d4f7222f2ba83e47f8709e6073055327fc"
+      },
+      "exit_code": 0
+    },
+    "ContactCharge": {
+      "object_sha256": "5761d30c453cff636506f1e3e700b989c99914e363248ac2bd003150d9928e39",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic": "7ce5151fe503da244e38648b7a9a76d4f7222f2ba83e47f8709e6073055327fc"
+      },
+      "exit_code": 0
+    },
+    "FiniteEdges": {
+      "object_sha256": "d858a086eda965122def7d042143e25be2a81f3d7024dd8b7a05f85514cd83a2",
+      "direct_imports": {
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise": "1ceccd00ad7730a94170d3530fd01976554b27d19a422f4ccdd3a38fc6a51dfc",
+        "Mathlib.Tactic.Ring": "946b08739e954ba30374eaba5fcd940cc07573a89fd1e7d67efa871759d0a0b3"
+      },
+      "exit_code": 0
+    },
+    "ContactRegular": {
+      "object_sha256": "9a6dbed4db6e3ac8257354f2f77f8030c36d17d1354878f3a3f493972c94602b",
+      "direct_imports": {
+        "ContactCharge": "5761d30c453cff636506f1e3e700b989c99914e363248ac2bd003150d9928e39",
+        "FiniteEdges": "d858a086eda965122def7d042143e25be2a81f3d7024dd8b7a05f85514cd83a2"
+      },
+      "exit_code": 0
+    },
+    "ContactShell": {
+      "object_sha256": "b17a4779f2f3f35d89744447e8a9fb9e258c7ce06eb1474edd6abee8c894c6ad",
+      "direct_imports": {
+        "ContactCharge": "5761d30c453cff636506f1e3e700b989c99914e363248ac2bd003150d9928e39",
+        "FiniteEdges": "d858a086eda965122def7d042143e25be2a81f3d7024dd8b7a05f85514cd83a2",
+        "YMEYM.PionProjectionKinematics": "bf30e1e538c4768cad7a6598df3cdba6df8e276089d3b6ef85c1c0e20c69ca57",
+        "YMEYM.LinearDivisorCriterion255": "6b41feed760e3be08cddf2b4a1a45c76be376264a0177441681ee07b7bfed61a",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous": "3ac3e3d0a56ba0d72a65520ea1a92eb3ec708d7ca4af6dd3e3ee0f13fe5058c4"
+      },
+      "exit_code": 0
+    },
+    "ContactProduct": {
+      "object_sha256": "3dcf609ee05eaf1dccd21e16456280a46b79b31f2eed1fbd058a872429e8374d",
+      "direct_imports": {
+        "ContactRegular": "9a6dbed4db6e3ac8257354f2f77f8030c36d17d1354878f3a3f493972c94602b",
+        "ContactShell": "b17a4779f2f3f35d89744447e8a9fb9e258c7ce06eb1474edd6abee8c894c6ad"
+      },
+      "exit_code": 0
+    },
+    "SparseProducts": {
+      "object_sha256": "8a19816c686cfb8cfa401158d11642a0876f0f064835c5a328a34dfbbd103e3f",
+      "direct_imports": {
+        "YMEYM.LinearDivisorCriterion255": "6b41feed760e3be08cddf2b4a1a45c76be376264a0177441681ee07b7bfed61a",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51",
+        "Mathlib.LinearAlgebra.Finsupp.LinearCombination": "ba09856273d1b46bc0f3faf5ee67e4e55ae0db3ec8f9cc89ae605dcffb49cd0b",
+        "Mathlib.Algebra.MvPolynomial.NoZeroDivisors": "c00f1fb0019c81e54ffaef1b9d131cd0cc0fdae19267f837dcc398a9fa933484"
+      },
+      "exit_code": 0
+    },
+    "BulkQuartic": {
+      "object_sha256": "4bf10099d3d246bf83f7cafb35ae958a56e8565716a5fe9915d9d4f77400e6e7",
+      "direct_imports": {
+        "ContactProduct": "3dcf609ee05eaf1dccd21e16456280a46b79b31f2eed1fbd058a872429e8374d",
+        "SparseProducts": "8a19816c686cfb8cfa401158d11642a0876f0f064835c5a328a34dfbbd103e3f"
+      },
+      "exit_code": 0
+    },
+    "AlgebraAppendicesFrozen": {
+      "object_sha256": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+        "YMEYM.DiskPeriodBG": "b5b31373e31ed75826cd6e849efdfe022cfe746dd401e2228d0a5f90a787022a",
+        "YMEYM.PionProjection": "3ee3b03e1c85ffd5f1232140281c93d7a4da700977751a4d2490e8afff8bfaa3"
+      },
+      "exit_code": 0
+    },
+    "LinearContact": {
+      "object_sha256": "ebe33e8f76a126df5b231e0a594dd04710b0f753d4456deb7fe7130ed046aff5",
+      "direct_imports": {
+        "AlgebraAppendicesFrozen": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+        "FiniteEdges": "d858a086eda965122def7d042143e25be2a81f3d7024dd8b7a05f85514cd83a2",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "LocalDifference": {
+      "object_sha256": "c3abdfbbf1a7638a04147a9a12aeeaa87c61937da8a0a46a12e598504c4721eb",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+        "Mathlib.Data.List.Prime": "c04b2c4c0364de8de0eec8219ca704624d96ef8386fd9b4cad7c5243183f1789"
+      },
+      "exit_code": 0
+    },
+    "LowerRankMixed": {
+      "object_sha256": "386d02d2122caeee157fb823ca0f1b7f7919b18ddfa832b9fa97ef852db810ee",
+      "direct_imports": {
+        "AlgebraAppendicesFrozen": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+        "YMEYM.PionProjectionChannels": "45296a441f1a739f8e595fd45391b242681052f74849a1a53686af4743ac52a5",
+        "YMEYM.HardRowIdentities232": "555969cbae73e17c86baf26de6f606044cbe2b785a2aaf59e4f432198d4c7f9a",
+        "YMEYM.ActualCutMatrixInverse180": "c6d519076149e456df25021a2e232dea21ac69af1db6a160fede90a2e9ee44db",
+        "YMEYM.PositionalDenominatorDictionary220": "884f89da05063cde17213382d1c2620194ebef09ea9db616f3a24a29b387bbe1",
+        "YMEYM.CanonicalRowSupport132": "e9acff9cfc60f50bc3c1f33470da207d0a87318304e6adc1b09ac084ea5c2f41",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "LowerRankGram": {
+      "object_sha256": "620373d298db5f34c63971b6c46b56f1f8824cae8fec64330d7a6ecb4c788e36",
+      "direct_imports": {
+        "YMEYM.DiskLeadingDuality": "e88e94c2b881465c7e9da4b49a01fa50cbf42ec212fab12f67fdd3dfbb458010",
+        "YMEYM.DiskKernelUniversal": "e81500efa9c4b63906e20b2705bdb2fb8606e71e8116973be23b7cbfa1a09798",
+        "LowerRankMixed": "386d02d2122caeee157fb823ca0f1b7f7919b18ddfa832b9fa97ef852db810ee",
+        "Mathlib.Analysis.Real.Sqrt": "7557d47b4c54087369d84e54bbe3b223c0572a699bbad616ef5a644af68ee3a3",
+        "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv": "29b499a0ee32136f15651a406b2092bd29ad6d6e2fb13f844a634bc1ba4d7412",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "LowerRankSpecialization": {
+      "object_sha256": "27e053939f5973ac64aa88caff319c81046c3775d615cd025701895a931fef1c",
+      "direct_imports": {
+        "AlgebraAppendicesFrozen": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+        "YMEYM.PionProjectionKinematics": "bf30e1e538c4768cad7a6598df3cdba6df8e276089d3b6ef85c1c0e20c69ca57",
+        "YMEYM.PionProjectionRational": "1007cd4b78e672c58aebcba2ed131a63bfde7eda110a066dc49e3d04c1acea38",
+        "YMEYM.DiskPeriodHomogeneity": "87707342823400b8c45d5c5ac9b67a7f1ff5716b3c0f1e9fcd7d934d0ba2f0eb",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "LowerRank": {
+      "object_sha256": "a3ea904c287081e6fc357b9b519ae39e720fbdfc9b932412badad4b872e107f8",
+      "direct_imports": {
+        "LowerRankGram": "620373d298db5f34c63971b6c46b56f1f8824cae8fec64330d7a6ecb4c788e36",
+        "LowerRankSpecialization": "27e053939f5973ac64aa88caff319c81046c3775d615cd025701895a931fef1c"
+      },
+      "exit_code": 0
+    },
+    "PfaffianPhase": {
+      "object_sha256": "94a1cab11115bfd464b35d4c91e7e98d0d33dea59a2b4e663c1da796718d0c09",
+      "direct_imports": {
+        "AlgebraAppendicesFrozen": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "SevenVertex": {
+      "object_sha256": "8d1207884a341ac33186fcbff6066b67f805082bcd64edb34de73051c83f63c8",
+      "direct_imports": {
+        "AlgebraAppendicesFrozen": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosArc": {
+      "object_sha256": "49fa92ecef4b551453381894bac5e06fa3fcd16b63734be41bcf7ca77138fb33",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosBase": {
+      "object_sha256": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+        "YMEYM.GramTableDeterminacy256": "b404c725198d1e7591abafbf265429ab0e1bd7fe024ab78cd112b35de85ddb63",
+        "YMEYM.PionProjectionRational": "1007cd4b78e672c58aebcba2ed131a63bfde7eda110a066dc49e3d04c1acea38"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosBulk": {
+      "object_sha256": "6671262c1c27b6bba2e75ee4beb6f04fe46b7bba62032d15e7a35e73cc09b0f1",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRegular": {
+      "object_sha256": "7acf7ab107b1064fa49012bfeb0fc5c4d8530645a366e2a80437dc0760f9ed48",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+        "YMEYM.PionProjectionRational": "1007cd4b78e672c58aebcba2ed131a63bfde7eda110a066dc49e3d04c1acea38",
+        "YMEYM.PionProjectionWords": "c3947e1f0c65ac2c89de9afe81282353a18eaa44e8738f4860f6e1ca6f1effa6",
+        "YMEYM.ChiralDegree": "c28bea31c7284cbc01f726c1ceba53ad11d57baec5123bec27378d8b24da0343"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosDiskChart": {
+      "object_sha256": "af7cdb09441864a5b0278aaaf1f7a8cea1a1ab30a5121c9e3a358e9f10dcab2e",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+        "YMEYM.HiddenZerosRegular": "7acf7ab107b1064fa49012bfeb0fc5c4d8530645a366e2a80437dc0760f9ed48",
+        "YMEYM.PionProjectionChannels": "45296a441f1a739f8e595fd45391b242681052f74849a1a53686af4743ac52a5"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosDiskGeneric": {
+      "object_sha256": "94a3493348b60de17096e0d4b2c6cf2a433b0b6e16f354e9a99f5fefbbac1613",
+      "direct_imports": {
+        "YMEYM.HiddenZerosDiskChart": "af7cdb09441864a5b0278aaaf1f7a8cea1a1ab30a5121c9e3a358e9f10dcab2e",
+        "YMEYM.CayleyGramWords": "349a5ec0b5fed8274f7af03aaa086c538349c1c1dade2e6e1e948182eb2a3c18",
+        "YMEYM.V118TrustedContracts": "2368ac472ab8824ff7bb36b448a374246148134e20202ada99a48db2a44e1a5f"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosSeven": {
+      "object_sha256": "731a143c036228a9c4dd7e89afafcaf814252e59301951da1d582e29b7ee21f5",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosSevenPoints": {
+      "object_sha256": "d0d56314a7b2bef408d81fe5b40517d7d544e5cb6c4595a27bfa4f44e8d895f5",
+      "direct_imports": {
+        "YMEYM.HiddenZerosSeven": "731a143c036228a9c4dd7e89afafcaf814252e59301951da1d582e29b7ee21f5"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosDiskPoints": {
+      "object_sha256": "e21d9431375218f55772797cec436650f0afef624541079732867dffe4c9a620",
+      "direct_imports": {
+        "YMEYM.HiddenZerosDiskGeneric": "94a3493348b60de17096e0d4b2c6cf2a433b0b6e16f354e9a99f5fefbbac1613",
+        "YMEYM.HiddenZerosSevenPoints": "d0d56314a7b2bef408d81fe5b40517d7d544e5cb6c4595a27bfa4f44e8d895f5"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightVertices": {
+      "object_sha256": "b355f5745349656dabbeb94ed3e7ad28e5ae97b402ed6d5d9f2d48489ced1ff3",
+      "direct_imports": {
+        "YMEYM.HiddenZerosSeven": "731a143c036228a9c4dd7e89afafcaf814252e59301951da1d582e29b7ee21f5",
+        "YMEYM.SourceCutCyclic": "c23f4ef6046486c1401b49a37d81d06b7da715fd3803f95695ac8f5fccdbe86b"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightDiagrams": {
+      "object_sha256": "37ff2e0f5c49478045475152fcc281749cd0d13667d43201bb3ba1c3d32df249",
+      "direct_imports": {
+        "YMEYM.HiddenZerosEightVertices": "b355f5745349656dabbeb94ed3e7ad28e5ae97b402ed6d5d9f2d48489ced1ff3"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightGroups": {
+      "object_sha256": "de03b3077aa54b8009c727acf14730d9a25f4bf0661a8e4a67caa926cc02daaa",
+      "direct_imports": {
+        "YMEYM.HiddenZerosEightDiagrams": "37ff2e0f5c49478045475152fcc281749cd0d13667d43201bb3ba1c3d32df249"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightBounds": {
+      "object_sha256": "a94c6462126652155a98ab37f266e765df376097f81da11c91547f1c6ddd0da1",
+      "direct_imports": {
+        "YMEYM.HiddenZerosEightVertices": "b355f5745349656dabbeb94ed3e7ad28e5ae97b402ed6d5d9f2d48489ced1ff3"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightAlgebra": {
+      "object_sha256": "0dd4bf548d0904777d81e863a48fdcd3087d3e31e9372a3c28b2c5ed0870993d",
+      "direct_imports": {
+        "Mathlib.Tactic": "cb56347eeef77d10d70dcdbe0115d97ed421ea4371bb6680b438e26be1685f51"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightRect3": {
+      "object_sha256": "995d55cf945ba5f1f58a1f400b7b67ac6090bf69aa07d09df2f3dea19805060a",
+      "direct_imports": {
+        "YMEYM.HiddenZerosEightGroups": "de03b3077aa54b8009c727acf14730d9a25f4bf0661a8e4a67caa926cc02daaa",
+        "YMEYM.HiddenZerosEightBounds": "a94c6462126652155a98ab37f266e765df376097f81da11c91547f1c6ddd0da1",
+        "YMEYM.HiddenZerosEightAlgebra": "0dd4bf548d0904777d81e863a48fdcd3087d3e31e9372a3c28b2c5ed0870993d"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightRect4": {
+      "object_sha256": "59a11d96821f2a37c96b6ea13b0aef26c978ea9b6095765ebc747bb3246cb9be",
+      "direct_imports": {
+        "YMEYM.HiddenZerosEightGroups": "de03b3077aa54b8009c727acf14730d9a25f4bf0661a8e4a67caa926cc02daaa",
+        "YMEYM.HiddenZerosEightBounds": "a94c6462126652155a98ab37f266e765df376097f81da11c91547f1c6ddd0da1",
+        "YMEYM.HiddenZerosEightAlgebra": "0dd4bf548d0904777d81e863a48fdcd3087d3e31e9372a3c28b2c5ed0870993d"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEightRotation": {
+      "object_sha256": "334f410163cb6f9eccb52e2c971bba3534f826ff0c91e06b0c81d9d205e76906",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+        "YMEYM.SourceCutCyclic": "c23f4ef6046486c1401b49a37d81d06b7da715fd3803f95695ac8f5fccdbe86b"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosEight": {
+      "object_sha256": "568b5e72fb8d380b35b5c4a27fcd93c496e368c967465af5cebb8605f485e43e",
+      "direct_imports": {
+        "YMEYM.HiddenZerosEightRect3": "995d55cf945ba5f1f58a1f400b7b67ac6090bf69aa07d09df2f3dea19805060a",
+        "YMEYM.HiddenZerosEightRect4": "59a11d96821f2a37c96b6ea13b0aef26c978ea9b6095765ebc747bb3246cb9be",
+        "YMEYM.HiddenZerosEightRotation": "334f410163cb6f9eccb52e2c971bba3534f826ff0c91e06b0c81d9d205e76906"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosSourceLocal": {
+      "object_sha256": "ad4a70175a076d835a609bac8e168dbe76bf178c2b2696a5971378bc6e91f49f",
+      "direct_imports": {
+        "YMEYM.ChiralDegree": "c28bea31c7284cbc01f726c1ceba53ad11d57baec5123bec27378d8b24da0343",
+        "YMEYM.DiskSource": "0014bf38b92519aa07017efab321425aa4c88d0565b01c9c4df5e3008a1c692f",
+        "YMEYM.QTDSQuarticTreeSum237": "21aa1b4f827e05337fce9d09ecc2ee8d1ece8508a182a1b17287982443280b30"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedInputs": {
+      "object_sha256": "0cb791d206fd02352f1921bcd3003ec04b4003e842e5016588fe6a932c0fa5a4",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+        "YMEYM.HiddenZerosSourceLocal": "ad4a70175a076d835a609bac8e168dbe76bf178c2b2696a5971378bc6e91f49f",
+        "YMEYM.SourceCutCyclic": "c23f4ef6046486c1401b49a37d81d06b7da715fd3803f95695ac8f5fccdbe86b"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedCuts": {
+      "object_sha256": "d9d15df2d6378070c71315657479cba6ab39445492f56d7ad126d3db43736da3",
+      "direct_imports": {
+        "YMEYM.HiddenZerosRootedInputs": "0cb791d206fd02352f1921bcd3003ec04b4003e842e5016588fe6a932c0fa5a4"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedDirect": {
+      "object_sha256": "6921effad363b196e9272ca4671f6ebef19b28dd3371fa4ae07ed58158f90c25",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+        "Mathlib.Data.Nat.ModEq": "4379038c1643ec4c5d8448760ab07cbf9e00044e12f54f31dea77fc35390117e"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedSkinnyGeometry": {
+      "object_sha256": "ea3f8481f0dc3dd1e3339df1f80ad354c747896b4c3a76561122fe152ea9c333",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+        "Mathlib.Data.Nat.ModEq": "4379038c1643ec4c5d8448760ab07cbf9e00044e12f54f31dea77fc35390117e"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedSkinnyCurrent": {
+      "object_sha256": "4788371cd96b7fe2624a8797721c22cce3c988ba1dd01fbc02025896667d6dd6",
+      "direct_imports": {
+        "YMEYM.HiddenZerosRootedSkinnyGeometry": "ea3f8481f0dc3dd1e3339df1f80ad354c747896b4c3a76561122fe152ea9c333",
+        "YMEYM.QTDSQuarticBridge131": "7225e7bbbca1a161c495da43bee2976fbd6d29bcac33b4feb864d7881d8dbc6a"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedFieldMap": {
+      "object_sha256": "d22350fa879bf596512af5ff5f349067c9b0ebf9da03514848ae128d0e37d6fe",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosRootedSkinny": {
+      "object_sha256": "669c8a3dea58cd0b28e27faf4a62a4ab82b13dc109c0d0119100d98a8551f9b0",
+      "direct_imports": {
+        "YMEYM.HiddenZerosRootedCuts": "d9d15df2d6378070c71315657479cba6ab39445492f56d7ad126d3db43736da3",
+        "YMEYM.HiddenZerosRootedDirect": "6921effad363b196e9272ca4671f6ebef19b28dd3371fa4ae07ed58158f90c25",
+        "YMEYM.HiddenZerosRootedSkinnyCurrent": "4788371cd96b7fe2624a8797721c22cce3c988ba1dd01fbc02025896667d6dd6",
+        "YMEYM.HiddenZerosRootedFieldMap": "d22350fa879bf596512af5ff5f349067c9b0ebf9da03514848ae128d0e37d6fe",
+        "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure": "af9a126ac70a4f857e93719f3f8b8a4d65d3732075c9ab7cbc586f4a1145a437"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosSevenReleases": {
+      "object_sha256": "91352744fd4a2519e2ae13adf2ed4ba0272a50da88f03435a7f71ce9c32e6d5f",
+      "direct_imports": {
+        "YMEYM.HiddenZerosSeven": "731a143c036228a9c4dd7e89afafcaf814252e59301951da1d582e29b7ee21f5"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosSource": {
+      "object_sha256": "44e9004b1bfa695ceaea9dc0cc0bfc97f50fb52cc808cbd5b8e05dc51cec5cd3",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6",
+        "YMEYM.HiddenZerosSourceLocal": "ad4a70175a076d835a609bac8e168dbe76bf178c2b2696a5971378bc6e91f49f",
+        "YMEYM.GramTableDeterminacy256": "b404c725198d1e7591abafbf265429ab0e1bd7fe024ab78cd112b35de85ddb63"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosQuarticNaturality": {
+      "object_sha256": "d8aba5406995696f3c0f9cd99045b8d0252cb8d3dd69cb4983fcc7d1a49d37d8",
+      "direct_imports": {
+        "YMEYM.HiddenZerosBase": "53bbfac6bc6f41548ee3cd816d01dc3513ce726a0fcaa929d49601d36f8abf1c",
+        "Mathlib.LinearAlgebra.Span.Defs": "24284ee171ee4decb59f35fe472e5f4c69c1b49bf8fc440d5c36b261f9db1e04"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosTwoRoot": {
+      "object_sha256": "3b76f7fe756918639f6ee68d16998314c4fb313a12b85fda93dffb15f1d22e7d",
+      "direct_imports": {
+        "YMEYM.HiddenZerosFrozen": "a667e9ffdd37e4fa9a47c81c6e72d8d8e1b178a21b80ec9366077b33b62ff7e6"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.HiddenZerosTwoRootSupport": {
+      "object_sha256": "6109025c5f4b74600a8cfe7033a9c81be7a72aaa40887c45b49f883ed498fce6",
+      "direct_imports": {
+        "YMEYM.HiddenZerosQuarticNaturality": "d8aba5406995696f3c0f9cd99045b8d0252cb8d3dd69cb4983fcc7d1a49d37d8",
+        "YMEYM.HiddenZerosTwoRoot": "3b76f7fe756918639f6ee68d16998314c4fb313a12b85fda93dffb15f1d22e7d"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.KLTChannelValues": {
+      "object_sha256": "20354a814fdb528242c3c59f0f34c6a01ffba4cc5e19ff92a4de2056eed0d2ff",
+      "direct_imports": {
+        "AlgebraAppendicesFrozen": "430a40ab2346196092ffb21ba0fee0259dac95d7a7dcab41f12ae51337930514",
+        "YMEYM.BGRightCutGeneral140": "a7e0dabdd3413bd39a0a46c58d917bc6d1148f5aa38b9fb1d417651b11761192",
+        "YMEYM.DiskLeadingCollapse": "98305a06343c192341bb55a4a4ec3bc2f91035d029f062e67b9cd39dcc1f7e5d",
+        "YMEYM.PionProjectionRational": "1007cd4b78e672c58aebcba2ed131a63bfde7eda110a066dc49e3d04c1acea38"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.KLTMarkedCurrent": {
+      "object_sha256": "cc2205caf197bc3a8645e742a6ef1789ec3a7500f570bb1458b44762b1a21ec8",
+      "direct_imports": {
+        "YMEYM.KLTChannelValues": "20354a814fdb528242c3c59f0f34c6a01ffba4cc5e19ff92a4de2056eed0d2ff",
+        "YMEYM.DiskCorrectionContactCalculus": "3ef41f09f5b08a358da770a633bcb85932b14e40c1527b6bf1fcc32d822ae3da"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.KLTPrefixSplits": {
+      "object_sha256": "aa63b40dc8509d84bfa3c41abb826aa58343e12011e3bf36307132c1d83c4fe8",
+      "direct_imports": {
+        "YMEYM.KLTMarkedCurrent": "cc2205caf197bc3a8645e742a6ef1789ec3a7500f570bb1458b44762b1a21ec8"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.KLTPrefixTerms": {
+      "object_sha256": "89163d311012ee11b428ef37c8374efe166c6caaadae1f2dba33a8001b226821",
+      "direct_imports": {
+        "YMEYM.KLTPrefixSplits": "aa63b40dc8509d84bfa3c41abb826aa58343e12011e3bf36307132c1d83c4fe8"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.KLTPrefixInduction": {
+      "object_sha256": "897deee6837b2caa29f70f5bbd76952edd097ceac9f89a7c2e9dd38f64ad0f73",
+      "direct_imports": {
+        "YMEYM.KLTPrefixTerms": "89163d311012ee11b428ef37c8374efe166c6caaadae1f2dba33a8001b226821"
+      },
+      "exit_code": 0
+    },
+    "YMEYM.KLTPrefixResidue": {
+      "object_sha256": "611cc729689d864b6c8276da1c83fcd4f3346e648249d2e1ad488e549a82397c",
+      "direct_imports": {
+        "YMEYM.KLTPrefixInduction": "897deee6837b2caa29f70f5bbd76952edd097ceac9f89a7c2e9dd38f64ad0f73"
+      },
+      "exit_code": 0
+    }
+  },
   "native_warm": {
     "FlavorSingletCollinearPions": {
-      "source_sha256": "5571228ae616b931beaa4b207ef6398e1a70721cf11da11690fe7a92facf2ce9",
+      "source_sha256": "b5909246d89fbaacb70182e08e862c14490c34bdbd51280754254f08041e86f1",
       "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "exit_code": 0,
-      "seconds": 38.03412910000043,
-      "object_sha256": "8186fa43ec1f1eef301e61ce0475fb9acf9050e48182291281aea840ff6b1f08"
+      "seconds": 14.782658999996784,
+      "object_sha256": "ed6bc7166f9c0ada42cb9f96b406698d3cf77c1c8db02016fb88eb37dc8711f7"
     },
     "Batch2Acceptance": {
-      "source_sha256": "defa29bd789f6b43eeffc02cbce5581353476491baa1efd76ca92c9ddfa5c9c1",
+      "source_sha256": "4e86ddcbb38cc76340af7143f22ba470d603e48fa75b091eb8f3176b3f398626",
       "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
-      "log_sha256": "20b392a64567596373500ee3f8e4224ac76165374119f60b15420c410bd0b256",
+      "log_sha256": "40bb078833ddf677526e66f453ee7c7b9c5cb6b1621c049c1b9648884c24d0a3",
       "exit_code": 0,
-      "seconds": 13.728204800005187
+      "seconds": 14.418424000003142
     }
   }
 }
