@@ -4,7 +4,7 @@
   "facade": {
     "path": "FlavorSingletCollinearPions.lean",
     "previous_sha256": "e499145285f3668ceaac75fecf36e6295d04233f4f2d8aee312629fb295e7674",
-    "sha256": "b1c7f1df5ae9ddc7c0d6cccd48be7d6812fbc575631ae7acf6f5178585c82634"
+    "sha256": "db689fa89c458d746d44f87af92abd7cda43b12c127559464c294b84782e1d4c"
   },
   "modules": {
     "YMEYM/HiddenZerosFixtures.lean": "d4a02650965e8d7702361067f33cde454c7e25c55928e72074a4f7ba05ce8bfd",
@@ -30,6 +30,15 @@
     "YMEYM/HiddenZerosSeven.lean": "7550a36e65be9c15c5e32b1ff515d231605e027718ad2b9e2bcaf8f49f2fdaf9",
     "YMEYM/HiddenZerosSevenPoints.lean": "ad863964ef87564c863ccc1067998da3f27b7f91fc7f3301844bb9676e3d5672",
     "YMEYM/HiddenZerosDiskPoints.lean": "caf66cf7cbc89582719461eb076029bca05aea54cecdd7e485f385bab541c3b8",
+    "YMEYM/HiddenZerosEightVertices.lean": "0168097c69b498b22f625d8b0d84b7cca59cfc5dce4a1d11a21c74b7ddc4955a",
+    "YMEYM/HiddenZerosEightDiagrams.lean": "ff35450e83a5efc6f6d54e99e31e906e53a9f181424addff5a70b0c1668326fa",
+    "YMEYM/HiddenZerosEightGroups.lean": "1f8f04aaef1d01cc93d2af10ffa4a08c1016298d8751aee9a337b45d11b4652f",
+    "YMEYM/HiddenZerosEightBounds.lean": "29b047e7416c08b37abe7b40b1ed133e344bd8a541fce57b6c206bd1cf8612ba",
+    "YMEYM/HiddenZerosEightAlgebra.lean": "d6db566e03b71f4bc945a6879f0b5694f9733d853f6d2b5dd71776921749e4d8",
+    "YMEYM/HiddenZerosEightRect3.lean": "6f625bd3f769dd2947bda3f06f026fa2b7c8057185bedf320ada57b3165826bb",
+    "YMEYM/HiddenZerosEightRect4.lean": "52acda4c7a78c7bcdae5bda1e2188be86b77d5f98a8ca4157b314ed2c78e49bd",
+    "YMEYM/HiddenZerosEightRotation.lean": "b07962f69377e4bafd00f6eec716cd17820bc1dc7833574b0d5c460a8fde98b9",
+    "YMEYM/HiddenZerosEight.lean": "3681d076a93575e044e6404787d2899abcd7e6e5b056168c2097ba5a52815c59",
     "YMEYM/HiddenZerosSevenReleases.lean": "3cbc26f485b42daffc963e3be075f65a734d628030aad6253c6ce51ba9f6fcb7",
     "YMEYM/HiddenZerosSourceLocal.lean": "28bedc5b4d77e2c5ba895c6c0ae74429d301a38ec12059029270c62f7d84b76d",
     "YMEYM/HiddenZerosSource.lean": "239267634bfa55fad3dc5436e8bc13d2a6a48bc806d9d3e3126e0081f75870da",
@@ -65,6 +74,7 @@
     "PionProjection.HiddenZeros.SourceRepresentationContract": "PionProjection.HiddenZeros.sourceRepresentationContract",
     "PionProjection.HiddenZeros.TransportContract": "PionProjection.HiddenZeros.transportContract",
     "PionProjection.HiddenZeros.TwoRootSupportContract": "PionProjection.HiddenZeros.twoRootSupport",
+    "PionProjection.HiddenZeros.WideEightContract": "PionProjection.HiddenZeros.wideEight",
     "PionProjection.KLTResidue.ResidueContract": "PionProjection.KLTResidue.residueContract",
     "PionProjection.LinearContact.LinearContactContract": "PionProjection.LinearContact.linear_contact",
     "PionProjection.PfaffianPhase.PfaffianPhaseContract": "PionProjection.PfaffianPhase.pfaffian_phase",
@@ -76,25 +86,156 @@
     "PionProjection.HiddenZeros.SkinnyReleaseContract",
     "PionProjection.HiddenZeros.TwoRootContract",
     "PionProjection.HiddenZeros.TwoPionArcContract",
-    "PionProjection.HiddenZeros.WideEightContract",
     "PionProjection.HiddenZeros.FixtureContract",
     "PionProjection.KLTResidue.LowerRankContract"
   ],
+  "transitive_axioms": {
+    "PionProjection.HiddenZeros.bulkZero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.bulk_quartic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.charge_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.contact_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.contact_uniqueness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.diskPoints_regularValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.diskValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.genericDisk_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.local_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.rectangleDegenerationContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.regularValueUnique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.regular_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.sevenChargeRelease": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.sevenCompact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.sevenHardRelease": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.sevenReduced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.sevenSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.skinny_reach": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.sourceRepresentationContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.transportContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.twoRootSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.HiddenZeros.wideEight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.KLTResidue.residueContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.LinearContact.linear_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.PfaffianPhase.pfaffian_phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PionProjection.SevenVertex.seven_vertex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
   "native_warm": {
     "FlavorSingletCollinearPions": {
-      "source_sha256": "b1c7f1df5ae9ddc7c0d6cccd48be7d6812fbc575631ae7acf6f5178585c82634",
+      "source_sha256": "db689fa89c458d746d44f87af92abd7cda43b12c127559464c294b84782e1d4c",
       "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "exit_code": 0,
-      "seconds": 15.164282900004764,
-      "object_sha256": "825eb50ab5599b802c7a9288564f33dac3ed9eb0e072235daa9dca018b9e826f"
+      "seconds": 13.907821299995703,
+      "object_sha256": "3af0b2e5c6a835170e5e739524fd75e50735b8c35a127a6f933a5e4037585f63"
     },
     "Batch2Acceptance": {
-      "source_sha256": "5766b82f4907b58d7208039ae07091846a0550b31fe2b0395e149af763e91ae4",
+      "source_sha256": "f0cbc5814f4231dcf9bf5fb0a30e53d7071304cac56e9e5653fac3adceff6d21",
       "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
-      "log_sha256": "11d114cab199fdd2778974762ede0e5d599030226694af30e715ca7e2848367c",
+      "log_sha256": "71683afc6ce94383d79f0204dd3087932fb65bed83754df5c9cc0e4e973f91d0",
       "exit_code": 0,
-      "seconds": 13.927920900001482
+      "seconds": 13.592571599998337
     }
   }
 }
