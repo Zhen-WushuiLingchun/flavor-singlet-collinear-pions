@@ -12,6 +12,14 @@ The main import also exposes three theorems in the `PionProjection` namespace. `
 
 The [root audit](lean/audits/PionProjectionAudit.lean) checks exact theorem types, universe arities and transitive axioms. After a local build, run `lake env lean --trust=0 audits/PionProjectionAudit.lean` from `lean/` to replay it.
 
+The [scalar migration manifest](lean/migration-manifest.json) identifies 68 additional named results and the source of each retained module. The migration adds 197 modules. The main import exposes the selected results, including channel kinematics, regular-value algebra and the adjacent-pole specialization.
+
+### Adjacent double-soft expansion
+
+The main import exposes eleven frozen theorems in `PionProjection.DoubleSoft`. They give the leading and first-order terms of the Cayley tree amplitude for adjacent soft legs with momenta \(Xp\) and \(Xq\) on a conserving on-shell hard path. The expansion has a remainder in \(X^2K[[X]]\), with its physical domain stated in terms of positional channel conditions and the hard neighbors' endpoint pairings with \(p+q\). The collinear specialization makes both soft operators vanish, including at equal splitting. The package also includes the analytic recoil bridge and the coupling and soft-operator conversion to Ref. 13. [Double-soft guide](lean/double-soft-guide.md), [frozen types and source manifest](lean/double-soft-manifest.json).
+
+### Build and verification
+
 The pin is Lean `4.35.0-rc3` at `470d5ce1400764999581fd26d5d72b00d990b0f4` and Mathlib at `c55e6e786f49471c72fbddbec5415808896aec1e`. Install the pinned Lean toolchain with Elan and run the source integrity check or the full local build from the repository root.
 
 ```text
@@ -21,10 +29,14 @@ python lean/build.py
 
 The scalar and DR manifests record source SHA-256 checksums and original paths. The original Windows line endings are kept when present. Seven DR dependencies contain only the declarations needed by the retained source closure, with the original byte ranges and checksums in the DR manifest. [Scalar sources](lean/source-manifest.json), [DR sources](lean/dr-source-manifest.json).
 
-The local extraction check reused 646 authenticated project objects, elaborated the 28 affected modules and checked all ten interfaces with `--trust=0`. Both DR statement types match the historical Lean expression trees. The comparison also checks their transitive statement definitions, accounting for the relocation of the shared frame from its original module. A cold build, the official Comparator and the six external checker runs for this package are pending. [Local receipt](lean/extraction-receipt.json).
+The historical extraction check reused 646 authenticated project objects, elaborated the 28 affected modules and checked all ten interfaces with `--trust=0`. Both DR statement types match the historical Lean expression trees. The comparison also checks their transitive statement definitions, accounting for the relocation of the shared frame from its original module. [Extraction receipt](lean/extraction-receipt.json).
 
-The [scalar migration manifest](lean/migration-manifest.json) identifies 68 additional named results and the source of each retained module. The migration adds 197 modules. The single library import exposes the selected results, including channel kinematics, regular-value algebra and the adjacent-pole specialization.
+The later scalar baseline at `68f19f17` completed a cold build of 882 modules and the official Comparator completed all 11 baseline declaration comparisons. On its full export Lean default, Lean paranoid and Lean4Lean accepted, and Nanoda, Con-Leche and Con-Ron rejected. The official checker group exited with status 1. These results are bound to the baseline revision.
+
+For the double-soft successor, native Lean `--trust=0` elaborated the 26 new modules and the main import using authenticated baseline objects. An audit through that import checked all eleven frozen theorem types, their owners, universe arities and transitive axioms. A cold build, official Comparator and six-checker replay on a full export of the successor remain pending. [Double-soft manifest](lean/double-soft-manifest.json).
 
 ## Computer algebra
 
 The [CAS guide](cas/README.md) gives replay commands, equation coverage, versions and the scope of the saved exact comparisons.
+
+The double-soft SymPy and Wolfram Language scripts check six physical examples, including a recoil with a vanishing individual pairing, and the nine negative controls on the general witness. The exact outputs and their hashes are included. [Double-soft CAS checks](cas/general_soft/frozen_witnesses/README.md), [dual CAS receipt](cas/general_soft/frozen_witnesses/receipt.json).

@@ -16,3 +16,11 @@ import YMEYM.MetricProjection
 import YMEYM.MixedSoftHardWard20261021
 import YMEYM.QTDSTreeIncidence20261003
 import YMEYM.SepwordActualHalfCut20261003
+import YMEYM.DoubleSoftOperators
+import YMEYM.DoubleSoftComponents
+import YMEYM.DoubleSoftNormalization
+import YMEYM.DoubleSoftDomain
+import YMEYM.DoubleSoftDomainTaylor
+import YMEYM.DoubleSoftG1
+import YMEYM.DoubleSoftResponse
+import YMEYM.DoubleSoftChain

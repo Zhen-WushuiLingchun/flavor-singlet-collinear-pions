@@ -1,0 +1,26 @@
+{
+  "frozen_statement_sha256": "33dfadd74e4267a3de12ca139d925a37b21d0b6108728fd93a4dece7f731d0f4",
+  "order": "all hard legs, then x*p, then amputated x*q",
+  "metric": "B(v,v)=v0*v3-v1*v2",
+  "sympy": {
+    "version": "1.14.0",
+    "command": "python -I -B soft_controls.py",
+    "entry_sha256": "ee2cbd09873cc3640c676bb17720efe17737d27668bd43eaceae1df66fbf478c",
+    "exit_code": 0,
+    "output_sha256": "11425e71195deb2d4ef7c81baaca4d3fbd840e7f26b8552be6f1a696614af4de"
+  },
+  "wolfram": {
+    "version": "15.0.1 for Microsoft Windows (64-bit)",
+    "command": "wolframscript -file soft_controls.wls",
+    "entry_sha256": "bf491c54416d3624e120ef0ab14687c81d3805b87d6d0d057a55d22f956092ee",
+    "exit_code": 0,
+    "output_sha256": "78dcfb79832d2113e3a5e702129823ce0458c552ced0493a6c7913f6cb339ed0"
+  },
+  "independence": "Explicit six-point tree topologies in SymPy and recursion over ordered odd partitions in Wolfram. Shared actions, witness data, and kinematics.",
+  "matched_exactly": {
+    "W": ["93/7","-7","-18"],
+    "Ws_quadratic_coefficients": ["3/2","36/25","0","0"],
+    "negative_residual_pairs": [["186/7","-14"],["0","-186/7"],["0","31/7"],["0","2178/7"],["0","11/7"],["186/7","-68"],["0","-3/7"],["-3","8"],["0","2"]],
+    "additional_zero_pairing_recoil": ["-1/2","3/2","-5"]
+  }
+}

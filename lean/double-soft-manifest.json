@@ -1,0 +1,211 @@
+{
+  "baseline_commit": "68f19f17b78c9be54bbefa1ea1c5993209e79f1d",
+  "frozen_statement_sha256": "33dfadd74e4267a3de12ca139d925a37b21d0b6108728fd93a4dece7f731d0f4",
+  "frozen_specification_sha256": "84254d0cb32e6babab64d7b40f439406ae2af52f729536a979f9701fbf183ff7",
+  "roots": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftOperators",
+      "name": "PionProjection.DoubleSoft.a1",
+      "type": "PionProjection.DoubleSoft.A1Contract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.A1Contract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftOperators",
+      "name": "PionProjection.DoubleSoft.a2",
+      "type": "PionProjection.DoubleSoft.A2Contract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.A2Contract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftComponents",
+      "name": "PionProjection.DoubleSoft.a1Components",
+      "type": "PionProjection.DoubleSoft.A1ComponentsContract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.A1ComponentsContract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftNormalization",
+      "name": "PionProjection.DoubleSoft.ref13Normalization",
+      "type": "PionProjection.DoubleSoft.Ref13NormalizationContract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.Ref13NormalizationContract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftNormalization",
+      "name": "PionProjection.DoubleSoft.ref13Operator",
+      "type": "PionProjection.DoubleSoft.Ref13OperatorContract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.Ref13OperatorContract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftDomain",
+      "name": "PionProjection.DoubleSoft.a3",
+      "type": "PionProjection.DoubleSoft.A3Contract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.A3Contract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftDomainTaylor",
+      "name": "PionProjection.DoubleSoft.a3Taylor",
+      "type": "PionProjection.DoubleSoft.A3TaylorContract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.A3TaylorContract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftG1",
+      "name": "PionProjection.DoubleSoft.g1",
+      "type": "PionProjection.DoubleSoft.G1Contract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.G1Contract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftResponse",
+      "name": "PionProjection.DoubleSoft.g2",
+      "type": "PionProjection.DoubleSoft.G2Contract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.G2Contract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftChain",
+      "name": "PionProjection.DoubleSoft.chain",
+      "type": "PionProjection.DoubleSoft.ChainContract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.ChainContract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "YMEYM.DoubleSoftChain",
+      "name": "PionProjection.DoubleSoft.advisorChain",
+      "type": "PionProjection.DoubleSoft.AdvisorChainContract",
+      "type_ast": "Lean.Expr.const `PionProjection.DoubleSoft.AdvisorChainContract [Lean.Level.param `u, Lean.Level.param `v]",
+      "universes": [
+        "u",
+        "v"
+      ]
+    }
+  ],
+  "advisor_chain_transitive_nodes": 10783,
+  "general_transitive_nodes": {
+    "PionProjection.DoubleSoft.g1": 12926,
+    "PionProjection.DoubleSoft.g2": 13488
+  },
+  "facade": {
+    "path": "FlavorSingletCollinearPions.lean",
+    "previous_sha256": "3c5b89c9a7e02b18bd048f3ef721d5fddf99e3d722dcfd56f2c9be9a71aa18b9",
+    "sha256": "e499145285f3668ceaac75fecf36e6295d04233f4f2d8aee312629fb295e7674"
+  },
+  "modules": {
+    "YMEYM/DoubleSoftContract.lean": "33dfadd74e4267a3de12ca139d925a37b21d0b6108728fd93a4dece7f731d0f4",
+    "YMEYM/DoubleSoftOperators.lean": "c01123af5997790a4372cf144b3f550496b754a311e13477ad015b1f8a8e18cb",
+    "YMEYM/DoubleSoftComponents.lean": "2afe8bca7fd6ef1024c1fb3d5ca06a126f619ac1bbf9db6357d7802b9afbbbd7",
+    "YMEYM/DoubleSoftNormalization.lean": "cb63c0c3a471192dd1a4d2901485de5ce2cce6c83d34e8c682497ce0c1c1c5f1",
+    "YMEYM/DoubleSoftDomain.lean": "8b4464dbddf4eeeeed8845c302e718f605a6f5f620e8d89c956eeb93adc1a585",
+    "YMEYM/DoubleSoftDomainTaylor.lean": "bcbd99900c580674e06318d4b3b90ed85670e2d29a46e6d22de1b45e84dc3301",
+    "YMEYM/DoubleSoftG1Jets.lean": "1a9c230508fc8e8b83b3b62276064073f2cc99ba6a85a6d2ec734f98d3ff6532",
+    "YMEYM/DoubleSoftG1Word.lean": "c71a325f4d52d2fa5daa29530abe69f4df541ee141b8caec872ddf2d7fff94df",
+    "YMEYM/DoubleSoftG1Algebra.lean": "9e00a7b38721123d2eff52915762e1067048570b4862cb800bc0a14aae124030",
+    "YMEYM/DoubleSoftG1Roots.lean": "e0a6c792886bfa64d77460daf01273b7618efe9e43e8f4f1262cd8ed1a87df9e",
+    "YMEYM/DoubleSoftG1Axes.lean": "31826f6a1b0fccd3bf714d32810c09917020be40eaac8228493b6f1de8351570",
+    "YMEYM/DoubleSoftG1AxisRegular.lean": "b8897772cabba9cb7a7e2c7d8423cf76b8165f82aa6fe1655b00771ba7cfd3d6",
+    "YMEYM/DoubleSoftG1Compare.lean": "b3e7b6e11f5665a9049bfc8b52442b31eac9ce4af2149c3980bdc8993739da3d",
+    "YMEYM/DoubleSoftG1Recoil.lean": "efb6f4c807767c37c7f3c1f931d8ec6e7f31d3be398b9582ffb1391088e34dbf",
+    "YMEYM/DoubleSoftG1Good.lean": "f5165872c41497e6d1ba1003642eb5093f6b05d6162cc0f28c98eea43dc0f0c1",
+    "YMEYM/DoubleSoftExtrapolation.lean": "3db51203fec6b960676922a4fecbe32b126755bb272210e0b51fa0a61cd90dac",
+    "YMEYM/DoubleSoftG1AxisAffine.lean": "1bd270c9049a6dfe522dec95d5ab2a4e45e8b3423267e8b6939200db1a697c94",
+    "YMEYM/DoubleSoftG1Physical.lean": "5e44bb9eb2ab01a1910c14db39367c7f0a141c3858ca6b0d2921d1e181ea952b",
+    "YMEYM/DoubleSoftG1.lean": "9e68526ff0341067eeaa5df80051f6de94ae7a0c1fcdd0158123f27ca37d3536",
+    "YMEYM/DoubleSoftResponseCancellation.lean": "4e6e8ecc2e2461c430317d38b00d7a528fe8fb2bbc5519203e66c93c2494b949",
+    "YMEYM/DoubleSoftResponseGeometry.lean": "93db9c81fa8d5c5e382317b4a92fb6aa297a9b74d83f4749d8332b1bea5c97e5",
+    "YMEYM/DoubleSoftResponseJet.lean": "53344181b510897f8b15eea05a83a860dc75a46764618ed46a0572d5a42ab627",
+    "YMEYM/DoubleSoftResponseWeights.lean": "99f07c95f0b45c32e8d48eed00be8d2c8030d9742fa91e6bec3216e906020c97",
+    "YMEYM/DoubleSoftResponseAssembly.lean": "9beb0afad14a4f142f15d52f163c50b05ad59f2267270869ec48c12facfa568f",
+    "YMEYM/DoubleSoftResponse.lean": "eac22d2a08911e8a64e868a8e8f6bc9a074b16a1b92ec48bca22303ac495e48a",
+    "YMEYM/DoubleSoftChain.lean": "78c022db0f53ea8ef0ac4a98d6e0a21c754feb1412e5535faf49959734f77b1f"
+  },
+  "verification": "Warm elaboration, exact theorem types and transitive axioms. Final full-export replay is pending."
+}

@@ -48,6 +48,18 @@ def verify_sources():
             raise ValueError(f"Unexpected migration predecessor at {path}")
         pinned[path] = row["sha256"]
     facade = migration["facade"]
+    double_soft = read("double-soft-manifest.json")
+    next_facade = double_soft["facade"]
+    if (next_facade["path"] != facade["path"] or
+            next_facade["previous_sha256"] != facade["sha256"]):
+        raise ValueError("The double-soft package does not extend the recorded migration facade")
+    if double_soft["modules"].get("YMEYM/DoubleSoftContract.lean") != double_soft["frozen_statement_sha256"]:
+        raise ValueError("The double-soft contract does not match the frozen statement pin")
+    for path, expected in double_soft["modules"].items():
+        if path == next_facade["path"] or path in pinned:
+            raise ValueError(f"Unexpected source overlap with the previous library: {path}")
+        pinned[path] = expected
+    facade = next_facade
     pinned[facade["path"]] = facade["sha256"]
     for path, expected in pinned.items():
         if sha256((HERE / path).read_bytes()).hexdigest() != expected:
