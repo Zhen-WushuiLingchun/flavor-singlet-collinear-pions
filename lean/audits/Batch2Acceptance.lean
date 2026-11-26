@@ -9,6 +9,7 @@ run_cmd do
     (``PionProjection.HiddenZeros.contact_uniqueness, ``PionProjection.HiddenZeros.ContactUniquenessContract),
     (``PionProjection.HiddenZeros.diskPoints_regularValue, ``PionProjection.HiddenZeros.DiskPointsContract),
     (``PionProjection.HiddenZeros.diskValue, ``PionProjection.HiddenZeros.DiskValueContract),
+    (``PionProjection.HiddenZeros.fixtureValues, ``PionProjection.HiddenZeros.FixtureContract),
     (``PionProjection.HiddenZeros.genericDisk_identity, ``PionProjection.HiddenZeros.GenericDiskContract),
     (``PionProjection.HiddenZeros.local_difference, ``PionProjection.HiddenZeros.LocalDifferenceContract),
     (``PionProjection.HiddenZeros.rectangleDegenerationContract, ``PionProjection.HiddenZeros.RectangleDegenerationContract),
