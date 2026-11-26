@@ -24,6 +24,7 @@ run_cmd do
     (``PionProjection.HiddenZeros.transportContract, ``PionProjection.HiddenZeros.TransportContract),
     (``PionProjection.HiddenZeros.twoRootSupport, ``PionProjection.HiddenZeros.TwoRootSupportContract),
     (``PionProjection.HiddenZeros.wideEight, ``PionProjection.HiddenZeros.WideEightContract),
+    (``PionProjection.KLTResidue.lower_rank, ``PionProjection.KLTResidue.LowerRankContract),
     (``PionProjection.KLTResidue.residueContract, ``PionProjection.KLTResidue.ResidueContract),
     (``PionProjection.LinearContact.linear_contact, ``PionProjection.LinearContact.LinearContactContract),
     (``PionProjection.PfaffianPhase.pfaffian_phase, ``PionProjection.PfaffianPhase.PfaffianPhaseContract),

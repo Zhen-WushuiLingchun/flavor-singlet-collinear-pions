@@ -29,6 +29,7 @@ import ContactCharge
 import ContactRegular
 import LinearContact
 import LocalDifference
+import LowerRank
 import PfaffianPhase
 import SevenVertex
 import YMEYM.HiddenZerosArc

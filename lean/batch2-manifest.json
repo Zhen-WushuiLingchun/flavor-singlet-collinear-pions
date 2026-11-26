@@ -4,7 +4,7 @@
   "facade": {
     "path": "FlavorSingletCollinearPions.lean",
     "previous_sha256": "e499145285f3668ceaac75fecf36e6295d04233f4f2d8aee312629fb295e7674",
-    "sha256": "db689fa89c458d746d44f87af92abd7cda43b12c127559464c294b84782e1d4c"
+    "sha256": "5571228ae616b931beaa4b207ef6398e1a70721cf11da11690fe7a92facf2ce9"
   },
   "modules": {
     "YMEYM/HiddenZerosFixtures.lean": "d4a02650965e8d7702361067f33cde454c7e25c55928e72074a4f7ba05ce8bfd",
@@ -19,6 +19,10 @@
     "AlgebraAppendicesFrozen.lean": "cfed13e09d8b0dc353de395511c8259b112ae578b099e90408107551502b2290",
     "LinearContact.lean": "506c9dc77060527e4f39d763139d933081b43c95d2d2588d6faabd57cb33667c",
     "LocalDifference.lean": "ba9a348990dc6159b0edc3f47a035e0eb29c254815116ab0cc3256b9f02689e6",
+    "LowerRankMixed.lean": "503684b79533cb1f5b192e0c8e7c3f05bccec48d34356db5ce42c3535d39dd05",
+    "LowerRankGram.lean": "6451ae7b8d566ef2fde3be868b188ce9af719fa51ec102f85885e1d7a482f092",
+    "LowerRankSpecialization.lean": "8195acf3e4c1df08746c9748b0528446fc58c5a50ec3917376fb6eb6b824ee55",
+    "LowerRank.lean": "39c77e22aede7a1613590d7509e4c7961b72e4bbf79184e7527128d635db70e3",
     "PfaffianPhase.lean": "6013e394499ec7986c60ccdfe5b13b5a886cefd6f65377223582f85e360abe81",
     "SevenVertex.lean": "9614c5dee879977686eae41c1e08d70af5d3d9831b9088b1c762c776eb0daee9",
     "YMEYM/HiddenZerosArc.lean": "3646db978eff637c6af844f34af6118a97b6b74e3614f26f6bb1ba46f55cdac9",
@@ -75,6 +79,7 @@
     "PionProjection.HiddenZeros.TransportContract": "PionProjection.HiddenZeros.transportContract",
     "PionProjection.HiddenZeros.TwoRootSupportContract": "PionProjection.HiddenZeros.twoRootSupport",
     "PionProjection.HiddenZeros.WideEightContract": "PionProjection.HiddenZeros.wideEight",
+    "PionProjection.KLTResidue.LowerRankContract": "PionProjection.KLTResidue.lower_rank",
     "PionProjection.KLTResidue.ResidueContract": "PionProjection.KLTResidue.residueContract",
     "PionProjection.LinearContact.LinearContactContract": "PionProjection.LinearContact.linear_contact",
     "PionProjection.PfaffianPhase.PfaffianPhaseContract": "PionProjection.PfaffianPhase.pfaffian_phase",
@@ -86,8 +91,7 @@
     "PionProjection.HiddenZeros.SkinnyReleaseContract",
     "PionProjection.HiddenZeros.TwoRootContract",
     "PionProjection.HiddenZeros.TwoPionArcContract",
-    "PionProjection.HiddenZeros.FixtureContract",
-    "PionProjection.KLTResidue.LowerRankContract"
+    "PionProjection.HiddenZeros.FixtureContract"
   ],
   "transitive_axioms": {
     "PionProjection.HiddenZeros.bulkZero": [
@@ -200,6 +204,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "PionProjection.KLTResidue.lower_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PionProjection.KLTResidue.residueContract": [
       "propext",
       "Classical.choice",
@@ -223,19 +232,19 @@
   },
   "native_warm": {
     "FlavorSingletCollinearPions": {
-      "source_sha256": "db689fa89c458d746d44f87af92abd7cda43b12c127559464c294b84782e1d4c",
+      "source_sha256": "5571228ae616b931beaa4b207ef6398e1a70721cf11da11690fe7a92facf2ce9",
       "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "exit_code": 0,
-      "seconds": 13.907821299995703,
-      "object_sha256": "3af0b2e5c6a835170e5e739524fd75e50735b8c35a127a6f933a5e4037585f63"
+      "seconds": 38.03412910000043,
+      "object_sha256": "8186fa43ec1f1eef301e61ce0475fb9acf9050e48182291281aea840ff6b1f08"
     },
     "Batch2Acceptance": {
-      "source_sha256": "f0cbc5814f4231dcf9bf5fb0a30e53d7071304cac56e9e5653fac3adceff6d21",
+      "source_sha256": "defa29bd789f6b43eeffc02cbce5581353476491baa1efd76ca92c9ddfa5c9c1",
       "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
-      "log_sha256": "71683afc6ce94383d79f0204dd3087932fb65bed83754df5c9cc0e4e973f91d0",
+      "log_sha256": "20b392a64567596373500ee3f8e4224ac76165374119f60b15420c410bd0b256",
       "exit_code": 0,
-      "seconds": 13.592571599998337
+      "seconds": 13.728204800005187
     }
   }
 }
