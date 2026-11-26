@@ -23,6 +23,8 @@ The scalar and DR manifests record source SHA-256 checksums and original paths. 
 
 The local extraction check reused 646 authenticated project objects, elaborated the 28 affected modules and checked all ten interfaces with `--trust=0`. Both DR statement types match the historical Lean expression trees. The comparison also checks their transitive statement definitions, accounting for the relocation of the shared frame from its original module. A cold build, the official Comparator and the six external checker runs for this package are pending. [Local receipt](lean/extraction-receipt.json).
 
+The [scalar migration manifest](lean/migration-manifest.json) identifies 68 additional named results and the source of each retained module. The migration adds 197 modules. The single library import exposes the selected results, including channel kinematics, regular-value algebra and the adjacent-pole specialization.
+
 ## Computer algebra
 
 The [CAS guide](cas/README.md) gives replay commands, equation coverage, versions and the scope of the saved exact comparisons.

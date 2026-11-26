@@ -39,6 +39,15 @@ def verify_sources():
             raise ValueError(f"Unexpected source overlap with the previous library: {path}")
         pinned[path] = expected
     facade = projection["facade"]
+    migration = read("migration-manifest.json")
+    if migration["facade"]["previous_sha256"] != facade["sha256"]:
+        raise ValueError("The migration does not extend the recorded projection facade")
+    for row in migration["modules"].values():
+        path = row["path"]
+        if pinned.get(path) != row["previous_sha256"]:
+            raise ValueError(f"Unexpected migration predecessor at {path}")
+        pinned[path] = row["sha256"]
+    facade = migration["facade"]
     pinned[facade["path"]] = facade["sha256"]
     for path, expected in pinned.items():
         if sha256((HERE / path).read_bytes()).hexdigest() != expected:

@@ -29,6 +29,10 @@ theorem NumerReg.flatReg (h : NumerReg G p w) (hu : u <:+: w) (hlt : u.length < 
     FlatReg G p u :=
   fun v hv h2 => h v (hv.trans hu) h2 (lt_of_le_of_lt hv.length_le hlt)
 
+theorem ne_nil_of_two_le {u : List ℕ} (h : 2 ≤ u.length) : u ≠ [] := by
+  rintro rfl
+  simp at h
+
 end Predicates
 
 section Aux
@@ -108,6 +112,22 @@ theorem field_rel (hG : S.RelM GF GK) (hp : ∀ i, S.RelV (pF i) (pK i))
   (fieldRaw_rel hG hp he hw).mul hG
 
 variable {PF : σ → F} {PK : σ → K} {HF : Matrix σ σ F} {HK : Matrix σ σ K}
+
+/- Declaration-level migration from `formal/continuations/tensor-specialization-281/TensorSpecialization281Transfer.lean`.
+Original SHA-256 `4f7ecbed99890aa62cc6248324396279812982013c282690231ac45d923187bd`. -/
+
+omit [Fintype σ] in
+theorem Pdisk_rel (hp : ∀ i, S.RelV (pF i) (pK i)) (r : ℕ) : S.RelV (Pdisk r pF) (Pdisk r pK) :=
+  (RelV.list_sum _ fun i _ => hp i).neg
+
+omit [Fintype σ] in
+theorem splitMom_rel (hp : ∀ i, S.RelV (pF i) (pK i)) (hP : S.RelV PF PK) (h2 : (2 : K) ≠ 0) (r : ℕ) :
+    ∀ i, S.RelV (splitMom r pF PF i) (splitMom r pK PK i) := by
+  intro i
+  simp only [splitMom]
+  split_ifs
+  · exact RelV.smul ((Rel.ofNat 2).inv h2) hP
+  · exact hp i
 
 end Transfer
 

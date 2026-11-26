@@ -297,4 +297,28 @@ theorem ymAmp_append_singleton (G : Matrix σ σ K) (p e : ℕ → σ → K) (w 
     ymAmp G p e (w ++ [l]) = dot G (numer G p e w) (e l) := by
   simp [ymAmp]
 
+/- Declaration-level migration from `formal/continuations/tensor-generators-275/TensorGenerators275.lean`.
+Original SHA-256 `b283290daf7863492e56039a67744713c4ad3bd1eb0c567c39444db16353d93f`. -/
+
+def Pdisk (r : ℕ) (p : ℕ → σ → K) : σ → K := -((List.range' 1 r).map p).sum
+
+def splitMom (r : ℕ) (p : ℕ → σ → K) (P : σ → K) : ℕ → σ → K :=
+  fun i => if i = r + 1 ∨ i = r + 2 then (2 : K)⁻¹ • P else p i
+
+theorem fieldRaw_eq (G : Matrix σ σ K) (p e : ℕ → σ → K) (w : List ℕ) :
+    fieldRaw G p e w =
+      wedge (mom p w) (current G p e w)
+        - ((splits2 w).map fun xy => wedge (current G p e xy.1) (current G p e xy.2)).sum := rfl
+
+theorem field_eq (G : Matrix σ σ K) (p e : ℕ → σ → K) (w : List ℕ) :
+    field G p e w = fieldRaw G p e w * G := rfl
+
+theorem fieldRaw_singleton (G : Matrix σ σ K) (p e : ℕ → σ → K) (i : ℕ) :
+    fieldRaw G p e [i] = wedge (p i) (e i) := by
+  simp [fieldRaw, splits2_singleton, current_singleton, mom_singleton]
+
+theorem field_singleton (G : Matrix σ σ K) (p e : ℕ → σ → K) (i : ℕ) :
+    field G p e [i] = wedge (p i) (e i) * G := by
+  rw [field, fieldRaw_singleton]
+
 end YMEYM.TensorGenerators275

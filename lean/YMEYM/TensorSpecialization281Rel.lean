@@ -62,6 +62,14 @@ theorem Rel.div {x x' : F} {y y' : K} (h : S.Rel x y) (h' : S.Rel x' y') (hy : y
   rw [div_eq_mul_inv, div_eq_mul_inv]
   exact h.mul (h'.inv hy)
 
+theorem Rel.list_sum {α : Type*} (l : List α) {f : α → F} {g : α → K}
+    (h : ∀ x ∈ l, S.Rel (f x) (g x)) : S.Rel (l.map f).sum (l.map g).sum := by
+  induction l with
+  | nil => exact Rel.zero
+  | cons a l ih =>
+    simp only [List.map_cons, List.sum_cons]
+    exact (h a List.mem_cons_self).add (ih fun x hx => h x (List.mem_cons_of_mem a hx))
+
 theorem Rel.finset_sum {α : Type*} (s : Finset α) {f : α → F} {g : α → K}
     (h : ∀ x ∈ s, S.Rel (f x) (g x)) : S.Rel (∑ x ∈ s, f x) (∑ x ∈ s, g x) := by
   classical
@@ -70,6 +78,13 @@ theorem Rel.finset_sum {α : Type*} (s : Finset α) {f : α → F} {g : α → K
   | insert a s ha ih =>
     rw [Finset.sum_insert ha, Finset.sum_insert ha]
     exact (h a (Finset.mem_insert_self a s)).add (ih fun x hx => h x (Finset.mem_insert_of_mem hx))
+
+/- Declaration-level migration from `formal/continuations/tensor-specialization-281/TensorSpecialization281Rel.lean`.
+Original SHA-256 `2e899fb137d51258ab8b2786277fd59fc50aac79edafeefddeb7439100d61e6d`. -/
+
+theorem Rel.neg {x : F} {y : K} (h : S.Rel x y) : S.Rel (-x) (-y) := by
+  obtain ⟨a, rfl, rfl⟩ := h
+  exact ⟨-a, map_neg _ _, map_neg _ _⟩
 
 section Vectors
 
@@ -94,9 +109,20 @@ theorem RelV.list_sum {α : Type*} (l : List α) {f : α → σ → F} {g : α �
     simp only [List.map_cons, List.sum_cons]
     exact (h a List.mem_cons_self).add (ih fun x hx => h x (List.mem_cons_of_mem a hx))
 
+theorem RelV.finset_sum {α : Type*} (s : Finset α) {f : α → σ → F} {g : α → σ → K}
+    (h : ∀ x ∈ s, S.RelV (f x) (g x)) : S.RelV (∑ x ∈ s, f x) (∑ x ∈ s, g x) := by
+  intro i
+  rw [Finset.sum_apply, Finset.sum_apply]
+  exact Rel.finset_sum s fun x hx => h x hx i
+
 theorem RelV.dotProduct [Fintype σ] {x x' : σ → F} {y y' : σ → K} (h : S.RelV x y) (h' : S.RelV x' y') :
     S.Rel (x ⬝ᵥ x') (y ⬝ᵥ y') :=
   Rel.finset_sum Finset.univ fun i _ => (h i).mul (h' i)
+
+/- Declaration-level migration from `formal/continuations/tensor-specialization-281/TensorSpecialization281Rel.lean`.
+Original SHA-256 `2e899fb137d51258ab8b2786277fd59fc50aac79edafeefddeb7439100d61e6d`. -/
+
+theorem RelV.neg {x : σ → F} {y : σ → K} (h : S.RelV x y) : S.RelV (-x) (-y) := fun i => (h i).neg
 
 end Vectors
 
@@ -138,6 +164,12 @@ theorem RelM.list_sum {α : Type*} (l : List α) {f : α → Matrix σ τ F} {g 
   | cons a l ih =>
     simp only [List.map_cons, List.sum_cons]
     exact (h a List.mem_cons_self).add (ih fun x hx => h x (List.mem_cons_of_mem a hx))
+
+theorem RelM.finset_sum {α : Type*} (s : Finset α) {f : α → Matrix σ τ F} {g : α → Matrix σ τ K}
+    (h : ∀ x ∈ s, S.RelM (f x) (g x)) : S.RelM (∑ x ∈ s, f x) (∑ x ∈ s, g x) := by
+  intro i j
+  rw [Matrix.sum_apply, Matrix.sum_apply]
+  exact Rel.finset_sum s fun x hx => h x hx i j
 
 end Matrices
 
@@ -188,6 +220,13 @@ theorem rel_t8 {a b c d : Matrix σ σ F} {a' b' c' d' : Matrix σ σ K} (ha : S
   · exact (((ha.mul hb).trace.mul (hc.mul hd).trace).add ((ha.mul hc).trace.mul (hb.mul hd).trace)).add
       ((ha.mul hd).trace.mul (hb.mul hc).trace)
 
+/- Declaration-level migration from `formal/continuations/tensor-specialization-281/TensorSpecialization281Rel.lean`.
+Original SHA-256 `2e899fb137d51258ab8b2786277fd59fc50aac79edafeefddeb7439100d61e6d`. -/
+
+theorem rel_t8F {X : Fin 4 → Matrix σ σ F} {Y : Fin 4 → Matrix σ σ K} (h : ∀ j, S.RelM (X j) (Y j)) :
+    S.Rel (t8F X) (t8F Y) :=
+  rel_t8 (h 0) (h 1) (h 2) (h 3)
+
 end Elementary
 
 section Words
@@ -205,6 +244,68 @@ theorem infix_of_mem_splits3 {w : List ℕ} {xyz : List ℕ × List ℕ × List 
   refine ⟨?_, List.infix_append _ _ _, (List.suffix_append _ _).isInfix⟩
   rw [List.append_assoc]
   exact (List.prefix_append _ _).isInfix
+
+/- Declaration-level migration from `formal/continuations/tensor-specialization-281/TensorSpecialization281Rel.lean`.
+Original SHA-256 `2e899fb137d51258ab8b2786277fd59fc50aac79edafeefddeb7439100d61e6d`. -/
+
+theorem compositions_bound : ∀ (n k : ℕ) (c : List ℕ), c ∈ compositions n k →
+    ∀ s ∈ c, 1 ≤ s ∧ s + (k - 1) ≤ n
+  | _, 0, c, hc => by simp [compositions] at hc
+  | n, 1, c, hc => by
+    rw [compositions] at hc
+    split_ifs at hc with hn
+    · simp only [List.mem_singleton] at hc
+      subst hc
+      intro s hs
+      simp only [List.mem_singleton] at hs
+      omega
+    · simp at hc
+  | n, k + 2, c, hc => by
+    rw [compositions] at hc
+    simp only [List.mem_flatMap, List.mem_range, List.mem_map] at hc
+    obtain ⟨j, hj, t, ht, rfl⟩ := hc
+    have ih := compositions_bound (n - (j + 1)) (k + 1) t ht
+    intro s hs
+    simp only [List.mem_cons] at hs
+    rcases hs with rfl | hs
+    · omega
+    · have := ih s hs
+      omega
+
+theorem mem_blocksOf : ∀ (w c : List ℕ) (b : List ℕ), b ∈ blocksOf w c →
+    b <:+: w ∧ ∃ s ∈ c, b.length ≤ s
+  | _, [], b, hb => by simp [blocksOf] at hb
+  | w, s :: ss, b, hb => by
+    rw [blocksOf, List.mem_cons] at hb
+    rcases hb with rfl | hb
+    · exact ⟨(List.take_prefix s w).isInfix, s, List.mem_cons_self, by simp⟩
+    · obtain ⟨h1, t, ht, hle⟩ := mem_blocksOf (w.drop s) ss b hb
+      exact ⟨h1.trans (List.drop_suffix s w).isInfix, t, List.mem_cons_of_mem s ht, hle⟩
+
+theorem getD_mem_or_nil (bs : List (List ℕ)) (j : ℕ) : bs.getD j [] ∈ bs ∨ bs.getD j [] = [] := by
+  rw [List.getD_eq_getElem?_getD]
+  cases h : bs[j]? with
+  | none => right; rfl
+  | some b => left; exact List.mem_of_getElem? h
+
+theorem blockAt_infix {order : List ℕ} {bs : List (List ℕ)} (hbs : bs ∈ fourBlockings order) (j : Fin 4)
+    {u : List ℕ} (hu : u <:+: blockAt bs j) (hne : u ≠ []) :
+    (∃ v ∈ rotations order, u <:+: v) ∧ u.length + 3 ≤ order.length := by
+  unfold fourBlockings at hbs
+  simp only [List.mem_flatMap, List.mem_map] at hbs
+  obtain ⟨w, hw, c, hc, rfl⟩ := hbs
+  rcases getD_mem_or_nil (blocksOf w c) j with hb | hb
+  · obtain ⟨hinf, s, hs, hle⟩ := mem_blocksOf w c _ hb
+    have hcb := compositions_bound _ 4 c hc s hs
+    exact ⟨⟨w, hw, hu.trans hinf⟩, by have := hu.length_le; unfold blockAt at this; omega⟩
+  · exfalso
+    unfold blockAt at hu
+    rw [hb] at hu
+    exact hne (List.eq_nil_of_infix_nil hu)
+
+theorem rotateWord_eq_rotate {order : List ℕ} {k : ℕ} (hk : k ≤ order.length) :
+    rotateWord order k = order.rotate k := by
+  rw [rotateWord, List.rotate_eq_drop_append_take hk]
 
 end Words
 
