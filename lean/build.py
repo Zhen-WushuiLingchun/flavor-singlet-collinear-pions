@@ -60,6 +60,16 @@ def verify_sources():
             raise ValueError(f"Unexpected source overlap with the previous library: {path}")
         pinned[path] = expected
     facade = next_facade
+    if (HERE / "batch2-manifest.json").is_file():
+        batch = read("batch2-manifest.json")
+        successor = batch["facade"]
+        if successor["path"] != facade["path"] or successor["previous_sha256"] != facade["sha256"]:
+            raise ValueError("The batch-2 import does not extend the double-soft import")
+        for path, expected in batch["modules"].items():
+            if path in pinned or path == facade["path"]:
+                raise ValueError(f"Unexpected batch-2 source overlap at {path}")
+            pinned[path] = expected
+        facade = successor
     pinned[facade["path"]] = facade["sha256"]
     for path, expected in pinned.items():
         if sha256((HERE / path).read_bytes()).hexdigest() != expected:
