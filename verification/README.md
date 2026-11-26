@@ -1,0 +1,17 @@
+# Exporting the mathematical library for kernel replay
+
+Run the exporter with the pinned compiler in a Lake environment containing the compiled library. The module file has one project module name per line. Include the complete roster of project modules. The extra-roots file has one Lean name per line as a JSON array, with string and numeric name components preserved. For example, the entry for the regular dimensional-reduction theorem is `["PionProjection","regularContract"]`. Supply any standard primitive roots required by the Comparator configuration alongside the theorem roots.
+
+~~~~sh
+lake env lean --trust=0 --run ../verification/ExportProject.lean modules.txt required-roots.ndjson project-inventory.ndjson > solution.ndjson
+~~~~
+
+Run this command from the Lean project directory. Capture standard output directly as bytes in the solution NDJSON and record its SHA-256. The inventory goes to the separate path in the final argument. Lean can generate a partial implementation companion for a total recursive definition. The exporter selects every safe, total project declaration, including its private proofs. LeanExport follows dependencies from those roots. An explicitly requested unsafe or partial root is an error.
+
+The following small regression test compiles a total function defined by well-founded recursion and a theorem about it. It checks the mathematical declarations in the export, locates the compiler-generated partial companion in the inventory, and exercises rejection of explicitly requested partial and unsafe roots. From the repository root, use the pinned Lean executable and Python 3.11 or later.
+
+~~~~text
+python verification/check_selection.py --driver verification/ExportProject.lean --lean /path/to/pinned/lean
+~~~~
+
+For a release, compare against the independently frozen challenge and record all six native verdicts on the same complete solution SHA-256. The small test covers export selection. The full replay checks the proofs.

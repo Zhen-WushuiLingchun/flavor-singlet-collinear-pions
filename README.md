@@ -27,11 +27,13 @@ python lean/build.py --verify-only
 python lean/build.py
 ```
 
+The [kernel replay guide](verification/README.md) describes how to export a compiled library and test that its mathematical declarations are retained.
+
 The scalar and DR manifests record source SHA-256 checksums and original paths. The original Windows line endings are kept when present. Seven DR dependencies contain only the declarations needed by the retained source closure, with the original byte ranges and checksums in the DR manifest. [Scalar sources](lean/source-manifest.json), [DR sources](lean/dr-source-manifest.json).
 
 The historical extraction check reused 646 authenticated project objects, elaborated the 28 affected modules and checked all ten interfaces with `--trust=0`. Both DR statement types match the historical Lean expression trees. The comparison also checks their transitive statement definitions, accounting for the relocation of the shared frame from its original module. [Extraction receipt](lean/extraction-receipt.json).
 
-The later scalar baseline at `68f19f17` completed a cold build of 882 modules and the official Comparator completed all 11 baseline declaration comparisons. On its full export Lean default, Lean paranoid and Lean4Lean accepted, and Nanoda, Con-Leche and Con-Ron rejected. The official checker group exited with status 1. These results are bound to the baseline revision.
+The scalar baseline at `68f19f17` completed a cold build of 882 modules. Its initial export included 132 compiler-generated partial definitions as roots, which three checkers rejected. The corrected export retains all 107,324 other declarations with identical types and bodies. The official Comparator compared all 11 frozen interfaces and exited with status 0 after all six kernels accepted the same file. [Baseline receipt](verification/baseline-68f19f17.json).
 
 For the double-soft successor, native Lean `--trust=0` elaborated the 26 new modules and the main import using authenticated baseline objects. An audit through that import checked all eleven frozen theorem types, their owners, universe arities and transitive axioms. A cold build, official Comparator and six-checker replay on a full export of the successor remain pending. [Double-soft manifest](lean/double-soft-manifest.json).
 

@@ -1,0 +1,106 @@
+{
+  "library_source_commit": "68f19f17b78c9be54bbefa1ea1c5993209e79f1d",
+  "lean_revision": "470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "mathlib_revision": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "cold_build": {
+    "modules": 882,
+    "seconds": 11827.525511200001,
+    "receipt_sha256": "e6dfd2a4d2832d69e21e65e4ab6c60b16adf684d5455abd282f1170e388331a4"
+  },
+  "challenge_sha256": "79c162c047ad95081927d72be8447537c83ede7e3d92f9697b3f00bbaad357fc",
+  "challenge_roots": [
+    "YMEYM.V118TrustedContracts.t1_disk_source",
+    "YMEYM.V118TrustedContracts.qtds_finite_source",
+    "YMEYM.V118TrustedContracts.worldsheet_BG_polynomial",
+    "YMEYM.V118TrustedContracts.worldsheet_BG_regular",
+    "YMEYM.V118TrustedContracts.worldsheet_Peano",
+    "YMEYM.V118TrustedContracts.klt_half_endpoint",
+    "YMEYM.V118TrustedContracts.klt_full_endpoint",
+    "YMEYM.V118TrustedContracts.klt_alpha_dictionary",
+    "PionProjection.regularContract",
+    "PionProjection.endpointContract",
+    "PionProjection.genericChannelsContract"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "solution_sha256": "704f7273e39ce0c7f6b65b94619d4d8f80a2ab8696640415fb0816e2780bd59b",
+  "solution_bytes": 1992985290,
+  "previous_solution_sha256": "b10f698b36ee10d15cc981998a0d9f51a507310902fb0f4409afacabd18b261c",
+  "previous_accepted_kernels": 3,
+  "selection": {
+    "exporter_sha256": "5381a941bb918f68248011879a021d7cfd07b9cff3068d47087c9228454cdca3",
+    "partial_implementations_removed": 132,
+    "retained_declarations_compared": 107324,
+    "required_roots_compared": 79,
+    "structural_audit_sha256": "69b3319f9d6ea3ef6052f883e908f3e873b34ec8e529169cebe353755b6abd9f"
+  },
+  "sandbox_sha256": "4bccdb93c419836989d9d1bb5f73294f03661543cb91cc04c46134fea653bc3c",
+  "official_comparator_exit": 0,
+  "official_wall_seconds": 2630.696806400003,
+  "official_receipt_sha256": "be62cd64104c40df2c2ab0880cb5fed9e28f5742f8a81100fecb39c09275c1f8",
+  "official_stdout_sha256": "fa67fa33495808368689a93708d304b5bab18f663b103b842772dcd77b981f0d",
+  "official_stderr_sha256": "9a23fdf419bec1e84724f4abd322afcae0b295e117c912c579a7648016f7438e",
+  "kernels": [
+    {
+      "kernel": "nanoda",
+      "exit_code": 0,
+      "executable_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+      "arguments_before_input": [],
+      "banner_interval_seconds": 104.42508229999657
+    },
+    {
+      "kernel": "con-leche",
+      "exit_code": 0,
+      "executable_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+      "arguments_before_input": [
+        "--verified",
+        "--jobs=1",
+        "--progress=2048"
+      ],
+      "banner_interval_seconds": 737.5285542999991
+    },
+    {
+      "kernel": "con-ron",
+      "exit_code": 0,
+      "executable_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "arguments_before_input": [
+        "--verified",
+        "--jobs=1",
+        "--progress=2048"
+      ],
+      "banner_interval_seconds": 477.6922870999988
+    },
+    {
+      "kernel": "Lean paranoid",
+      "exit_code": 0,
+      "executable_sha256": "00034357f65aa93e49b710f7671960518459d91e052797532545adaae1275286",
+      "arguments_before_input": [
+        "--silent",
+        "--from-export"
+      ],
+      "banner_interval_seconds": 387.5846954000008
+    },
+    {
+      "kernel": "lean4lean",
+      "exit_code": 0,
+      "executable_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "arguments_before_input": [
+        "--import"
+      ],
+      "banner_interval_seconds": 405.46063099999446
+    },
+    {
+      "kernel": "Lean default",
+      "exit_code": 0,
+      "executable_sha256": "9e36e955a251b1313c8eb5b7fa101282d51df109d34d8bb7c1cfdf51985aba29",
+      "arguments_before_input": [
+        "--silent",
+        "--from-export"
+      ],
+      "banner_interval_seconds": 318.452707299999
+    }
+  ]
+}
