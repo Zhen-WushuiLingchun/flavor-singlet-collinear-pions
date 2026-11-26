@@ -31,6 +31,14 @@ def verify_sources():
             if path in pinned and pinned[path] != row["sha256"]:
                 raise ValueError(f"Conflicting source pins for {path}")
             pinned[path] = row["sha256"]
+    projection = read("pion-projection-manifest.json")
+    if projection["previous_facade_sha256"] != facade["sha256"]:
+        raise ValueError("The pion projection does not extend the recorded DR facade")
+    for path, expected in projection["sources"].items():
+        if path in pinned:
+            raise ValueError(f"Unexpected source overlap with the previous library: {path}")
+        pinned[path] = expected
+    facade = projection["facade"]
     pinned[facade["path"]] = facade["sha256"]
     for path, expected in pinned.items():
         if sha256((HERE / path).read_bytes()).hexdigest() != expected:

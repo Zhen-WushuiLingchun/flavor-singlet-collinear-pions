@@ -1,0 +1,178 @@
+{
+  "authenticated_baseline_objects": 675,
+  "base_commit": "168500f5e2cfbf6fb5f83a1a57e515d0d4701e45",
+  "baseline_warm_receipt_sha256": "00add4d4f7428ef4ec1c485102ce38e97b27344b91f9f3b87058b5387901b2d5",
+  "cold_build": "NOT_RUN",
+  "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "facade": {
+    "path": "FlavorSingletCollinearPions.lean",
+    "receipt_sha256": "844dec68efe7a614f74f9b9fa7e349168ca04100d9bd9d99a0af14a693f665a3",
+    "sha256": "b7c94b749b94ba177c177f5d0f68502bd278c2818bdff5f9a7e2e943dab7f412"
+  },
+  "frozen_input_sha256": {
+    "FROZEN-CONTRACT.md": "5b78185fd973160a6ae02b0c6d3762be495ed77d119c0e75c0eb581422f42825",
+    "FrozenStatements.lean.txt": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c"
+  },
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "modules": {
+    "PionProjectionAudit": {
+      "direct_imports": [
+        "YMEYM.PionProjectionEndpoint",
+        "YMEYM.PionProjectionRegular"
+      ],
+      "log_sha256": "54e07e95d8ee3bdfc1a47adc89bdd04111b8d33f5ff262492a7a9c4cc899476b",
+      "object_sha256": null,
+      "receipt_sha256": "d17ed07c201ee4accd38c1e9529d310f268940d59facbe580c9784611a90fbe4",
+      "seconds": 15.001765499997418,
+      "source_sha256": "972208d1e9c70a0e701618d8db94bd6b3c2eb7edb096cc06657f5e2de1dcb8a7"
+    },
+    "YMEYM.PionProjection": {
+      "direct_imports": [
+        "YMEYM.DRFrame",
+        "YMEYM.TensorGenerators275",
+        "YMEYM.DiskSource",
+        "Mathlib.RingTheory.MvPolynomial.Basic",
+        "Mathlib.RingTheory.Localization.FractionRing",
+        "Mathlib.Algebra.CharP.Algebra"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "3ee3b03e1c85ffd5f1232140281c93d7a4da700977751a4d2490e8afff8bfaa3",
+      "receipt_sha256": "39e9d02de09a041abdf47a3bf763a955c6d5073d86dd2032ab77ffa56539f766",
+      "seconds": 16.34237529999882,
+      "source_sha256": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c"
+    },
+    "YMEYM.PionProjectionChannels": {
+      "direct_imports": [
+        "YMEYM.PionProjectionKinematics"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "45296a441f1a739f8e595fd45391b242681052f74849a1a53686af4743ac52a5",
+      "receipt_sha256": "a7363f6f9cf90a7fb941b7b6c8720aadcd15c45dbd4566a715ef0d4fe370f384",
+      "seconds": 15.855952599999,
+      "source_sha256": "eb1ef6f7980e87efe0ebb4d44112f5edd7eae4df0828f45c6d73caa2033013ab"
+    },
+    "YMEYM.PionProjectionEndpoint": {
+      "direct_imports": [
+        "YMEYM.PionProjectionEndpointChart",
+        "YMEYM.PionProjectionTransport",
+        "YMEYM.PionProjectionWords"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "30e82f548edd11f56298fb4eb19d2e102c0aac881e4415011a2f267d5140fc44",
+      "receipt_sha256": "ea6d9cce7f4a1b112848bee85f4012f9ba2a087d7c286383f94cd35c8ec2ea99",
+      "seconds": 15.290490200000932,
+      "source_sha256": "0d83ec2b56f01bf3f1d8db4e11f5e46a933f89dc52239c0f790fd37fa0846a01"
+    },
+    "YMEYM.PionProjectionEndpointChart": {
+      "direct_imports": [
+        "YMEYM.PionProjectionChannels",
+        "YMEYM.PionProjectionRational"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "6c35d0552647709415ed288c403c0d863bb4787ebd81986348a37e97108749b2",
+      "receipt_sha256": "047b587fb5b52f42004a9fe3c48129c71280808771d60052601de40d22c7b420",
+      "seconds": 15.566568900001585,
+      "source_sha256": "fa3a9584069575da46bbe4ba2005351a5c335ea9d486488b58eddefd20524d04"
+    },
+    "YMEYM.PionProjectionKinematics": {
+      "direct_imports": [
+        "YMEYM.PionProjection",
+        "YMEYM.ConservingGramPerturbation"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "bf30e1e538c4768cad7a6598df3cdba6df8e276089d3b6ef85c1c0e20c69ca57",
+      "receipt_sha256": "cd042ebaf6cd220a7250e298de750ba11191dfffa2c45caa85ed64fcef331286",
+      "seconds": 15.500293500001135,
+      "source_sha256": "ac71fd724a89739c3be2dd1a3b45db71667131865dafbf790cd4c03357aa4a12"
+    },
+    "YMEYM.PionProjectionRational": {
+      "direct_imports": [
+        "YMEYM.PionProjection"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "1007cd4b78e672c58aebcba2ed131a63bfde7eda110a066dc49e3d04c1acea38",
+      "receipt_sha256": "7b7a0ee361e55f43980f09afeaef3cac82ab2bf75cebe72197f2bcedf17f91ca",
+      "seconds": 15.612391499998921,
+      "source_sha256": "2d27afa77429eaa855859df20ef9aff3a44f73a5f3f579a074e4686caeb2ffdf"
+    },
+    "YMEYM.PionProjectionRegular": {
+      "direct_imports": [
+        "YMEYM.PionProjection",
+        "YMEYM.DRCyclicAnchors20261018"
+      ],
+      "log_sha256": "cc92ecd159816fd10a3d59e1b353e6858089d51d4fd29ad1ac1f324613c2daf5",
+      "object_sha256": "e0dea907b4d89117d2e2a59daa4091d536d30ad3fd675e464e6dd9ebf26a1514",
+      "receipt_sha256": "4cb656d873c9aaf637df6909662ee6da8215973a6819eab595d4380e3e3191e8",
+      "seconds": 16.398557000000437,
+      "source_sha256": "8d29d1b888cd43a89504e5af77168cc0950c39ae3123db8fe64ac5fc16458226"
+    },
+    "YMEYM.PionProjectionTransport": {
+      "direct_imports": [
+        "YMEYM.PionProjectionRegular",
+        "YMEYM.TensorNaturality275"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "957754f9ed3151c504a54458feafb85f07a8e2e6e77332bd0f40230fdc6cbc49",
+      "receipt_sha256": "0d094b792c802ca06059428a5cdd57e28904bc03fb9c8a63e33190793063adc6",
+      "seconds": 16.01566509999975,
+      "source_sha256": "471b2535f2f8a730097290e4007e2d530b4010bd6e8be20e17e4e2d052d4f241"
+    },
+    "YMEYM.PionProjectionWords": {
+      "direct_imports": [
+        "YMEYM.PionProjection"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "object_sha256": "c3947e1f0c65ac2c89de9afe81282353a18eaa44e8738f4860f6e1ca6f1effa6",
+      "receipt_sha256": "a5b36b3787afb306c3d45cc9d66ee1dd6a5daeba525a880a5792f02055de03fe",
+      "seconds": 15.58832170000096,
+      "source_sha256": "00e365cab807db008a0d2d73f3d24cbed7a56112c861c93286cbc3c0cc6d1ac9"
+    }
+  },
+  "native_elaboration": "PASS (--trust=0)",
+  "new_export": "NOT_RUN",
+  "official_comparator": "NOT_RUN",
+  "previous_facade_sha256": "d10f3416f1cb26f5271edd3554d4a2845dbedff2f3ae394b61685a0efc11ec6f",
+  "provider_source_sha256": {
+    "CayleyTrees.lean": "188131c5fa88e0fac72789fc22522602bdb6d1c475b996940e9a7535eeed0c06",
+    "DRFrame.lean": "ec74384177e3e04706c531b415e5d0b24c82d329721ed8d173006256fcb7fc93",
+    "DiskKernelRows.lean": "46c297a702f78aa348afdeaaec34bca03aef97925bfdc22f8e3c4745fc0f1b65",
+    "DiskSource.lean": "6fcbbc6d32ec3ccfdd0bb0dd1aec97b1c2bbaa1b610ae999ab06f2dd1ff94433",
+    "TensorGenerators275.lean": "7d7dd7fc1a9c29e779c78e5608a863e699d2d011c58ed29f68e012a30a13cf83"
+  },
+  "sealed_warm_receipt_sha256": "173d6089c2994e7ec140a341a09840ebb1e1ce06e36d654715d1bd8e9050294d",
+  "six_checkers": "NOT_RUN",
+  "sources": {
+    "YMEYM/PionProjection.lean": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c",
+    "YMEYM/PionProjectionChannels.lean": "eb1ef6f7980e87efe0ebb4d44112f5edd7eae4df0828f45c6d73caa2033013ab",
+    "YMEYM/PionProjectionEndpoint.lean": "0d83ec2b56f01bf3f1d8db4e11f5e46a933f89dc52239c0f790fd37fa0846a01",
+    "YMEYM/PionProjectionEndpointChart.lean": "fa3a9584069575da46bbe4ba2005351a5c335ea9d486488b58eddefd20524d04",
+    "YMEYM/PionProjectionKinematics.lean": "ac71fd724a89739c3be2dd1a3b45db71667131865dafbf790cd4c03357aa4a12",
+    "YMEYM/PionProjectionRational.lean": "2d27afa77429eaa855859df20ef9aff3a44f73a5f3f579a074e4686caeb2ffdf",
+    "YMEYM/PionProjectionRegular.lean": "8d29d1b888cd43a89504e5af77168cc0950c39ae3123db8fe64ac5fc16458226",
+    "YMEYM/PionProjectionTransport.lean": "471b2535f2f8a730097290e4007e2d530b4010bd6e8be20e17e4e2d052d4f241",
+    "YMEYM/PionProjectionWords.lean": "00e365cab807db008a0d2d73f3d24cbed7a56112c861c93286cbc3c0cc6d1ac9",
+    "audits/PionProjectionAudit.lean": "972208d1e9c70a0e701618d8db94bd6b3c2eb7edb096cc06657f5e2de1dcb8a7"
+  },
+  "theorems": {
+    "endpointContract": "EndpointContract",
+    "genericChannelsContract": "GenericChannelsContract",
+    "regularContract": "RegularContract"
+  },
+  "transitive_axioms": {
+    "endpointContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "genericChannelsContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "regularContract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
