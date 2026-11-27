@@ -1,0 +1,292 @@
+{
+ "script": "check_30_conversion.py",
+ "python": "3.13.5",
+ "sympy": "1.14.0",
+ "parts": {
+  "A_symbolic": {
+   "vertex_equals_four_term_expansion": true,
+   "numerator_on_shell": "-Pk*Qe*Qf",
+   "denominator_on_shell": "2*Pk",
+   "cross_multiplied_residual": "0",
+   "ok": true
+  },
+  "B_embedding": {
+   "points": 6,
+   "rows": [
+    {
+     "P": [
+      1,
+      2,
+      3
+     ],
+     "k": [
+      2,
+      -1,
+      5
+     ],
+     "e": "generic e",
+     "k.P": "340",
+     "lhs": "-76",
+     "rhs": "-76"
+    },
+    {
+     "P": [
+      1,
+      2,
+      3
+     ],
+     "k": [
+      2,
+      -1,
+      5
+     ],
+     "e": "momentum-copy e",
+     "k.P": "340",
+     "lhs": "6460",
+     "rhs": "6460"
+    },
+    {
+     "P": [
+      3,
+      1,
+      -2
+     ],
+     "k": [
+      1,
+      4,
+      1
+     ],
+     "e": "generic e",
+     "k.P": "212",
+     "lhs": "-18018",
+     "rhs": "-18018"
+    },
+    {
+     "P": [
+      3,
+      1,
+      -2
+     ],
+     "k": [
+      1,
+      4,
+      1
+     ],
+     "e": "momentum-copy e",
+     "k.P": "212",
+     "lhs": "-19292",
+     "rhs": "-19292"
+    },
+    {
+     "P": [
+      2,
+      5,
+      1
+     ],
+     "k": [
+      -3,
+      2,
+      4
+     ],
+     "e": "generic e",
+     "k.P": "890",
+     "lhs": "-16352",
+     "rhs": "-16352"
+    },
+    {
+     "P": [
+      2,
+      5,
+      1
+     ],
+     "k": [
+      -3,
+      2,
+      4
+     ],
+     "e": "momentum-copy e",
+     "k.P": "890",
+     "lhs": "-99680",
+     "rhs": "-99680"
+    },
+    {
+     "P": [
+      1,
+      -1,
+      4
+     ],
+     "k": [
+      5,
+      2,
+      -1
+     ],
+     "e": "generic e",
+     "k.P": "980",
+     "lhs": "-3402",
+     "rhs": "-3402"
+    },
+    {
+     "P": [
+      1,
+      -1,
+      4
+     ],
+     "k": [
+      5,
+      2,
+      -1
+     ],
+     "e": "momentum-copy e",
+     "k.P": "980",
+     "lhs": "-61740",
+     "rhs": "-61740"
+    },
+    {
+     "P": [
+      4,
+      3,
+      2
+     ],
+     "k": [
+      1,
+      1,
+      -6
+     ],
+     "e": "generic e",
+     "k.P": "2152",
+     "lhs": "-4557/2",
+     "rhs": "-4557/2"
+    },
+    {
+     "P": [
+      4,
+      3,
+      2
+     ],
+     "k": [
+      1,
+      1,
+      -6
+     ],
+     "e": "momentum-copy e",
+     "k.P": "2152",
+     "lhs": "-158172",
+     "rhs": "-158172"
+    },
+    {
+     "P": [
+      2,
+      -3,
+      1
+     ],
+     "k": [
+      3,
+      5,
+      2
+     ],
+     "e": "generic e",
+     "k.P": "244",
+     "lhs": "-7872",
+     "rhs": "-7872"
+    },
+    {
+     "P": [
+      2,
+      -3,
+      1
+     ],
+     "k": [
+      3,
+      5,
+      2
+     ],
+     "e": "momentum-copy e",
+     "k.P": "244",
+     "lhs": "-23424",
+     "rhs": "-23424"
+    }
+   ],
+   "ok": true,
+   "note": "e is not required to be transverse to k"
+  },
+  "C_soft_power": {
+   "rows": [
+    {
+     "P": [
+      1,
+      2,
+      3
+     ],
+     "khat": [
+      2,
+      -1,
+      5
+     ],
+     "P.khat": "340",
+     "Q.f": "38",
+     "value": "6460*epsilon"
+    },
+    {
+     "P": [
+      3,
+      1,
+      -2
+     ],
+     "khat": [
+      1,
+      4,
+      1
+     ],
+     "P.khat": "212",
+     "Q.f": "-182",
+     "value": "-19292*epsilon"
+    },
+    {
+     "P": [
+      2,
+      5,
+      1
+     ],
+     "khat": [
+      -3,
+      2,
+      4
+     ],
+     "P.khat": "890",
+     "Q.f": "-224",
+     "value": "-99680*epsilon"
+    },
+    {
+     "P": [
+      1,
+      -1,
+      4
+     ],
+     "khat": [
+      5,
+      2,
+      -1
+     ],
+     "P.khat": "980",
+     "Q.f": "-126",
+     "value": "-61740*epsilon"
+    }
+   ],
+   "ok": true,
+   "statement": "ratio = +eps (P.khat)(Q.f)/2 : first order in eps, nonzero coefficient at generic points"
+  },
+  "D_negative_controls": {
+   "drop_P_null_residual": "PP*Qe*Qf/2",
+   "drop_Q_dot_k_residual": "Qk*(Pe*Qf + Qe*kf + Qf*ke - Qk*ef)",
+   "drop_Q_dot_P_residual": "QP*Qe*kf",
+   "drop_k_null_residual": "-Qe*Qf*kk/2",
+   "k_collinear_with_P": {
+    "numerator": "0",
+    "denominator": "0",
+    "rhs": "-76"
+   },
+   "ok": true
+  }
+ },
+ "status": "PASS"
+}

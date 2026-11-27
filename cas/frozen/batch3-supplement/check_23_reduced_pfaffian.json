@@ -1,0 +1,96 @@
+{
+ "minor_identity": [
+  {
+   "corank": 2,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 2,
+   "some_minor_nonzero": true
+  },
+  {
+   "corank": 2,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 4,
+   "some_minor_nonzero": true
+  },
+  {
+   "corank": 4,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 4,
+   "some_minor_nonzero": false
+  },
+  {
+   "corank": 2,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 6,
+   "some_minor_nonzero": true
+  },
+  {
+   "corank": 4,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 6,
+   "some_minor_nonzero": false
+  },
+  {
+   "corank": 2,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 8,
+   "some_minor_nonzero": true
+  },
+  {
+   "corank": 4,
+   "dependent_holds": true,
+   "holds": true,
+   "n": 8,
+   "some_minor_nonzero": false
+  }
+ ],
+ "negative": {
+  "minor_identity_with_vector_outside_kernel": false,
+  "off_scattering_equations_distinct_values": 15,
+  "without_conservation_distinct_values": 15
+ },
+ "pass": true,
+ "psi_deleted_pairs_checked": 261,
+ "reduced_pfaffian": [
+  {
+   "conserved": true,
+   "independent": true,
+   "kernel_ones": true,
+   "kernel_z": true,
+   "n": 4,
+   "pairs": 6,
+   "scattering": true,
+   "solution_space_dim": 1,
+   "value_nonzero": true
+  },
+  {
+   "conserved": true,
+   "independent": true,
+   "kernel_ones": true,
+   "kernel_z": true,
+   "n": 6,
+   "pairs": 15,
+   "scattering": true,
+   "solution_space_dim": 6,
+   "value_nonzero": true
+  },
+  {
+   "conserved": true,
+   "independent": true,
+   "kernel_ones": true,
+   "kernel_z": true,
+   "n": 8,
+   "pairs": 28,
+   "scattering": true,
+   "solution_space_dim": 15,
+   "value_nonzero": true
+  }
+ ],
+ "sympy": "1.14.0"
+}

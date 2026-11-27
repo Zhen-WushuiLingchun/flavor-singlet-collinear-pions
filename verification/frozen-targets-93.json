@@ -1,0 +1,844 @@
+{
+  "count": 93,
+  "challenge_sha256": "01059e3cf94c5ca04fd95d26d28ae9005d3d3551990b3497e7e30de88c9e355c",
+  "parity_report_sha256": "c00352d0f09d2c132ce48443582aa869f580065fa42d48f6514733c1c347ef79",
+  "targets": [
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.t1_disk_source",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.t1_disk_source",
+      "witness": "YMEYM.V118TrustedContracts.t1_disk_source",
+      "definition_sha256": "ea386644892b8207162d011e03251716f25635c78e6ed59ff408a8d2b6c01ae7",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.qtds_finite_source",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.qtds_finite_source",
+      "witness": "YMEYM.V118TrustedContracts.qtds_finite_source",
+      "definition_sha256": "15035d93897c808792087f677e8334627b65f293f2359b95d63c367134331907",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.worldsheet_BG_polynomial",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.worldsheet_BG_polynomial",
+      "witness": "YMEYM.V118TrustedContracts.worldsheet_BG_polynomial",
+      "definition_sha256": "7d5d6997715215c50a471ea4ce3815d5af8c7e4600c2dd81dac76119bda1019d",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.worldsheet_BG_regular",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.worldsheet_BG_regular",
+      "witness": "YMEYM.V118TrustedContracts.worldsheet_BG_regular",
+      "definition_sha256": "2dee8b0c891312231e8074c93e9c12cbefba8ce9aca26310755fed948d56103e",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.worldsheet_Peano",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.worldsheet_Peano",
+      "witness": "YMEYM.V118TrustedContracts.worldsheet_Peano",
+      "definition_sha256": "42373de9d37c80d9e7478117ac09cfe02bc1ad18db936647ed8a176904f8587e",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.klt_half_endpoint",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.klt_half_endpoint",
+      "witness": "YMEYM.V118TrustedContracts.klt_half_endpoint",
+      "definition_sha256": "3463c12ccd077581910a5d6c1aa6165b40837878f152a8f3b1225411d5091410",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.klt_full_endpoint",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.klt_full_endpoint",
+      "witness": "YMEYM.V118TrustedContracts.klt_full_endpoint",
+      "definition_sha256": "46c54cb2eca3da627a8cb3ad338931889d997781670bf98179dbc7394596e79c",
+      "changed": "identical"
+    },
+    {
+      "group": "scalar",
+      "name": "YMEYM.V118TrustedContracts.klt_alpha_dictionary",
+      "module": "YMEYM.V118TrustedContracts",
+      "contract": "YMEYM.V118TrustedContracts.klt_alpha_dictionary",
+      "witness": "YMEYM.V118TrustedContracts.klt_alpha_dictionary",
+      "definition_sha256": "4a5dea9560bc1924f7fded876f8f5561b6d4e7de63fc337482e51ebdd2a2a31e",
+      "changed": "identical"
+    },
+    {
+      "group": "dr",
+      "name": "PionProjection.regularContract",
+      "module": "YMEYM.PionProjectionRegular",
+      "contract": "PionProjection.RegularContract",
+      "witness": "PionProjection.regularContract",
+      "definition_sha256": "c71d10a1572285a6c55df94d159390d84131ad3e2440b13700fcd50e3d69b82c",
+      "changed": "identical"
+    },
+    {
+      "group": "dr",
+      "name": "PionProjection.genericChannelsContract",
+      "module": "YMEYM.PionProjectionChannels",
+      "contract": "PionProjection.GenericChannelsContract",
+      "witness": "PionProjection.genericChannelsContract",
+      "definition_sha256": "7892b55ef3eb0f2ea829f1084db5895815ff4017796a0fc0c97f0cacd1748055",
+      "changed": "identical"
+    },
+    {
+      "group": "dr",
+      "name": "PionProjection.endpointContract",
+      "module": "YMEYM.PionProjectionEndpoint",
+      "contract": "PionProjection.EndpointContract",
+      "witness": "PionProjection.endpointContract",
+      "definition_sha256": "06a722774db8a737f6ece4e1c90c8d3d2575ad8f8705e06c06df42ee66f6be10",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.a1",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.A1Contract",
+      "witness": "PionProjection.DoubleSoft.a1",
+      "definition_sha256": "31696d237c0d55c3c98fdc51f791ad82693b7dc25042f97b9b5bb1870ee2013e",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.a1Components",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.A1ComponentsContract",
+      "witness": "PionProjection.DoubleSoft.a1Components",
+      "definition_sha256": "fa1a8ed87a2c1827a41f4a141e8bb2762963f543732baf4362b4b10879d75e3b",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.a2",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.A2Contract",
+      "witness": "PionProjection.DoubleSoft.a2",
+      "definition_sha256": "51ffcb1eae4e795ea47d1401f7e5d0f210c91a6f97542435e08b2e03f1c13648",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.a3",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.A3Contract",
+      "witness": "PionProjection.DoubleSoft.a3",
+      "definition_sha256": "157b6d495553ff94edf1c5bce07c91787af14b064a5e9823990ff31c02039521",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.a3Taylor",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.A3TaylorContract",
+      "witness": "PionProjection.DoubleSoft.a3Taylor",
+      "definition_sha256": "b57fab209568bea7f601273d6c6a134f1b05e14515f9aa0bf52bff7c80efac74",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.g1",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.G1Contract",
+      "witness": "PionProjection.DoubleSoft.g1",
+      "definition_sha256": "3089787a852af112c1ee4886ff9186c43cf338d02ab5aa1aa4352d783dd852b3",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.g2",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.G2Contract",
+      "witness": "PionProjection.DoubleSoft.g2",
+      "definition_sha256": "5afde76b18ba42b4bef25e92525d9010a3911d5013bfcfc0f94cc020136910fb",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.chain",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.ChainContract",
+      "witness": "PionProjection.DoubleSoft.chain",
+      "definition_sha256": "a849523870b7f1184f61ab816f2e0e66474853dc84c39506ce55790abb27474b",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.advisorChain",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.AdvisorChainContract",
+      "witness": "PionProjection.DoubleSoft.advisorChain",
+      "definition_sha256": "01302e30507fba847796e105c074b317e0e1c7406851d89eb7756b46915c9fe6",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.ref13Normalization",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.Ref13NormalizationContract",
+      "witness": "PionProjection.DoubleSoft.ref13Normalization",
+      "definition_sha256": "3529bab52b177bc8d906ee0764bb351bab849306ea99cb1f1f084b98dd186373",
+      "changed": "identical"
+    },
+    {
+      "group": "double-soft",
+      "name": "CompanionVerification.PionProjection.DoubleSoft.ref13Operator",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.DoubleSoft.Ref13OperatorContract",
+      "witness": "PionProjection.DoubleSoft.ref13Operator",
+      "definition_sha256": "88cb6dfd07f5b89e1d4e273c2f2a3693e0928db57ec092d7a1bd8116236d5f94",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.transportContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.TransportContract",
+      "witness": "PionProjection.HiddenZeros.transportContract",
+      "definition_sha256": "e834279ae14dc55407e161b4a468566172b46ee4dd9171f94c48f2a077dbc45f",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.regularValueUnique",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.RegularValueUniqueContract",
+      "witness": "PionProjection.HiddenZeros.regularValueUnique",
+      "definition_sha256": "e42001b6a9fc67dcd72fded76a0edcd9c73c3237f7ff509d47072d8dbad2dbc8",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.sourceRepresentationContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SourceRepresentationContract",
+      "witness": "PionProjection.HiddenZeros.sourceRepresentationContract",
+      "definition_sha256": "57bdaf9ef65c9de6657a0ebb8bd56a23f0c0bf41d70b7b20d76b49ca88dd9b91",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.genericDisk_identity",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.GenericDiskContract",
+      "witness": "PionProjection.HiddenZeros.genericDisk_identity",
+      "definition_sha256": "ef6b20ab39636074929590331907f95dbdb45239b34fa9f1f633b8adc675c0c0",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.diskValue",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.DiskValueContract",
+      "witness": "PionProjection.HiddenZeros.diskValue",
+      "definition_sha256": "7826e229336b795f5efc5e43d7cba92ac44f3b85c4011585c3525b6380abc700",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.skinnyZero",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SkinnyZeroContract",
+      "witness": "PionProjection.HiddenZeros.skinnyZero",
+      "definition_sha256": "23910281afb74e4196f85c3231e9f2acc776c16ae32ef5d84626cd60f121f055",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.bulkZero",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.BulkZeroContract",
+      "witness": "PionProjection.HiddenZeros.bulkZero",
+      "definition_sha256": "1aeb8ed1b5f45563b3e97e8b49c6f31281e766c9951fd4608522da089b1f78cf",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.rectangleDegenerationContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.RectangleDegenerationContract",
+      "witness": "PionProjection.HiddenZeros.rectangleDegenerationContract",
+      "definition_sha256": "c42d836e6fa7b5334789a7ca4e121c4a204de175c68a7c4cbe13a6fce892101d",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.rootedIdentity",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.RootedContract",
+      "witness": "PionProjection.HiddenZeros.rootedIdentity",
+      "definition_sha256": "52c3773cffecf81d1b2f28d033166963f4f82263646e882b924c875f0f67a54a",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.skinnyRelease",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SkinnyReleaseContract",
+      "witness": "PionProjection.HiddenZeros.skinnyRelease",
+      "definition_sha256": "82dd4f2f191ba3a3d8c577767b9df69d4db0d581883373d4270eea17d59b7435",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.twoRoot",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.TwoRootContract",
+      "witness": "PionProjection.HiddenZeros.twoRoot",
+      "definition_sha256": "4df42819b2570517391ff5d04b50da66c6b2129aec33aa28c2fbb70cfb2fb673",
+      "changed": "registered GL escape"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.twoRootSupport",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.TwoRootSupportContract",
+      "witness": "PionProjection.HiddenZeros.twoRootSupport",
+      "definition_sha256": "a79c70daf0b38b22dae01f9a27c74354e2de310192cca869c8559298f643a034",
+      "changed": "registered GL escape"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.twoPionArc",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.TwoPionArcContract",
+      "witness": "PionProjection.HiddenZeros.twoPionArc",
+      "definition_sha256": "beca75171f81d4f22e51e8244fd994deb3f48bcdfd7b90285bfb4f2e7bd4bab2",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.wideEight",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.WideEightContract",
+      "witness": "PionProjection.HiddenZeros.wideEight",
+      "definition_sha256": "7e8ffe07c1c4f9d9178370d21d4e06810e83bbb2d56ec951edcfcba9f1a2895f",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.fixtureValues",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.FixtureContract",
+      "witness": "PionProjection.HiddenZeros.fixtureValues",
+      "definition_sha256": "53b81a57bd3db33d357b7eb0f33185aa619d9f2e11c9286a0c9e880c50ca9171",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.sevenCompact",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SevenCompactContract",
+      "witness": "PionProjection.HiddenZeros.sevenCompact",
+      "definition_sha256": "cb7d57c5dc93468a24e0f839c7bfd546609793e3423630b326bdbf9fc1bfacbf",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.sevenReduced",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SevenReducedContract",
+      "witness": "PionProjection.HiddenZeros.sevenReduced",
+      "definition_sha256": "fe4f4a06cf7538f778d1c802883bd5a1ba0352417353993e510e5bcf547376aa",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.sevenSum",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SevenSumContract",
+      "witness": "PionProjection.HiddenZeros.sevenSum",
+      "definition_sha256": "338cd0c643d51f657b76b74504598fed5791adc4a1ab27c05b94e6517d8abba9",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.sevenHardRelease",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SevenHardReleaseContract",
+      "witness": "PionProjection.HiddenZeros.sevenHardRelease",
+      "definition_sha256": "bfecba1ecb547c77e362418ef51c4285659e8a2b7f14b47153388116477675ae",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.sevenChargeRelease",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SevenChargeReleaseContract",
+      "witness": "PionProjection.HiddenZeros.sevenChargeRelease",
+      "definition_sha256": "7a003a64fc554a016940071a6719cd4f343ef7c4e32ba62b3c40fb65ed06ee01",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.local_difference",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.LocalDifferenceContract",
+      "witness": "PionProjection.HiddenZeros.local_difference",
+      "definition_sha256": "c26d5b3b6ecf89aa9fe36869024baa6b806cccdacf4ac95665a523d192e024e6",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.charge_map",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.ChargeMapContract",
+      "witness": "PionProjection.HiddenZeros.charge_map",
+      "definition_sha256": "bbe96f0020e7832469601a41c6904e7c2fb616f60b2f790b2c6e1751ddc3836f",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.bulk_quartic",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.BulkQuarticContract",
+      "witness": "PionProjection.HiddenZeros.bulk_quartic",
+      "definition_sha256": "cdf9d89a89d046be8a8f287d2a006dee3c7974b8820e63824445e06553cf55db",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.skinny_reach",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.SkinnyReachContract",
+      "witness": "PionProjection.HiddenZeros.skinny_reach",
+      "definition_sha256": "8b9899be82ca23b202820b11b74d4b5535c583ea575ac57855e97e576865de72",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.regular_point",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.RegularPointContract",
+      "witness": "PionProjection.HiddenZeros.regular_point",
+      "definition_sha256": "18e14957a892fe177563aa45ef6103c1244f4a06f922f91e3e0f75e66518a8d6",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.contact_product",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.ContactProductContract",
+      "witness": "PionProjection.HiddenZeros.contact_product",
+      "definition_sha256": "c5497dcfdd0e84b62f9890b0ede5a5c351a60af4e4656804cee1ed8fca23d1bf",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.contact_uniqueness",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.ContactUniquenessContract",
+      "witness": "PionProjection.HiddenZeros.contact_uniqueness",
+      "definition_sha256": "9338678414efb719ff06f3cbd7d0584f3bf05f355c0a96aa71b8b28ada965c4c",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.HiddenZeros.diskPoints_regularValue",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HiddenZeros.DiskPointsContract",
+      "witness": "PionProjection.HiddenZeros.diskPoints_regularValue",
+      "definition_sha256": "8f77160eab178e3ae0f0b9ad78d9b073bb8bc40dd14266fd9ccd460fdbfa2fef",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.SevenVertex.seven_vertex",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SevenVertex.SevenVertexContract",
+      "witness": "PionProjection.SevenVertex.seven_vertex",
+      "definition_sha256": "9d5bdf2b68b34b6b303335b158a2bd9e3007aa7b88692bd08c14eb0c787d9ffd",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.LinearContact.linear_contact",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.LinearContact.LinearContactContract",
+      "witness": "PionProjection.LinearContact.linear_contact",
+      "definition_sha256": "1af187c28f7aa130c569222a5623ab28338e71fee6a74ca1bd43165c1b97ab4a",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.PfaffianPhase.pfaffian_phase",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.PfaffianPhase.PfaffianPhaseContract",
+      "witness": "PionProjection.PfaffianPhase.pfaffian_phase",
+      "definition_sha256": "6e3c91795b9d371846bec914b5f9a8e113f69ec4eae86d1dae53d32d43e0a562",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.KLTResidue.residueContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.KLTResidue.ResidueContract",
+      "witness": "PionProjection.KLTResidue.residueContract",
+      "definition_sha256": "10ec139192fc5a8e220bebe4aaf7983ff6f080fda70d2368485e5da5833e2551",
+      "changed": "identical"
+    },
+    {
+      "group": "batch2",
+      "name": "CompanionVerification.PionProjection.KLTResidue.lower_rank",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.KLTResidue.LowerRankContract",
+      "witness": "PionProjection.KLTResidue.lower_rank",
+      "definition_sha256": "8fc0dae4fcffe328cec9710e285c345edb166e3debcb386a1d70123cbff0626b",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.OddZero.projectedOddContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.OddZero.ProjectedOddContract",
+      "witness": "PionProjection.OddZero.projectedOddContract",
+      "definition_sha256": "d416a6fa682765eed42d2b34fe91832d069a309b40539e083535eeb6a5c2fe0c",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.OddZero.cayleyOddContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.OddZero.CayleyOddContract",
+      "witness": "PionProjection.OddZero.cayleyOddContract",
+      "definition_sha256": "33c5785495b0fba7cfd040ba5ad3157bf30d0a60fb77aaaaf1015a136378ef17",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.CutPhase.cutPhaseContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.CutPhase.CutPhaseContract",
+      "witness": "PionProjection.CutPhase.cutPhaseContract",
+      "definition_sha256": "56bc0fbc245e43464751f7ed57aeb5e199739e40852d7fa69bd7dbbc56a4acca",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.HalfParent.halfDivisorContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.HalfParent.HalfDivisorContract",
+      "witness": "PionProjection.HalfParent.halfDivisorContract",
+      "definition_sha256": "8cac6e0a2d0ee3faf9258b22b6b7d2715239f166ac7c7b3bccd59db7df85e4bf",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.PlanarTrees.sameChannelContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.PlanarTrees.SameChannelContract",
+      "witness": "PionProjection.PlanarTrees.sameChannelContract",
+      "definition_sha256": "f2d6415ce05a3570812f80a717d9439cb66bbaa59dbb56b137b05bc4748f45de",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.PlanarTrees.treeExpansionContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.PlanarTrees.TreeExpansionContract",
+      "witness": "PionProjection.PlanarTrees.treeExpansionContract",
+      "definition_sha256": "dbcfacfb726507288695595bec51587faa93d17477b9a2d18f40e9f0e077b6c4",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.PlanarTrees.crossingContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.PlanarTrees.CrossingContract",
+      "witness": "PionProjection.PlanarTrees.crossingContract",
+      "definition_sha256": "5707f7f94724957cbb373acf7656fdba7dffda4a9415e14274606ba4fe7675a5",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.Residues.anchorCurrentContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Residues.AnchorCurrentContract",
+      "witness": "PionProjection.Residues.anchorCurrentContract",
+      "definition_sha256": "3f8ee603d04115f49f50190d5c0f0a5c6c975aff12924e7f05d879e132426ae3",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.Residues.fourPointContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Residues.FourPointContract",
+      "witness": "PionProjection.Residues.fourPointContract",
+      "definition_sha256": "98465cd168cfd502623ee007ca6bd681406b220e87902b959e9b6f8ffe897952",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.Residues.ymResidueContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Residues.YMResidueContract",
+      "witness": "PionProjection.Residues.ymResidueContract",
+      "definition_sha256": "0e8a8e469947469483e2f6cd322a3dc2b7b16c79d39a392b5f4b01e9e80d91e1",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.Residues.nlsmResidueContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Residues.NLSMResidueContract",
+      "witness": "PionProjection.Residues.nlsmResidueContract",
+      "definition_sha256": "324fce274e70b31a1f417c5bb46568fb47c1e9b82525dac02bc63c3d86601ac2",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.Residues.distinctChannelsContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Residues.DistinctChannelsContract",
+      "witness": "PionProjection.Residues.distinctChannelsContract",
+      "definition_sha256": "f42c15984fce6f9d0864eec47a4f1e5d49a8a37b4a0798f32cb698a0dc9ed010",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.Residues.residueCancelContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Residues.ResidueCancelContract",
+      "witness": "PionProjection.Residues.residueCancelContract",
+      "definition_sha256": "1f401bc0a442a26c8feaf230ca91c598a19a4175932b081bc24ccdfa6c6371ef",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.shiftContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.ShiftContract",
+      "witness": "PionProjection.SoftShift.shiftContract",
+      "definition_sha256": "29fb88d676635dbf9d74be50e11db37f94b9b5e7fbd4f042ee8d8aa1e39d2ccc",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.degreeCountContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.DegreeCountContract",
+      "witness": "PionProjection.SoftShift.degreeCountContract",
+      "definition_sha256": "19b5cd0d89d7c78e854f0959e42c89b132de364065d84c734aafecf3b3b98add",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.fiveRelationContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.FiveRelationContract",
+      "witness": "PionProjection.SoftShift.fiveRelationContract",
+      "definition_sha256": "8fe82d7a7f0f053c804e2e855c237857d0b242c91a80ec43262bbfa49d523c5d",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.rankAfterDeletionContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.RankAfterDeletionContract",
+      "witness": "PionProjection.SoftShift.rankAfterDeletionContract",
+      "definition_sha256": "0126740f055424eb2c36afdd2a30a91177a251f94dfa3f62652fe7aeba2fe690",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.channelTestContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.ChannelTestContract",
+      "witness": "PionProjection.SoftShift.channelTestContract",
+      "definition_sha256": "89e8af2dd816618a2b7329edfc21be254ecd757e0c4f89e926b351bab6b39668",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.halfParentTestContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.HalfParentTestContract",
+      "witness": "PionProjection.SoftShift.halfParentTestContract",
+      "definition_sha256": "2e3e12abee38e28735b920a39c577239eda0e0df79192577f7b46810ca121818",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.commonShiftContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.CommonShiftContract",
+      "witness": "PionProjection.SoftShift.commonShiftContract",
+      "definition_sha256": "79ccfae4d71eea7308043a519ee472715ec17f0b6323fbe21c63bf3f34263bcd",
+      "changed": "identical"
+    },
+    {
+      "group": "batch3",
+      "name": "CompanionVerification.PionProjection.SoftShift.genericExistsContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.SoftShift.GenericExistsContract",
+      "witness": "PionProjection.SoftShift.genericExistsContract",
+      "definition_sha256": "63f0cfc55364376c4cbce5fbdbe3bdb3b10659d1676194dee8907154a9ed8e69",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.TracePair.minorIdentityContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.TracePair.MinorIdentityContract",
+      "witness": "PionProjection.TracePair.minorIdentityContract",
+      "definition_sha256": "46022562089e279c0e3734d5fd6d18ee06e117984e824d6865f1a4b29d03471d",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.TracePair.reducedPfaffianContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.TracePair.ReducedPfaffianContract",
+      "witness": "PionProjection.TracePair.reducedPfaffianContract",
+      "definition_sha256": "659ff4eb3f5fd9928c7225859e50e106725718ad59206492abcafd8b6107e21a",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.TracePair.tracePairWitness",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.TracePair.TracePairWitnessContract",
+      "witness": "PionProjection.TracePair.tracePairWitness",
+      "definition_sha256": "cd6f6ab7b1cd29d3b1b226c20a90114c5848d08545afc7ed5012ea878e150397",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.specialization",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.SpecializationContract",
+      "witness": "PionProjection.Contact.specialization",
+      "definition_sha256": "071f9b5b80e285963e40cb7adf0054983ca500f0c658b8b98b00b5abd3611ebc",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.simplePoles",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.SimplePolesContract",
+      "witness": "PionProjection.Contact.simplePoles",
+      "definition_sha256": "e91d5a41226caa3078643e4273a38dd3429611b6c561525194fc8df6f8729c93",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.residueDivisibility",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.ResidueDivisibilityContract",
+      "witness": "PionProjection.Contact.residueDivisibility",
+      "definition_sha256": "98e4ff7b098a6cc1adfe65b89d106d7cad44e19b5892d50c71286a5bbb559ca7",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.scaling",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.ScalingContract",
+      "witness": "PionProjection.Contact.scaling",
+      "definition_sha256": "0a5cc43985028f8afc7c82a426e48565b10fa7a3a89892be63bf37cfea651519",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.linearForm",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.LinearFormContract",
+      "witness": "PionProjection.Contact.linearForm",
+      "definition_sha256": "2b007ff8a19950f665aebdeb7c8e1a709ca5b2487dda3717cd1b11ffba606246",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.copySoft",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.CopySoftContract",
+      "witness": "PionProjection.Contact.copySoft",
+      "definition_sha256": "394006878d531dec56c2f1292d9f680ef3befca86a21340885890fde5fdb6a4f",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.softPathExists",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.SoftPathExistsContract",
+      "witness": "PionProjection.Contact.softPathExists",
+      "definition_sha256": "923923f236b8b09c9a19f75ab460483902611844c7eab3c611672981a5e277fa",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.softFace",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.SoftFaceContract",
+      "witness": "PionProjection.Contact.softFace",
+      "definition_sha256": "f1848c8d3da8cfd54281162d836cbfbd763d15373003273e9a1a6beff7e5afa6",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.Contact.assembly",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Contact.AssemblyContract",
+      "witness": "PionProjection.Contact.assembly",
+      "definition_sha256": "8c31c94712815147b1ee9ad011030959d71f77ccf2c78ca45938bd3d45cf5a07",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.FourDim.genericLocusContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.FourDim.GenericLocusContract",
+      "witness": "PionProjection.FourDim.genericLocusContract",
+      "definition_sha256": "1837813b04a09ccd79b50bac765df40488cf41cea987f2fade6393e4599fd404",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.FourDim.genericNotInShellContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.FourDim.GenericNotInShellContract",
+      "witness": "PionProjection.FourDim.genericNotInShellContract",
+      "definition_sha256": "2e6205dc38d5cb9b2aed2626878d162ec85e55e59dc3e3b2116877d712ce341a",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.FourDim.fourDimLiftContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.FourDim.FourDimLiftContract",
+      "witness": "PionProjection.FourDim.fourDimLiftContract",
+      "definition_sha256": "319b7ff4eece415c98ccb008545c522b9da02e0aacebdf64b6abbf5add99d307",
+      "changed": "identical"
+    },
+    {
+      "group": "supplement",
+      "name": "CompanionVerification.PionProjection.FourDim.shiftRouteContract",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.FourDim.ShiftRouteContract",
+      "witness": "PionProjection.FourDim.shiftRouteContract",
+      "definition_sha256": "9e9703f4e6c2211aae6b4e43563c0a00ccfe17f79c09ab3d76cbcecfc57c28c3",
+      "changed": "identical"
+    },
+    {
+      "group": "conversion",
+      "name": "CompanionVerification.PionProjection.Conversion.conversionIdentity",
+      "module": "YMEYM.Round8ReleaseTargets",
+      "contract": "PionProjection.Conversion.ConversionIdentityContract",
+      "witness": "PionProjection.Conversion.conversionIdentity",
+      "definition_sha256": "bd7d6732b50110a4461e319a0448fe06fb5364400f2a36656b3d7b1c48e10469",
+      "changed": "identical"
+    }
+  ]
+}

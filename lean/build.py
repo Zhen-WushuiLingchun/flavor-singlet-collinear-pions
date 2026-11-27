@@ -70,6 +70,16 @@ def verify_sources():
                 raise ValueError(f"Unexpected batch-2 source overlap at {path}")
             pinned[path] = expected
         facade = successor
+    round8 = read("round8-manifest.json")
+    successor = round8["facade"]
+    if successor["path"] != facade["path"] or successor["previous_sha256"] != facade["sha256"]:
+        raise ValueError("Round eight does not extend the recorded batch-two library")
+    for name, row in round8["modules"].items():
+        path = row["path"]
+        if path in pinned or path == successor["path"]:
+            raise ValueError(f"Round-eight module overlaps its predecessor: {name}")
+        pinned[path] = row["source_sha256"]
+    facade = successor
     pinned[facade["path"]] = facade["sha256"]
     for path, expected in pinned.items():
         if sha256((HERE / path).read_bytes()).hexdigest() != expected:

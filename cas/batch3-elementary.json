@@ -1,0 +1,68 @@
+[
+	{
+		"id":"I1",
+		"description":"(-1)^((nL+nR-2)\/2) == -((-1)^(nL\/2)(-1)^(nR\/2)) for even nL,nR in 0..40, nL+nR>=2",
+		"result":"<|\"pairs_checked\" -> 440, \"all_hold\" -> True|>",
+		"pass":true
+	},
+	{
+		"id":"I1c",
+		"description":"control: nL=3,nR=5 with Quotient exponents; sides should differ",
+		"result":"<|\"lhs\" -> -1, \"rhs\" -> 1, \"residual\" -> -2|>",
+		"pass":true
+	},
+	{
+		"id":"I2",
+		"description":"half divisor with P.P=0, KJ=-(KI+P), x=KI.KI, y=KI.P",
+		"result":"<|\"(KI+P\/2)^2\" -> x + y, \"(KI.KI+KJ.KJ)\/2\" -> (2*x + 2*y)\/2, \"KI.KI+KI.P\" -> x + y, \"(KJ+P\/2)^2\" -> x + y, \"KI.P\" -> y, \"-KJ.P\" -> y|>",
+		"pass":true
+	},
+	{
+		"id":"I2c",
+		"description":"control: P.P=w free; (KI+P\/2)^2-(KI.KI+KJ.KJ)\/2",
+		"result":"<|\"residual\" -> -1\/4*w|>",
+		"pass":true
+	},
+	{
+		"id":"I2d",
+		"description":"control: P.P=0, P\/3 instead of P\/2",
+		"result":"<|\"residual\" -> -1\/3*y|>",
+		"pass":true
+	},
+	{
+		"id":"I3",
+		"description":"same channel ka=kb=q null, KJ=-(KI+2q): four squares equal",
+		"result":"{x + 2*y, x + 2*y, x + 2*y, x + 2*y}",
+		"pass":true
+	},
+	{
+		"id":"I4",
+		"description":"(bi pi+bj pj)^2 == 2 bi bj pi.pj (null pi,pj, s=pi.pj); (bi ki+bP P\/2)^2 == bi bP ki.P (null ki,P, s=ki.P)",
+		"result":"<|\"lhs1\" -> 2*bi*bj*s, \"rhs1\" -> 2*bi*bj*s, \"lhs2\" -> bi*bP*s, \"rhs2\" -> bi*bP*s|>",
+		"pass":true
+	},
+	{
+		"id":"I5",
+		"description":"shift p(z)=(1-a z)p: px(z)^2=0; px(z).py(z)-(1-ax z)(1-ay z)s; (k(z)+P(z)\/2)^2-(1-ai z)(1-aphi z)k.P; Taylor in u=1-al z",
+		"result":"<|\"px(z)^2\" -> 0, \"residual_pair\" -> 0, \"residual_half\" -> 0, \"u^0\" -> 0, \"u^1\" -> s - (ax*s)\/al, \"u^1_minus_(1-ax\/al)s\" -> 0|>",
+		"pass":true
+	},
+	{
+		"id":"I6",
+		"description":"deg_z (1-a_N z)^3 Prod_{i<N}(1-a_i z) = N+2 for N=7,8,9 (rational distinct nonzero samples)",
+		"result":"<|\"degrees\" -> <|7 -> 9, 8 -> 10, 9 -> 11|>, \"samples\" -> <|7 -> {1\/2, 2\/3, 3, -5\/7, 11\/13, -2, 7\/5}, 8 -> {1\/2, 2\/3, 3, -5\/7, 11\/13, -2, 7\/5, 9\/4}, 9 -> {1\/2, 2\/3, 3, -5\/7, 11\/13, -2, 7\/5, 9\/4, -17\/19}|>, \"symbolic_leading_coefficient_N7\" -> -(aa[1]*aa[2]*aa[3]*aa[4]*aa[5]*aa[6]*aa[7]^3), \"symbolic_degree_N7\" -> 9|>",
+		"pass":true
+	},
+	{
+		"id":"I6c",
+		"description":"control: exponent 2 at N=7 gives degree 8",
+		"result":"<|\"degree\" -> 8|>",
+		"pass":true
+	},
+	{
+		"id":"I7",
+		"description":"explicit Q^4 configuration p_i=c_i(1,t,t^2,t^3), B(v,w)=v1w4+v4w1-v2w3-v3w2",
+		"result":"<|\"nullspace_basis\" -> {{10, -36, 45, -20, 0, 0, 1}, {4, -15, 20, -10, 0, 1, 0}, {1, -4, 6, -4, 1, 0, 0}}, \"c\" -> {15, -55, 71, -34, 1, 1, 1}, \"null_count\" -> 7, \"sum_zero\" -> True, \"nonzero_4x4_dets\" -> 35, \"nonzero_pairings\" -> 21, \"rank4_after_deleting_two\" -> 21, \"five_subsets_1dim_all_nonzero_kernel\" -> 21|>",
+		"pass":true
+	}
+]

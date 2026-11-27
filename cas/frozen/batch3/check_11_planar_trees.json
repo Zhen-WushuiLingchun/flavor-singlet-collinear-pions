@@ -1,0 +1,140 @@
+{
+ "pass": true,
+ "expansion": [
+  {
+   "n": 4,
+   "terms": 1,
+   "amplitude": "8",
+   "pass": true
+  },
+  {
+   "n": 6,
+   "terms": 4,
+   "amplitude": "395/403",
+   "pass": true
+  },
+  {
+   "n": 8,
+   "terms": 21,
+   "amplitude": "5077/2310",
+   "pass": true
+  },
+  {
+   "n": 10,
+   "terms": 126,
+   "amplitude": "-2713635601/182001456",
+   "pass": true
+  }
+ ],
+ "term_counts": {
+  "4": 1,
+  "6": 4,
+  "8": 21,
+  "10": 126
+ },
+ "totalised_point": {
+  "s123": "0",
+  "sum": "35711/8568",
+  "amplitude": "35711/8568"
+ },
+ "exhaustive_n8": {
+  "crossing_pairs": 20412,
+  "violations": 0,
+  "pairs_of_cuts_seen": 80
+ },
+ "paper_case": [
+  {
+   "lenI": 2,
+   "lenJ": 4,
+   "terms": 21,
+   "with_Ia": 4,
+   "with_Ib": 4,
+   "with_both": 0,
+   "with_Jb": 4,
+   "with_Ja": 4
+  },
+  {
+   "lenI": 4,
+   "lenJ": 2,
+   "terms": 21,
+   "with_Ia": 4,
+   "with_Ib": 4,
+   "with_both": 0,
+   "with_Jb": 4,
+   "with_Ja": 4
+  },
+  {
+   "lenI": 2,
+   "lenJ": 6,
+   "terms": 126,
+   "with_Ia": 21,
+   "with_Ib": 21,
+   "with_both": 0,
+   "with_Jb": 21,
+   "with_Ja": 21
+  },
+  {
+   "lenI": 4,
+   "lenJ": 4,
+   "terms": 126,
+   "with_Ia": 16,
+   "with_Ib": 16,
+   "with_both": 0,
+   "with_Jb": 16,
+   "with_Ja": 16
+  },
+  {
+   "lenI": 6,
+   "lenJ": 2,
+   "terms": 126,
+   "with_Ia": 21,
+   "with_Ib": 21,
+   "with_both": 0,
+   "with_Jb": 21,
+   "with_Ja": 21
+  }
+ ],
+ "controls": {
+  "nested_both_cuts_terms": 1,
+  "disjoint_both_cuts_terms": 1,
+  "J_empty_crossing": false,
+  "complement_as_block": 0,
+  "complement_as_cut": 4
+ },
+ "same_channel": [
+  {
+   "s_Ia = s_Ib": "65",
+   "s_Jb = s_Ja": "65",
+   "pass": true
+  },
+  {
+   "s_Ia = s_Ib": "25",
+   "s_Jb = s_Ja": "25",
+   "pass": true
+  },
+  {
+   "s_Ia = s_Ib": "-129",
+   "s_Jb = s_Ja": "-129",
+   "pass": true
+  },
+  {
+   "s_Ia = s_Ib": "72",
+   "s_Jb = s_Ja": "72",
+   "pass": true
+  },
+  {
+   "s_Ia = s_Ib": "-51",
+   "s_Jb = s_Ja": "-51",
+   "pass": true
+  },
+  {
+   "s_Ia = s_Ib": "38",
+   "s_Jb = s_Ja": "38",
+   "pass": true
+  }
+ ],
+ "same_channel_control_unequal": {
+  "s_Ia": "28",
+  "s_Ib": "40"
+ }
+}

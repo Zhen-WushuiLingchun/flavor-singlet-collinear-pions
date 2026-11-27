@@ -1,0 +1,16 @@
+# Preserve the exact staged bytes across different core.autocrlf settings.
+/.gitattributes -text
+/frozen/** -text
+/inputs/** -text
+/wolfram/** -text
+/batch3-elementary.json -text
+/round8-*.json -text
+/check23-reviewed.json -text
+/capture_frozen.py -text
+/check22_domains.py -text
+/check_assembly_cas.py -text
+/check_soft_cas.py -text
+/compare_appendix.py -text
+/qualify_pfaffian.py -text
+/replay_frozen_residues.py -text
+/replay.py -text

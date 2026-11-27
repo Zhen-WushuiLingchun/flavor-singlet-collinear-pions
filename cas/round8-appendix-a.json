@@ -1,0 +1,5965 @@
+{
+  "status": "CROSS_CAS_CHECKED",
+  "paper_sha256": "3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "sympy": "1.14.0",
+  "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+  "wolfram_command": [
+    "wolframscript",
+    "-file",
+    "appendix-a.wls"
+  ],
+  "wolfram_exit_code": 0,
+  "counts": {
+    "10": {
+      "YM": 30,
+      "Cayley": 7
+    },
+    "11": {
+      "Cayley": 6
+    },
+    "14": {
+      "YM": 11,
+      "Cayley": 1,
+      "witness_cut": 1
+    },
+    "15": {
+      "Cayley": 6
+    },
+    "20": {
+      "YM": 131,
+      "Cayley": 114
+    },
+    "21": {
+      "soft": 66
+    },
+    "22": {
+      "polynomial": 16,
+      "cut_order": 31,
+      "cut_diff": 11
+    },
+    "26": {
+      "soft": 1,
+      "YM": 13,
+      "Cayley": 2
+    }
+  },
+  "frozen_hashes": {
+    ".local\\claude-deep-batch3-20261126\\checks\\b3_lib.py": "fbc392c0142fec410a2fcb414d86247f1fa066eeb3abe01f1d1675bd5095366b",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_10_parity_phase_divisor.json": "c88ff15677bb6d33585fc0ced22855584c7cbabcfbe000d6dd3e7bde58b633bd",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_10_parity_phase_divisor.py": "323d9c37bdeea0ed4e13f8486259ac05dbe5c83a23b492c586bc878d9af161a0",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_11_planar_trees.json": "e53ffbd6232bbe7336ac284a1e989e63f7d45206b37935fc87d83fe713b9ab88",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_11_planar_trees.py": "5c8c2b30b778985218ed05fa42c80092137a17cd6b7cf1fa486a280980d70ac1",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_14_witnesses.json": "dfe83ff00a09213504beecc6e6802d9e3fa7b5b72ca28456fb498631719cc37c",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_14_witnesses.py": "8dc92caaa0e2fc661412456bf28addb0c4d4d14be41b74c8cee2bccb864c95e9",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_15_planar_library.json": "6935d5bf2ed0c68e7febe4e99551a3707e3b5d18adafa2828f08df9002d9998c",
+    ".local\\claude-deep-batch3-20261126\\checks\\check_15_planar_library.py": "9c88931f72f0d640680763ba1a495dc92877e4cb3c6e1ec7c747be43abdb79dc",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\b3_lib.py": "fbc392c0142fec410a2fcb414d86247f1fa066eeb3abe01f1d1675bd5095366b",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\b3s_lib.py": "b2ba2c403bb851f50d8f2b8f2f1431338c281d7af0229e42490990bb12b3c9f1",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_20_scaling.json": "a97242dad542f710ec76eaeee4014f85d9894023fad79ede2324aa70a7ca9860",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_20_scaling.py": "cfabdf8339752d644dc112481e4f3c0803c3893a412565a6c48c57fbe73ef8f9",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_21_soft_path.json": "17b5f916a6a02058db1059b78962fcf8106a5c404b74bcc8d2df239a40ac21c0",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_21_soft_path.py": "3159c39f4bf0d4f447d6b80969c81c84d4d16e77a49a5141c3910497de6455c5",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_22_simple_poles.json": "639f8809ac831266adaa7b0a417304d22032b60513cb4f8bf2563f328c4688e0",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_22_simple_poles.py": "836136d25ff14ec6c49b091d355d44ffa3cf5a3632aa49b892e4aa653c01ee5b",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_26_witnesses.json": "f1823433c39d7c98bafaa191aefcfcb72c2602765f0eab1668ed96ff4433b1b1",
+    ".local\\claude-deep-batch3-supplement-20261127\\checks\\check_26_witnesses.py": "997b0e45e16bba0681569baa2a345e25872ba36718a49171115cf70184e5a4ea",
+    ".local\\codex-round7-20261127\\paper\\without-hz01-002\\manuscript_section_revised.tex": "3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc"
+  },
+  "input_sha256": "fd86855a783aa0b879b31f8015ea75dc7fb4d4925735c422a74f80b4846bf401",
+  "driver_sha256": "3c56e0e504547c9c4dd08a1b32aab831b3485b8e19dc2e048ef1985f9d4fe8d8",
+  "native_sha256": "644149f96281932e3fc85fb6ee2329cc5bba1b031889cb09950ba1c4e788737d",
+  "ungeneric_cut_differences": [
+    {
+      "line": 170,
+      "index": 48,
+      "n": 4,
+      "cut": [
+        1,
+        2
+      ],
+      "other_poles": [
+        [
+          2,
+          3
+        ]
+      ],
+      "selected_transverse": true
+    }
+  ],
+  "results": {
+    "10": [
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 40,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 48,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 48,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 58,
+        "kind": "YM",
+        "expected": "-8",
+        "wolfram": "-8"
+      },
+      {
+        "line": 58,
+        "kind": "YM",
+        "expected": "349/39",
+        "wolfram": "349/39"
+      },
+      {
+        "line": 67,
+        "kind": "YM",
+        "expected": "144",
+        "wolfram": "144"
+      },
+      {
+        "line": 68,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 79,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 79,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 79,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 79,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 79,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 84,
+        "kind": "Cayley",
+        "expected": "-7",
+        "wolfram": "-7"
+      },
+      {
+        "line": 84,
+        "kind": "Cayley",
+        "expected": "-121/40",
+        "wolfram": "-121/40"
+      }
+    ],
+    "11": [
+      {
+        "line": 101,
+        "kind": "Cayley",
+        "expected": "8",
+        "wolfram": {
+          "value": "8",
+          "tree_sum": "8",
+          "trees": 1
+        }
+      },
+      {
+        "line": 101,
+        "kind": "Cayley",
+        "expected": "395/403",
+        "wolfram": {
+          "value": "395/403",
+          "tree_sum": "395/403",
+          "trees": 4
+        }
+      },
+      {
+        "line": 101,
+        "kind": "Cayley",
+        "expected": "5077/2310",
+        "wolfram": {
+          "value": "5077/2310",
+          "tree_sum": "5077/2310",
+          "trees": 21
+        }
+      },
+      {
+        "line": 101,
+        "kind": "Cayley",
+        "expected": "-2713635601/182001456",
+        "wolfram": {
+          "value": "-2713635601/182001456",
+          "tree_sum": "-2713635601/182001456",
+          "trees": 126
+        }
+      },
+      {
+        "line": 130,
+        "kind": "Cayley",
+        "expected": "35711/8568",
+        "wolfram": {
+          "value": "35711/8568",
+          "tree_sum": "35711/8568",
+          "trees": 21
+        }
+      },
+      {
+        "line": 131,
+        "kind": "Cayley",
+        "expected": "35711/8568",
+        "wolfram": {
+          "value": "35711/8568",
+          "tree_sum": "35711/8568",
+          "trees": 21
+        }
+      }
+    ],
+    "14": [
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "60",
+        "wolfram": "60"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "352",
+        "wolfram": "352"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "200",
+        "wolfram": "200"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "224",
+        "wolfram": "224"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "-456",
+        "wolfram": "-456"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "-906",
+        "wolfram": "-906"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "-144",
+        "wolfram": "-144"
+      },
+      {
+        "line": 241,
+        "kind": "YM",
+        "expected": "34",
+        "wolfram": "34"
+      },
+      {
+        "line": 250,
+        "kind": "YM",
+        "expected": "-301/22",
+        "wolfram": "-301/22"
+      },
+      {
+        "line": 251,
+        "kind": "YM",
+        "expected": "-42",
+        "wolfram": "-42"
+      },
+      {
+        "line": 257,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 258,
+        "kind": "Cayley",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 73,
+        "kind": "witness_cut",
+        "expected": [
+          "1",
+          "-1"
+        ],
+        "wolfram": [
+          "1",
+          "-1"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "line": 139,
+        "kind": "Cayley",
+        "expected": "-6",
+        "wolfram": {
+          "value": "-6",
+          "tree_sum": "-6",
+          "trees": 1
+        }
+      },
+      {
+        "line": 139,
+        "kind": "Cayley",
+        "expected": "11/42",
+        "wolfram": {
+          "value": "11/42",
+          "tree_sum": "11/42",
+          "trees": 4
+        }
+      },
+      {
+        "line": 139,
+        "kind": "Cayley",
+        "expected": "-32047/952",
+        "wolfram": {
+          "value": "-32047/952",
+          "tree_sum": "-32047/952",
+          "trees": 21
+        }
+      },
+      {
+        "line": 139,
+        "kind": "Cayley",
+        "expected": "35985113/68640",
+        "wolfram": {
+          "value": "35985113/68640",
+          "tree_sum": "35985113/68640",
+          "trees": 126
+        }
+      },
+      {
+        "line": 174,
+        "kind": "Cayley",
+        "expected": "2266639/95200",
+        "wolfram": {
+          "value": "2266639/95200",
+          "tree_sum": "2266639/95200",
+          "trees": 21
+        }
+      },
+      {
+        "line": 175,
+        "kind": "Cayley",
+        "expected": "2266639/95200",
+        "wolfram": {
+          "value": "2266639/95200",
+          "tree_sum": "2266639/95200",
+          "trees": 21
+        }
+      }
+    ],
+    "20": [
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "12670/9",
+        "wolfram": "12670/9"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "12670/3",
+        "wolfram": "12670/3"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "44",
+        "wolfram": "44"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "132",
+        "wolfram": "132"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-222",
+        "wolfram": "-222"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "-666",
+        "wolfram": "-666"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "-590",
+        "wolfram": "-590"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "-1770",
+        "wolfram": "-1770"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-2490/61",
+        "wolfram": "-2490/61"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "7470/427",
+        "wolfram": "7470/427"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "116",
+        "wolfram": "116"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "-348/7",
+        "wolfram": "-348/7"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-42",
+        "wolfram": "-42"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "84",
+        "wolfram": "84"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "38",
+        "wolfram": "38"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "-76",
+        "wolfram": "-76"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-50",
+        "wolfram": "-50"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "-250",
+        "wolfram": "-250"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "-212",
+        "wolfram": "-212"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "-1060",
+        "wolfram": "-1060"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "66",
+        "wolfram": "66"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "330/7",
+        "wolfram": "330/7"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "544",
+        "wolfram": "544"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "2720/7",
+        "wolfram": "2720/7"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-60688813/2014",
+        "wolfram": "-60688813/2014"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "-60688813/2014",
+        "wolfram": "-60688813/2014"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "164393/2014",
+        "wolfram": "164393/2014"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "164393/2014",
+        "wolfram": "164393/2014"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-745273/2140",
+        "wolfram": "-745273/2140"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "-745273/428",
+        "wolfram": "-745273/428"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "681198/1391",
+        "wolfram": "681198/1391"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "3405990/1391",
+        "wolfram": "3405990/1391"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "916632630005/21802243848",
+        "wolfram": "916632630005/21802243848"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "916632630005/21802243848",
+        "wolfram": "916632630005/21802243848"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "1026268/1685393",
+        "wolfram": "1026268/1685393"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "1026268/1685393",
+        "wolfram": "1026268/1685393"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-283041312205/10178046648",
+        "wolfram": "-283041312205/10178046648"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "-1415206561025/20356093296",
+        "wolfram": "-1415206561025/20356093296"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "6144799/21714",
+        "wolfram": "6144799/21714"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "30723995/43428",
+        "wolfram": "30723995/43428"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "1965/14",
+        "wolfram": "1965/14"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "5895/28",
+        "wolfram": "5895/28"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "50/21",
+        "wolfram": "50/21"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "25/7",
+        "wolfram": "25/7"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "-5059928/651063",
+        "wolfram": "-5059928/651063"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "-10119856/4557441",
+        "wolfram": "-10119856/4557441"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "-238757/602",
+        "wolfram": "-238757/602"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "-238757/2107",
+        "wolfram": "-238757/2107"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 54,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 55,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 56,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 57,
+        "kind": "Cayley",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "14/3",
+        "wolfram": "14/3"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "2",
+        "wolfram": "2"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "14/3",
+        "wolfram": "14/3"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "2",
+        "wolfram": "2"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "2",
+        "wolfram": "2"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "7",
+        "wolfram": "7"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "3",
+        "wolfram": "3"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "7",
+        "wolfram": "7"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "3",
+        "wolfram": "3"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "3",
+        "wolfram": "3"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "488/11",
+        "wolfram": "488/11"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "488/11",
+        "wolfram": "488/11"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "-488/11",
+        "wolfram": "-488/11"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "-488/11",
+        "wolfram": "-488/11"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "488/11",
+        "wolfram": "488/11"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "-171/2",
+        "wolfram": "-171/2"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "-57/2",
+        "wolfram": "-57/2"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "171/2",
+        "wolfram": "171/2"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "57/2",
+        "wolfram": "57/2"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "-57/2",
+        "wolfram": "-57/2"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "-718/99",
+        "wolfram": "-718/99"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "359/33",
+        "wolfram": "359/33"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "718/99",
+        "wolfram": "718/99"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "-359/33",
+        "wolfram": "-359/33"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "359/33",
+        "wolfram": "359/33"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "2771617/169400",
+        "wolfram": "2771617/169400"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "2771617/508200",
+        "wolfram": "2771617/508200"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "2771617/169400",
+        "wolfram": "2771617/169400"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "2771617/508200",
+        "wolfram": "2771617/508200"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "2771617/508200",
+        "wolfram": "2771617/508200"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "7229/392",
+        "wolfram": "7229/392"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "7229/1176",
+        "wolfram": "7229/1176"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "7229/392",
+        "wolfram": "7229/392"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "7229/1176",
+        "wolfram": "7229/1176"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "7229/1176",
+        "wolfram": "7229/1176"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "4079/231",
+        "wolfram": "4079/231"
+      },
+      {
+        "line": 72,
+        "kind": "YM",
+        "expected": "4079/231",
+        "wolfram": "4079/231"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "4079/231",
+        "wolfram": "4079/231"
+      },
+      {
+        "line": 73,
+        "kind": "Cayley",
+        "expected": "4079/231",
+        "wolfram": "4079/231"
+      },
+      {
+        "line": 74,
+        "kind": "YM",
+        "expected": "4079/231",
+        "wolfram": "4079/231"
+      },
+      {
+        "line": 85,
+        "kind": "YM",
+        "expected": "450/7",
+        "wolfram": "450/7"
+      },
+      {
+        "line": 85,
+        "kind": "YM",
+        "expected": "180/7",
+        "wolfram": "180/7"
+      },
+      {
+        "line": 98,
+        "kind": "YM",
+        "expected": "-1338644/33",
+        "wolfram": "-1338644/33"
+      },
+      {
+        "line": 99,
+        "kind": "YM",
+        "expected": "-4015932/11",
+        "wolfram": "-4015932/11"
+      },
+      {
+        "line": 103,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 104,
+        "kind": "YM",
+        "expected": "0",
+        "wolfram": "0"
+      },
+      {
+        "line": 108,
+        "kind": "YM",
+        "expected": "-212",
+        "wolfram": "-212"
+      },
+      {
+        "line": 110,
+        "kind": "YM",
+        "expected": "-1908",
+        "wolfram": "-1908"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "8",
+        "wolfram": "8"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "8",
+        "wolfram": "8"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "16",
+        "wolfram": "16"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "16",
+        "wolfram": "16"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-24",
+        "wolfram": "-24"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-24",
+        "wolfram": "-24"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "40/7",
+        "wolfram": "40/7"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "40/7",
+        "wolfram": "40/7"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-9",
+        "wolfram": "-9"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-18",
+        "wolfram": "-18"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-18",
+        "wolfram": "-18"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "27",
+        "wolfram": "27"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "27",
+        "wolfram": "27"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-45/7",
+        "wolfram": "-45/7"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-45/7",
+        "wolfram": "-45/7"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-4",
+        "wolfram": "-4"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-4",
+        "wolfram": "-4"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-8",
+        "wolfram": "-8"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-8",
+        "wolfram": "-8"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "12",
+        "wolfram": "12"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "12",
+        "wolfram": "12"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-20/7",
+        "wolfram": "-20/7"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-20/7",
+        "wolfram": "-20/7"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-971/684",
+        "wolfram": "-971/684"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "971/684",
+        "wolfram": "971/684"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-971/342",
+        "wolfram": "-971/342"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "971/342",
+        "wolfram": "971/342"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "971/228",
+        "wolfram": "971/228"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-971/228",
+        "wolfram": "-971/228"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-4855/4788",
+        "wolfram": "-4855/4788"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "4855/4788",
+        "wolfram": "4855/4788"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "509/28",
+        "wolfram": "509/28"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-509/28",
+        "wolfram": "-509/28"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "509/14",
+        "wolfram": "509/14"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-509/14",
+        "wolfram": "-509/14"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-1527/28",
+        "wolfram": "-1527/28"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "1527/28",
+        "wolfram": "1527/28"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "2545/196",
+        "wolfram": "2545/196"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-2545/196",
+        "wolfram": "-2545/196"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-873/184",
+        "wolfram": "-873/184"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "873/184",
+        "wolfram": "873/184"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-873/92",
+        "wolfram": "-873/92"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "873/92",
+        "wolfram": "873/92"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "2619/184",
+        "wolfram": "2619/184"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "-2619/184",
+        "wolfram": "-2619/184"
+      },
+      {
+        "line": 125,
+        "kind": "YM",
+        "expected": "-4365/1288",
+        "wolfram": "-4365/1288"
+      },
+      {
+        "line": 125,
+        "kind": "Cayley",
+        "expected": "4365/1288",
+        "wolfram": "4365/1288"
+      }
+    ],
+    "21": [
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "3",
+            "3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "3",
+            "3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1",
+            "-1"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1",
+            "-1"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "7",
+            "7"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "7",
+            "7"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "9",
+            "9"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "9",
+            "9"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1",
+            "-1"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1",
+            "-1"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "1",
+            "1"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "1",
+            "1"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-7",
+            "-7"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-7",
+            "-7"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-2",
+            "-2"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-2",
+            "-2"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "5",
+            "5"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "5",
+            "5"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "1",
+            "1"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "1",
+            "1"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-6",
+            "-6"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-6",
+            "-6"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1",
+            "-1"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1",
+            "-1"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "10",
+            "10"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "10",
+            "10"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "6",
+            "6"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "6",
+            "6"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "6",
+            "6"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "6",
+            "6"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-4",
+            "-4"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-4",
+            "-4"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "13",
+            "13"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "13",
+            "13"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "10",
+            "10"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "10",
+            "10"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-367/48",
+            "367/48"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-367/48",
+            "367/48"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "597/22",
+            "-597/22"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "597/22",
+            "-597/22"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "343/15",
+            "-343/15"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "343/15",
+            "-343/15"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "1163/8",
+            "-1163/8"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "1163/8",
+            "-1163/8"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "5/4",
+            "-5/4"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "5/4",
+            "-5/4"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-19/2",
+            "19/2"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-19/2",
+            "19/2"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-32/3",
+            "32/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-32/3",
+            "32/3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "164/15",
+            "-164/15"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "164/15",
+            "-164/15"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-893/56",
+            "893/56"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-893/56",
+            "893/56"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "10",
+            "-10"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "10",
+            "-10"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "51",
+            "-51"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "51",
+            "-51"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "767/19",
+            "-767/19"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "767/19",
+            "-767/19"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-76/3",
+            "76/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-76/3",
+            "76/3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-25/2",
+            "25/2"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-25/2",
+            "25/2"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "25/2",
+            "-25/2"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "25/2",
+            "-25/2"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "23",
+            "-23"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "23",
+            "-23"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "155/9",
+            "-155/9"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "155/9",
+            "-155/9"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "24",
+            "-24"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "24",
+            "-24"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "97/6",
+            "-97/6"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "97/6",
+            "-97/6"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-27/4",
+            "27/4"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-27/4",
+            "27/4"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "92",
+            "-92"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "92",
+            "-92"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-100/3",
+            "100/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-100/3",
+            "100/3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-5877/100",
+            "5877/100"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-5877/100",
+            "5877/100"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-85/12",
+            "85/12"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-85/12",
+            "85/12"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-83/3",
+            "83/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-83/3",
+            "83/3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-611/20",
+            "611/20"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-611/20",
+            "611/20"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-85/2",
+            "85/2"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-85/2",
+            "85/2"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-47/14",
+            "47/14"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-47/14",
+            "47/14"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-43/2",
+            "43/2"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-43/2",
+            "43/2"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-26",
+            "26"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-26",
+            "26"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "8",
+            "-8"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "8",
+            "-8"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "433/5",
+            "-433/5"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "433/5",
+            "-433/5"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "606/11",
+            "-606/11"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "606/11",
+            "-606/11"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1356/7",
+            "1356/7"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-1356/7",
+            "1356/7"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "17/3",
+            "-17/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "17/3",
+            "-17/3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "391/63",
+            "-391/63"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "391/63",
+            "-391/63"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "23449/1197",
+            "23449/1197"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "23449/1197",
+            "23449/1197"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "5101/80",
+            "5101/80"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "5101/80",
+            "5101/80"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "13864/21",
+            "13864/21"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "13864/21",
+            "13864/21"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "636689/7378",
+            "636689/7378"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "636689/7378",
+            "636689/7378"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "8326/945",
+            "8326/945"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "8326/945",
+            "8326/945"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "4863757/157248",
+            "4863757/157248"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "4863757/157248",
+            "4863757/157248"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-206101/2340",
+            "-206101/2340"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "-206101/2340",
+            "-206101/2340"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "348131/4680",
+            "348131/4680"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "348131/4680",
+            "348131/4680"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "344299/6930",
+            "344299/6930"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "344299/6930",
+            "344299/6930"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "221357/8892",
+            "221357/8892"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "221357/8892",
+            "221357/8892"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "93343/1620",
+            "93343/1620"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "93343/1620",
+            "93343/1620"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 80,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "485/32",
+            "485/32"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "485/32",
+            "485/32"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      }
+    ],
+    "22": [
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-2500/27",
+            "-162",
+            "-6032/27",
+            "-7378/27",
+            "-308",
+            "-8750/27",
+            "-8584/27",
+            "-286"
+          ],
+          "coefficients": [
+            "56",
+            "-222",
+            "-12",
+            "16"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-2500/27",
+            "-162",
+            "-6032/27",
+            "-7378/27",
+            "-308",
+            "-8750/27",
+            "-8584/27",
+            "-286"
+          ],
+          "coefficients": [
+            "56",
+            "-222",
+            "-12",
+            "16"
+          ],
+          "regular_samples": true,
+          "degree": 3
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-2294/9",
+            "0",
+            "2870/9",
+            "6256/9",
+            "1122",
+            "14336/9",
+            "18910/9",
+            "2640"
+          ],
+          "coefficients": [
+            "-546",
+            "198",
+            "378",
+            "-30"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-2294/9",
+            "0",
+            "2870/9",
+            "6256/9",
+            "1122",
+            "14336/9",
+            "18910/9",
+            "2640"
+          ],
+          "coefficients": [
+            "-546",
+            "198",
+            "378",
+            "-30"
+          ],
+          "regular_samples": true,
+          "degree": 3
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "540",
+            "1890",
+            "4374",
+            "8316",
+            "14040",
+            "21870",
+            "32130",
+            "45144"
+          ],
+          "coefficients": [
+            "-54",
+            "-243",
+            "729",
+            "1458"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "540",
+            "1890",
+            "4374",
+            "8316",
+            "14040",
+            "21870",
+            "32130",
+            "45144"
+          ],
+          "coefficients": [
+            "-54",
+            "-243",
+            "729",
+            "1458"
+          ],
+          "regular_samples": true,
+          "degree": 3
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-3220/27",
+            "-308",
+            "-13718/27",
+            "-19006/27",
+            "-880",
+            "-27560/27",
+            "-29986/27",
+            "-1134"
+          ],
+          "coefficients": [
+            "162",
+            "-279",
+            "-261",
+            "70"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-3220/27",
+            "-308",
+            "-13718/27",
+            "-19006/27",
+            "-880",
+            "-27560/27",
+            "-29986/27",
+            "-1134"
+          ],
+          "coefficients": [
+            "162",
+            "-279",
+            "-261",
+            "70"
+          ],
+          "regular_samples": true,
+          "degree": 3
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-90",
+            "-264",
+            "-420",
+            "-546",
+            "-630",
+            "-660",
+            "-624",
+            "-510"
+          ],
+          "coefficients": [
+            "264",
+            "-501",
+            "-81",
+            "54"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-90",
+            "-264",
+            "-420",
+            "-546",
+            "-630",
+            "-660",
+            "-624",
+            "-510"
+          ],
+          "coefficients": [
+            "264",
+            "-501",
+            "-81",
+            "54"
+          ],
+          "regular_samples": true,
+          "degree": 3
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "460/9",
+            "-56",
+            "-532/3",
+            "-2720/9",
+            "-420",
+            "-520",
+            "-5324/9",
+            "-624"
+          ],
+          "coefficients": [
+            "180",
+            "-76",
+            "-208",
+            "48"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "460/9",
+            "-56",
+            "-532/3",
+            "-2720/9",
+            "-420",
+            "-520",
+            "-5324/9",
+            "-624"
+          ],
+          "coefficients": [
+            "180",
+            "-76",
+            "-208",
+            "48"
+          ],
+          "regular_samples": true,
+          "degree": 3
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-3038864920/27",
+            "367960320",
+            "487858271600/243",
+            "82123537664/27",
+            "2643118466560/243",
+            "13596084091160/81",
+            "970829798400",
+            "34719098866088/9",
+            "333069348236800/27",
+            "34037211700800",
+            "20461803076332800/243",
+            "1721774796614000/9",
+            "405700459736832",
+            "197438458461626200/243",
+            "125567796985326080/81"
+          ],
+          "coefficients": [
+            "4995432",
+            "28311210",
+            "-199065201",
+            "-1015589427",
+            "492160350",
+            "987413268",
+            "522154911",
+            "-69004383",
+            "-428652612",
+            "-16044588",
+            "61281360"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-3038864920/27",
+            "367960320",
+            "487858271600/243",
+            "82123537664/27",
+            "2643118466560/243",
+            "13596084091160/81",
+            "970829798400",
+            "34719098866088/9",
+            "333069348236800/27",
+            "34037211700800",
+            "20461803076332800/243",
+            "1721774796614000/9",
+            "405700459736832",
+            "197438458461626200/243",
+            "125567796985326080/81"
+          ],
+          "coefficients": [
+            "4995432",
+            "28311210",
+            "-199065201",
+            "-1015589427",
+            "492160350",
+            "987413268",
+            "522154911",
+            "-69004383",
+            "-428652612",
+            "-16044588",
+            "61281360"
+          ],
+          "regular_samples": true,
+          "degree": 10
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-154618880/243",
+            "-109512000",
+            "-289982218240/27",
+            "-22248530105984/243",
+            "32523847470400/9",
+            "6743211145216000/243",
+            "131621492471040",
+            "4324424736805888/9",
+            "357497354498440000/243",
+            "3957176329666560",
+            "259883487509609600/27",
+            "5247090122857523200/243",
+            "45314348733605952",
+            "89907750626304000",
+            "41320116710086888960/243"
+          ],
+          "coefficients": [
+            "577953792",
+            "-7321586688",
+            "35106100224",
+            "-67400623680",
+            "-29747199456",
+            "386586343104",
+            "-761374071744",
+            "710825001120",
+            "-318324741696",
+            "47724453504",
+            "3238859520"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-154618880/243",
+            "-109512000",
+            "-289982218240/27",
+            "-22248530105984/243",
+            "32523847470400/9",
+            "6743211145216000/243",
+            "131621492471040",
+            "4324424736805888/9",
+            "357497354498440000/243",
+            "3957176329666560",
+            "259883487509609600/27",
+            "5247090122857523200/243",
+            "45314348733605952",
+            "89907750626304000",
+            "41320116710086888960/243"
+          ],
+          "coefficients": [
+            "577953792",
+            "-7321586688",
+            "35106100224",
+            "-67400623680",
+            "-29747199456",
+            "386586343104",
+            "-761374071744",
+            "710825001120",
+            "-318324741696",
+            "47724453504",
+            "3238859520"
+          ],
+          "regular_samples": true,
+          "degree": 10
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "429273664/19683",
+            "-41572440",
+            "32794480234880/19683",
+            "6388436111142400/19683",
+            "6072147774000",
+            "1072019123960389064/19683",
+            "6315309609910987840/19683",
+            "1429602025251840",
+            "102563258403117206240/19683",
+            "321095391221875543000/19683",
+            "45322739301647808",
+            "2250619568106722892800/19683",
+            "5243743823578878704560/19683",
+            "580592714572616760",
+            "23526615935256293600000/19683"
+          ],
+          "coefficients": [
+            "1975144320",
+            "-14725329112",
+            "25367639470",
+            "76842968135",
+            "-354448704727",
+            "373718072437",
+            "458918379737",
+            "-1599906051952",
+            "1741971872164",
+            "-889370518432",
+            "179614955520"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "429273664/19683",
+            "-41572440",
+            "32794480234880/19683",
+            "6388436111142400/19683",
+            "6072147774000",
+            "1072019123960389064/19683",
+            "6315309609910987840/19683",
+            "1429602025251840",
+            "102563258403117206240/19683",
+            "321095391221875543000/19683",
+            "45322739301647808",
+            "2250619568106722892800/19683",
+            "5243743823578878704560/19683",
+            "580592714572616760",
+            "23526615935256293600000/19683"
+          ],
+          "coefficients": [
+            "1975144320",
+            "-14725329112",
+            "25367639470",
+            "76842968135",
+            "-354448704727",
+            "373718072437",
+            "458918379737",
+            "-1599906051952",
+            "1741971872164",
+            "-889370518432",
+            "179614955520"
+          ],
+          "regular_samples": true,
+          "degree": 10
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-17295278000/81",
+            "-5004090000",
+            "167847096680/9",
+            "141181542518240/243",
+            "4637434213632",
+            "1915772822891200/81",
+            "22503663903721000/243",
+            "302154966313200",
+            "7745557368071600/9",
+            "59523604557406064/27",
+            "5184317834896200",
+            "306713745101984000/27",
+            "5699317332660993440/243",
+            "46024651990655520",
+            "7000840317121624792/81"
+          ],
+          "coefficients": [
+            "-17640",
+            "855372",
+            "-9537928",
+            "-61747554",
+            "845093452",
+            "3458991462",
+            "1801520940",
+            "-17503942200",
+            "-6856872624",
+            "10247973120",
+            "3073593600"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-17295278000/81",
+            "-5004090000",
+            "167847096680/9",
+            "141181542518240/243",
+            "4637434213632",
+            "1915772822891200/81",
+            "22503663903721000/243",
+            "302154966313200",
+            "7745557368071600/9",
+            "59523604557406064/27",
+            "5184317834896200",
+            "306713745101984000/27",
+            "5699317332660993440/243",
+            "46024651990655520",
+            "7000840317121624792/81"
+          ],
+          "coefficients": [
+            "-17640",
+            "855372",
+            "-9537928",
+            "-61747554",
+            "845093452",
+            "3458991462",
+            "1801520940",
+            "-17503942200",
+            "-6856872624",
+            "10247973120",
+            "3073593600"
+          ],
+          "regular_samples": true,
+          "degree": 10
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "3717388138520000/59049",
+            "272201600000",
+            "53811616033945280/59049",
+            "147463445911470080/59049",
+            "5779511416800",
+            "674934364966400000/59049",
+            "1126421929126340000/59049",
+            "25094868664320",
+            "1081078809971838080/59049",
+            "-1633071877105177600/59049",
+            "-167017973920000",
+            "-29627729030348800000/59049",
+            "-71544646676699885920/59049",
+            "-2598034866094080",
+            "-303883582178162778400/59049"
+          ],
+          "coefficients": [
+            "939949920",
+            "8051467800",
+            "28695087380",
+            "58614539560",
+            "76168975580",
+            "63609239920",
+            "31688785580",
+            "6805806280",
+            "-1240421020",
+            "-980253560",
+            "-151577440"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "3717388138520000/59049",
+            "272201600000",
+            "53811616033945280/59049",
+            "147463445911470080/59049",
+            "5779511416800",
+            "674934364966400000/59049",
+            "1126421929126340000/59049",
+            "25094868664320",
+            "1081078809971838080/59049",
+            "-1633071877105177600/59049",
+            "-167017973920000",
+            "-29627729030348800000/59049",
+            "-71544646676699885920/59049",
+            "-2598034866094080",
+            "-303883582178162778400/59049"
+          ],
+          "coefficients": [
+            "939949920",
+            "8051467800",
+            "28695087380",
+            "58614539560",
+            "76168975580",
+            "63609239920",
+            "31688785580",
+            "6805806280",
+            "-1240421020",
+            "-980253560",
+            "-151577440"
+          ],
+          "regular_samples": true,
+          "degree": 10
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "20063360000/243",
+            "2165452800",
+            "4385461780480/243",
+            "47138288701504/729",
+            "-923345810816000/729",
+            "-6016763718085120/729",
+            "-35098569380160",
+            "-86674866312165376/729",
+            "-9329693428736000/27",
+            "-896043160320000",
+            "-516232020277180480/243",
+            "-3413522283779025920/729",
+            "-9711646727000064",
+            "-13944157752428710400/729",
+            "-26267324651879080000/729"
+          ],
+          "coefficients": [
+            "-59904",
+            "-667392",
+            "16746592",
+            "-9231104",
+            "-495477528",
+            "806631184",
+            "1400899688",
+            "-4437587576",
+            "5206599072",
+            "1059129288",
+            "-1381529520"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "20063360000/243",
+            "2165452800",
+            "4385461780480/243",
+            "47138288701504/729",
+            "-923345810816000/729",
+            "-6016763718085120/729",
+            "-35098569380160",
+            "-86674866312165376/729",
+            "-9329693428736000/27",
+            "-896043160320000",
+            "-516232020277180480/243",
+            "-3413522283779025920/729",
+            "-9711646727000064",
+            "-13944157752428710400/729",
+            "-26267324651879080000/729"
+          ],
+          "coefficients": [
+            "-59904",
+            "-667392",
+            "16746592",
+            "-9231104",
+            "-495477528",
+            "806631184",
+            "1400899688",
+            "-4437587576",
+            "5206599072",
+            "1059129288",
+            "-1381529520"
+          ],
+          "regular_samples": true,
+          "degree": 10
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-63425276741155166572134400/729",
+            "-200893684671066138752000000/729",
+            "89958711210597666717696000",
+            "4748593817921480358551758438400/2187",
+            "57254375076669504304378984816640/2187",
+            "209168490936690066913741209600",
+            "902724245287808066567647723520000/729",
+            "4180503948436540440971909857280000/729",
+            "21176808228158338100570841907200",
+            "14802285334918849020231185177681920/243",
+            "85800013769316504682364381202022400/729",
+            "-2939122618368856212382569585064960000/2187",
+            "-17777232055894602624160484896325632000/2187",
+            "-34651788827187990106023966666915840",
+            "-90576826816692015143452483416680038400/729",
+            "-289781956659448185953992193649489920000/729",
+            "-1167655074138979140931279925621760000",
+            "-2334750743404614242531657366545389977600/729",
+            "-2015537708691827630622831071816109916160/243",
+            "-20445848136053461212914383024020480000",
+            "-105549744651490998129516656766942146560000/2187",
+            "-239728892872222780560010104094625923072000/2187",
+            "-240481637810962933136953571135225856000",
+            "-124236025796154463298571012329896022835200/243",
+            "-256650226216425981047740919521981319372800/243",
+            "-2125110299298516701364077306053632000000"
+          ],
+          "coefficients": [
+            "437713673886720000",
+            "-3921662701446912000",
+            "-28235304633430886400",
+            "198774716845818792960",
+            "805109343738715646208",
+            "-2302253869557057500160",
+            "-6711905223733016151360",
+            "11270786600746434008736",
+            "24591913334828692432128",
+            "-25295484272720265820224",
+            "-46024217854521453402912",
+            "22364222146069843685376",
+            "47298413719530860596128",
+            "-1678802829991904075904",
+            "-23458158578193639016608",
+            "-6825833597726666141472",
+            "3500121095583580093536",
+            "2135480378409481889088",
+            "235801933114712014080",
+            "-57895496764576819200",
+            "-13701027634028352000",
+            "-651264364540800000"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-63425276741155166572134400/729",
+            "-200893684671066138752000000/729",
+            "89958711210597666717696000",
+            "4748593817921480358551758438400/2187",
+            "57254375076669504304378984816640/2187",
+            "209168490936690066913741209600",
+            "902724245287808066567647723520000/729",
+            "4180503948436540440971909857280000/729",
+            "21176808228158338100570841907200",
+            "14802285334918849020231185177681920/243",
+            "85800013769316504682364381202022400/729",
+            "-2939122618368856212382569585064960000/2187",
+            "-17777232055894602624160484896325632000/2187",
+            "-34651788827187990106023966666915840",
+            "-90576826816692015143452483416680038400/729",
+            "-289781956659448185953992193649489920000/729",
+            "-1167655074138979140931279925621760000",
+            "-2334750743404614242531657366545389977600/729",
+            "-2015537708691827630622831071816109916160/243",
+            "-20445848136053461212914383024020480000",
+            "-105549744651490998129516656766942146560000/2187",
+            "-239728892872222780560010104094625923072000/2187",
+            "-240481637810962933136953571135225856000",
+            "-124236025796154463298571012329896022835200/243",
+            "-256650226216425981047740919521981319372800/243",
+            "-2125110299298516701364077306053632000000"
+          ],
+          "coefficients": [
+            "437713673886720000",
+            "-3921662701446912000",
+            "-28235304633430886400",
+            "198774716845818792960",
+            "805109343738715646208",
+            "-2302253869557057500160",
+            "-6711905223733016151360",
+            "11270786600746434008736",
+            "24591913334828692432128",
+            "-25295484272720265820224",
+            "-46024217854521453402912",
+            "22364222146069843685376",
+            "47298413719530860596128",
+            "-1678802829991904075904",
+            "-23458158578193639016608",
+            "-6825833597726666141472",
+            "3500121095583580093536",
+            "2135480378409481889088",
+            "235801933114712014080",
+            "-57895496764576819200",
+            "-13701027634028352000",
+            "-651264364540800000"
+          ],
+          "regular_samples": true,
+          "degree": 21
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "26261392339053318487040000/531441",
+            "1603351000483653196805057600000/531441",
+            "6039078881471941114486476800000/59049",
+            "39800555373423542170198537011200000/1594323",
+            "125821028821228156500194291511200000/531441",
+            "1778623569685586012265676800000",
+            "17661802127824366484449714958828800000/1594323",
+            "31421063217433296898071855104000000000/531441",
+            "277188991552968362180234732160000",
+            "618385678034136851093410535153213440000/531441",
+            "262197869532619946810132705175488000000/59049",
+            "15591740724032519176961605632000000",
+            "81120645693797629283039646878946500000000/1594323",
+            "82685463396266817603245940906471096320000/531441",
+            "448899536178277285381691277335040000",
+            "1959725079688799235516334103560192000000000/1594323",
+            "1706113520052198395961468084058900280000000/531441",
+            "8031947342525593335897048000000000000",
+            "3422783716064119314037944222277738588160000/177147",
+            "294181494598243142417793684272860364800000/6561",
+            "100662186658219181726220274891629600000",
+            "349451508328082671382479561302010544537600000/1594323",
+            "246553918496954552425285808082884064800000000/531441",
+            "956486064354305720476571749570314240000",
+            "3067858093568166824052045175798941549909760000/1594323",
+            "2010746818420505378079177615487545352601600000/531441"
+          ],
+          "coefficients": [
+            "-4664368800000",
+            "-167537953800000",
+            "-2625501826116000",
+            "-417443151956400",
+            "598321405967754600",
+            "7915832425369263600",
+            "44789225112779181300",
+            "119038853512312859700",
+            "55182336204011833800",
+            "-586463750526898461600",
+            "-1832491848284186488200",
+            "-2227710414743083233000",
+            "366863735870587618200",
+            "5741891655251522324400",
+            "10320822811234476202500",
+            "10737608011881991726500",
+            "7446496589747652619800",
+            "3530351908948053765600",
+            "1120381413613700720400",
+            "223418397002241463200",
+            "24450745687650273600",
+            "1042939414612368000"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "26261392339053318487040000/531441",
+            "1603351000483653196805057600000/531441",
+            "6039078881471941114486476800000/59049",
+            "39800555373423542170198537011200000/1594323",
+            "125821028821228156500194291511200000/531441",
+            "1778623569685586012265676800000",
+            "17661802127824366484449714958828800000/1594323",
+            "31421063217433296898071855104000000000/531441",
+            "277188991552968362180234732160000",
+            "618385678034136851093410535153213440000/531441",
+            "262197869532619946810132705175488000000/59049",
+            "15591740724032519176961605632000000",
+            "81120645693797629283039646878946500000000/1594323",
+            "82685463396266817603245940906471096320000/531441",
+            "448899536178277285381691277335040000",
+            "1959725079688799235516334103560192000000000/1594323",
+            "1706113520052198395961468084058900280000000/531441",
+            "8031947342525593335897048000000000000",
+            "3422783716064119314037944222277738588160000/177147",
+            "294181494598243142417793684272860364800000/6561",
+            "100662186658219181726220274891629600000",
+            "349451508328082671382479561302010544537600000/1594323",
+            "246553918496954552425285808082884064800000000/531441",
+            "956486064354305720476571749570314240000",
+            "3067858093568166824052045175798941549909760000/1594323",
+            "2010746818420505378079177615487545352601600000/531441"
+          ],
+          "coefficients": [
+            "-4664368800000",
+            "-167537953800000",
+            "-2625501826116000",
+            "-417443151956400",
+            "598321405967754600",
+            "7915832425369263600",
+            "44789225112779181300",
+            "119038853512312859700",
+            "55182336204011833800",
+            "-586463750526898461600",
+            "-1832491848284186488200",
+            "-2227710414743083233000",
+            "366863735870587618200",
+            "5741891655251522324400",
+            "10320822811234476202500",
+            "10737608011881991726500",
+            "7446496589747652619800",
+            "3530351908948053765600",
+            "1120381413613700720400",
+            "223418397002241463200",
+            "24450745687650273600",
+            "1042939414612368000"
+          ],
+          "regular_samples": true,
+          "degree": 21
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-560/81",
+            "560/81"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-560/81",
+            "560/81"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-323/52",
+            "323/52"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-323/52",
+            "323/52"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-190/3",
+            "190/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-190/3",
+            "190/3"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-27501971/644193",
+            "-27501971/644193"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-27501971/644193",
+            "-27501971/644193"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-18051568/10352507",
+            "-18051568/10352507"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-18051568/10352507",
+            "-18051568/10352507"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "99989/988000",
+            "99989/988000"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "99989/988000",
+            "99989/988000"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "3406779/452600",
+            "3406779/452600"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "3406779/452600",
+            "3406779/452600"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "3807577179/881854600",
+            "3807577179/881854600"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "3807577179/881854600",
+            "3807577179/881854600"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "925265250/129566267",
+            "925265250/129566267"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "925265250/129566267",
+            "925265250/129566267"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-10363657/2970760",
+            "-10363657/2970760"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-10363657/2970760",
+            "-10363657/2970760"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "9554128/48336981",
+            "9554128/48336981"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "9554128/48336981",
+            "9554128/48336981"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 124,
+        "kind": "cut_order",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "11652777500/891",
+            "25754112/5",
+            "1648484337500/6561",
+            "95562521600/81",
+            "2345330052",
+            "-1109124800000/2187",
+            "-8951095124356/405",
+            "-749601484212100/2187",
+            "-83515230353408/81",
+            "-3437496562500",
+            "359815396331300/81",
+            "-10063282515646556/2187",
+            "-927750930080000/81",
+            "-110385239160924/5",
+            "-83763265159974400/2187"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "11652777500/891",
+            "25754112/5",
+            "1648484337500/6561",
+            "95562521600/81",
+            "2345330052",
+            "-1109124800000/2187",
+            "-8951095124356/405",
+            "-749601484212100/2187",
+            "-83515230353408/81",
+            "-3437496562500",
+            "359815396331300/81",
+            "-10063282515646556/2187",
+            "-927750930080000/81",
+            "-110385239160924/5",
+            "-83763265159974400/2187"
+          ],
+          "coefficients": null,
+          "regular_samples": true,
+          "degree": null
+        }
+      },
+      {
+        "line": 85,
+        "kind": "polynomial",
+        "expected": {
+          "samples": [
+            "-2065681174578112/269001",
+            "-16673040000",
+            "-182580076772720/6561",
+            "-14342220270149860/347733",
+            "-1064750544000/19",
+            "-27532858794606032/400221",
+            "-6107822008400000/85293",
+            "-49950418980",
+            "9316099264898560/478953",
+            "12287750940348800/72171",
+            "447315708528",
+            "5944033366187500/6561",
+            "939674283588837440/583929",
+            "2622024765360",
+            "2546622115273112800/636417"
+          ]
+        },
+        "wolfram": {
+          "samples": [
+            "-2065681174578112/269001",
+            "-16673040000",
+            "-182580076772720/6561",
+            "-14342220270149860/347733",
+            "-1064750544000/19",
+            "-27532858794606032/400221",
+            "-6107822008400000/85293",
+            "-49950418980",
+            "9316099264898560/478953",
+            "12287750940348800/72171",
+            "447315708528",
+            "5944033366187500/6561",
+            "939674283588837440/583929",
+            "2622024765360",
+            "2546622115273112800/636417"
+          ],
+          "coefficients": null,
+          "regular_samples": true,
+          "degree": null
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [
+            [
+              2,
+              3
+            ]
+          ],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-18/7",
+            "18/7"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-18/7",
+            "18/7"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-19",
+            "19"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-19",
+            "19"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-1325/324",
+            "1325/324"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            -1,
+            -1
+          ],
+          "minus_one": [
+            "-1325/324",
+            "1325/324"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      },
+      {
+        "line": 170,
+        "kind": "cut_diff",
+        "expected": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            0,
+            0
+          ],
+          "minus_one": [
+            "0",
+            "0"
+          ],
+          "other_poles_at_0": [],
+          "selected_transverse": true,
+          "difference_numerator_at_0": "0"
+        }
+      }
+    ],
+    "26": [
+      {
+        "line": 52,
+        "kind": "soft",
+        "expected": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "4/3",
+            "-4/3"
+          ]
+        },
+        "wolfram": {
+          "orders": [
+            1,
+            1
+          ],
+          "first": [
+            "4/3",
+            "-4/3"
+          ],
+          "difference": "0",
+          "domain": true
+        }
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 26,
+        "kind": "YM",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 27,
+        "kind": "Cayley",
+        "expected": "5",
+        "wolfram": "5"
+      },
+      {
+        "line": 29,
+        "kind": "YM",
+        "expected": "15",
+        "wolfram": "15"
+      },
+      {
+        "line": 29,
+        "kind": "Cayley",
+        "expected": "15",
+        "wolfram": "15"
+      }
+    ]
+  }
+}

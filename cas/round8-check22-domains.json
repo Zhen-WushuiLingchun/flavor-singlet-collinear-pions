@@ -1,0 +1,1782 @@
+{
+  "status": "CROSS_CAS_CHECKED",
+  "paper_sha256": "3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc",
+  "paper_lines": [
+    1990,
+    1991,
+    1992
+  ],
+  "frozen_source_lines": [
+    164,
+    170,
+    175
+  ],
+  "frozen_hashes": {
+    "check_22_simple_poles.py": "836136d25ff14ec6c49b091d355d44ffa3cf5a3632aa49b892e4aa653c01ee5b",
+    "check_22_simple_poles.json": "639f8809ac831266adaa7b0a417304d22032b60513cb4f8bf2563f328c4688e0",
+    "b3_lib.py": "fbc392c0142fec410a2fcb414d86247f1fa066eeb3abe01f1d1675bd5095366b",
+    "b3s_lib.py": "b2ba2c403bb851f50d8f2b8f2f1431338c281d7af0229e42490990bb12b3c9f1"
+  },
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "sympy": "1.14.0",
+  "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+  "command": [
+    "wolframscript",
+    "-file",
+    "check22-domains.wls"
+  ],
+  "exit_code": 0,
+  "inputs_sha256": "bcfe034ab869dcba371804731a99a5eee107c5e303f7618781128c574818085e",
+  "sympy_results_sha256": "423c2590e85b3b250504249f38d2e980c3151e87c18ecfb44b7b3505ffeb8f50",
+  "wolfram_results_sha256": "864e265b864ab239ef78159f2c8700c540c7079983f278e4bdd9b1deb2cc8264",
+  "driver_sha256": "e2efb7fcef9292c1a46c40b32978f14446b75527921e4182928b8c23557f4d61",
+  "appendix_a_core_sha256": "d49d50fd1dd4a370aac952dcd871b53d3da4c86aafb727901574cba6301a1da4",
+  "original_rows": 11,
+  "new_single_cut_samples": 1,
+  "frozen_laurent_orders": [
+    {
+      "id": 1,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 2,
+      "frozen_series_precision_exclusive": null,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 3,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 4,
+      "frozen_series_precision_exclusive": 5,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 5,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 6,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 7,
+      "frozen_series_precision_exclusive": 5,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 8,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 9,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 10,
+      "frozen_series_precision_exclusive": 5,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 11,
+      "frozen_series_precision_exclusive": 6,
+      "frozen_diff_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frozen_diff_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "n": 4,
+      "cut": [
+        1,
+        2
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "endpoint_channels": [
+        "0",
+        "0"
+      ],
+      "selected_slope": "1",
+      "zero_endpoint": true,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "0",
+            "-5"
+          ],
+          "denominator": [
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "0",
+            "-5"
+          ],
+          "denominator": [
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "3",
+        "selected_c_y": "-3",
+        "ratio": "-1",
+        "draws_proportional": true,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 2,
+      "n": 4,
+      "cut": [
+        2,
+        3
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "endpoint_channels": [
+        "-16",
+        "0"
+      ],
+      "selected_slope": "7",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "-16",
+            "-1"
+          ],
+          "denominator": [
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "-16",
+            "-1"
+          ],
+          "denominator": [
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "-12",
+        "selected_c_y": "-2",
+        "ratio": "6",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 3,
+      "n": 6,
+      "cut": [
+        1,
+        2
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "0",
+        "-10",
+        "25",
+        "44",
+        "-27",
+        "-6",
+        "72",
+        "-28",
+        "29"
+      ],
+      "selected_slope": "6",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "55953/760",
+            "-54123/304",
+            "112717/1520",
+            "88793/2280",
+            "-1715/114"
+          ],
+          "denominator": [
+            "-243/95",
+            "99/10",
+            "-1143/190",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "-55953/760",
+            "54123/304",
+            "-112717/1520",
+            "-88793/2280",
+            "1715/114"
+          ],
+          "denominator": [
+            "-243/95",
+            "99/10",
+            "-1143/190",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "8",
+        "selected_c_y": "4",
+        "ratio": "2",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 4,
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "6",
+        "-9",
+        "-8",
+        "19",
+        "0",
+        "-25",
+        "7",
+        "-7",
+        "-12"
+      ],
+      "selected_slope": "14",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "-75/49",
+            "261/49",
+            "-1366/147",
+            "2258/147",
+            "-116/21"
+          ],
+          "denominator": [
+            "0",
+            "25/42",
+            "-89/42",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "75/49",
+            "-261/49",
+            "1366/147",
+            "-2258/147",
+            "116/21"
+          ],
+          "denominator": [
+            "0",
+            "25/42",
+            "-89/42",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "0",
+        "selected_c_y": "-12",
+        "ratio": "0",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 5,
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "92/19",
+        "-93/19",
+        "52/19",
+        "26/19",
+        "-3/19",
+        "-149/19",
+        "-15/19",
+        "0",
+        "-47/19"
+      ],
+      "selected_slope": "10",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "599575/14307874",
+            "-3832981/2259138",
+            "-41899/19817",
+            "1908/1043",
+            "76/149"
+          ],
+          "denominator": [
+            "-15/5054",
+            "23/266",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "-599575/14307874",
+            "3832981/2259138",
+            "41899/19817",
+            "-1908/1043",
+            "-76/149"
+          ],
+          "denominator": [
+            "-15/5054",
+            "23/266",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "4",
+        "selected_c_y": "-19",
+        "ratio": "-4/19",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 6,
+      "n": 6,
+      "cut": [
+        2,
+        3
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "11/2",
+        "0",
+        "33/8",
+        "-37/8",
+        "-35/8",
+        "4",
+        "3/2",
+        "-7",
+        "27/4"
+      ],
+      "selected_slope": "2",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "-74231/259072",
+            "-2141811/129536",
+            "98481/8096",
+            "-190/253",
+            "-87/253"
+          ],
+          "denominator": [
+            "-105/2024",
+            "-3643/4048",
+            "-3111/2024",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "74231/259072",
+            "2141811/129536",
+            "-98481/8096",
+            "190/253",
+            "87/253"
+          ],
+          "denominator": [
+            "-105/2024",
+            "-3643/4048",
+            "-3111/2024",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "7",
+        "selected_c_y": "-8",
+        "ratio": "-7/8",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 7,
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "16",
+        "-9/2",
+        "14",
+        "89/2",
+        "17",
+        "0",
+        "43",
+        "11",
+        "11"
+      ],
+      "selected_slope": "-11",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "-817/6",
+            "-66139/4488",
+            "574465/2244",
+            "2551/66",
+            "8/17"
+          ],
+          "denominator": [
+            "0",
+            "43/6",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "817/6",
+            "66139/4488",
+            "-574465/2244",
+            "-2551/66",
+            "-8/17"
+          ],
+          "denominator": [
+            "0",
+            "43/6",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "-10",
+        "selected_c_y": "4",
+        "ratio": "-5/2",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 8,
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "-106/7",
+        "52/7",
+        "-141/7",
+        "3",
+        "19/7",
+        "-215/7",
+        "65/7",
+        "-260/7",
+        "0"
+      ],
+      "selected_slope": "-3",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "8860625/2401",
+            "2363170/1029",
+            "-171823/126",
+            "-37249/126",
+            "37/3"
+          ],
+          "denominator": [
+            "265525/12348",
+            "7465/196",
+            "1118/63",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "-8860625/2401",
+            "-2363170/1029",
+            "171823/126",
+            "37249/126",
+            "-37/3"
+          ],
+          "denominator": [
+            "265525/12348",
+            "7465/196",
+            "1118/63",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "17",
+        "selected_c_y": "-7",
+        "ratio": "-17/7",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 9,
+      "n": 6,
+      "cut": [
+        3,
+        4
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "-23/4",
+        "-7/2",
+        "0",
+        "37/4",
+        "-37/4",
+        "-3/4",
+        "33/4",
+        "-13",
+        "9/2"
+      ],
+      "selected_slope": "3",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "29563/256",
+            "93575/576",
+            "-963/16",
+            "-148",
+            "-57"
+          ],
+          "denominator": [
+            "-407/128",
+            "-299/24",
+            "31/24",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "-29563/256",
+            "-93575/576",
+            "963/16",
+            "148",
+            "57"
+          ],
+          "denominator": [
+            "-407/128",
+            "-299/24",
+            "31/24",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "1",
+        "selected_c_y": "-4",
+        "ratio": "-1/4",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 10,
+      "n": 6,
+      "cut": [
+        3,
+        4,
+        5
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "-71/9",
+        "-5/9",
+        "26/9",
+        "-44/3",
+        "-43/9",
+        "25/9",
+        "0",
+        "-97/9",
+        "46/9"
+      ],
+      "selected_slope": "-8",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "-284875/157464",
+            "-356683/58320",
+            "283057/19440",
+            "-133/108",
+            "-149/60"
+          ],
+          "denominator": [
+            "0",
+            "215/486",
+            "-379/270",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "284875/157464",
+            "356683/58320",
+            "-283057/19440",
+            "133/108",
+            "149/60"
+          ],
+          "denominator": [
+            "0",
+            "215/486",
+            "-379/270",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "10",
+        "selected_c_y": "-9",
+        "ratio": "-10/9",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": 11,
+      "n": 6,
+      "cut": [
+        4,
+        5
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "endpoint_channels": [
+        "-41/17",
+        "-86/17",
+        "33/17",
+        "0",
+        "-38/17",
+        "-168/17",
+        "161/17",
+        "-11",
+        "61/17"
+      ],
+      "selected_slope": "1",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "37740353/1503378",
+            "-2637503/31212",
+            "46109/459",
+            "-16309/306",
+            "65/6"
+          ],
+          "denominator": [
+            "-42826/44217",
+            "19775/5202",
+            "-367/102",
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "-37740353/1503378",
+            "2637503/31212",
+            "-46109/459",
+            "16309/306",
+            "-65/6"
+          ],
+          "denominator": [
+            "-42826/44217",
+            "19775/5202",
+            "-367/102",
+            "1"
+          ]
+        }
+      ],
+      "projection": {
+        "selected_c_x": "2",
+        "selected_c_y": "17",
+        "ratio": "2/17",
+        "draws_proportional": false,
+        "endpoint_reproduced": true
+      }
+    },
+    {
+      "id": "single-cut-control",
+      "n": 4,
+      "cut": [
+        1,
+        2
+      ],
+      "channels": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "endpoint_channels": [
+        "0",
+        "1"
+      ],
+      "selected_slope": "1",
+      "zero_endpoint": false,
+      "coefficient_powers": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "difference_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "cleared_difference": {
+        "numerator": [
+          "0"
+        ],
+        "denominator": [
+          "1"
+        ]
+      },
+      "tree_values": [
+        {
+          "numerator": [
+            "1",
+            "1"
+          ],
+          "denominator": [
+            "1"
+          ]
+        },
+        {
+          "numerator": [
+            "1",
+            "1"
+          ],
+          "denominator": [
+            "1"
+          ]
+        }
+      ],
+      "endpoint_tree_values": [
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

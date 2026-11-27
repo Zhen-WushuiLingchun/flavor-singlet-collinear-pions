@@ -1,0 +1,301 @@
+{
+ "pass": true,
+ "sympy": "1.14.0",
+ "configurations": [
+  {
+   "N": 7,
+   "kind": "curve",
+   "null_conserved_generic": true,
+   "rank_after_deleting_two": true,
+   "five_relations": {
+    "subsets": 21,
+    "pass": true
+   },
+   "common_shift": {
+    "kernel_dimension": 3,
+    "tries": 3,
+    "ordinary_conditions": 350,
+    "half_parent_conditions": 180,
+    "violations": 0,
+    "pass": true
+   },
+   "shift_identities": true,
+   "forced_zero_coefficients": true,
+   "singlet_soft_reduction": true,
+   "channel_tests": {
+    "count": 840,
+    "pass": true
+   },
+   "half_parent_tests": {
+    "count": 90,
+    "pass": true
+   },
+   "pass": true
+  },
+  {
+   "N": 8,
+   "kind": "curve",
+   "null_conserved_generic": true,
+   "rank_after_deleting_two": true,
+   "five_relations": {
+    "subsets": 56,
+    "pass": true
+   },
+   "common_shift": {
+    "kernel_dimension": 4,
+    "tries": 2,
+    "ordinary_conditions": 896,
+    "half_parent_conditions": 434,
+    "violations": 0,
+    "pass": true
+   },
+   "shift_identities": true,
+   "forced_zero_coefficients": true,
+   "singlet_soft_reduction": true,
+   "channel_tests": {
+    "count": 728,
+    "pass": true
+   },
+   "half_parent_tests": {
+    "count": 287,
+    "pass": true
+   },
+   "pass": true
+  },
+  {
+   "N": 9,
+   "kind": "curve",
+   "null_conserved_generic": true,
+   "rank_after_deleting_two": true,
+   "five_relations": {
+    "subsets": 126,
+    "pass": true
+   },
+   "common_shift": {
+    "kernel_dimension": 5,
+    "tries": 1,
+    "ordinary_conditions": 2142,
+    "half_parent_conditions": 1008,
+    "violations": 0,
+    "pass": true
+   },
+   "shift_identities": true,
+   "forced_zero_coefficients": true,
+   "singlet_soft_reduction": true,
+   "channel_tests": {
+    "count": 1890,
+    "pass": true
+   },
+   "half_parent_tests": {
+    "count": 784,
+    "pass": true
+   },
+   "pass": true
+  },
+  {
+   "N": 7,
+   "kind": "spinor",
+   "null_conserved_generic": true,
+   "rank_after_deleting_two": true,
+   "five_relations": {
+    "subsets": 21,
+    "pass": true
+   },
+   "common_shift": {
+    "kernel_dimension": 3,
+    "tries": 1,
+    "ordinary_conditions": 350,
+    "half_parent_conditions": 180,
+    "violations": 0,
+    "pass": true
+   },
+   "shift_identities": true,
+   "forced_zero_coefficients": true,
+   "singlet_soft_reduction": true,
+   "channel_tests": {
+    "count": 840,
+    "pass": true
+   },
+   "half_parent_tests": {
+    "count": 90,
+    "pass": true
+   },
+   "pass": true
+  },
+  {
+   "N": 8,
+   "kind": "spinor",
+   "null_conserved_generic": true,
+   "rank_after_deleting_two": true,
+   "five_relations": {
+    "subsets": 56,
+    "pass": true
+   },
+   "common_shift": {
+    "kernel_dimension": 4,
+    "tries": 3,
+    "ordinary_conditions": 896,
+    "half_parent_conditions": 434,
+    "violations": 0,
+    "pass": true
+   },
+   "shift_identities": true,
+   "forced_zero_coefficients": true,
+   "singlet_soft_reduction": true,
+   "channel_tests": {
+    "count": 728,
+    "pass": true
+   },
+   "half_parent_tests": {
+    "count": 287,
+    "pass": true
+   },
+   "pass": true
+  },
+  {
+   "N": 9,
+   "kind": "spinor",
+   "null_conserved_generic": true,
+   "rank_after_deleting_two": true,
+   "five_relations": {
+    "subsets": 126,
+    "pass": true
+   },
+   "common_shift": {
+    "kernel_dimension": 5,
+    "tries": 1,
+    "ordinary_conditions": 2142,
+    "half_parent_conditions": 1008,
+    "violations": 0,
+    "pass": true
+   },
+   "shift_identities": true,
+   "forced_zero_coefficients": true,
+   "singlet_soft_reduction": true,
+   "channel_tests": {
+    "count": 1890,
+    "pass": true
+   },
+   "half_parent_tests": {
+    "count": 784,
+    "pass": true
+   },
+   "pass": true
+  }
+ ],
+ "degree_count": [
+  {
+   "N": 7,
+   "deg_F": 9,
+   "exceeds_8": true
+  },
+  {
+   "N": 8,
+   "deg_F": 10,
+   "exceeds_8": true
+  },
+  {
+   "N": 9,
+   "deg_F": 11,
+   "exceeds_8": true
+  }
+ ],
+ "degree_controls": {
+  "seven_points_double_zero_degree": 8,
+  "six_points_cubic_zero_degree": 8,
+  "vandermonde_rank_9_roots": 9,
+  "vandermonde_rank_8_roots": 8
+ },
+ "generic_exists": [
+  {
+   "N": 5,
+   "generic": true
+  },
+  {
+   "N": 6,
+   "generic": true
+  },
+  {
+   "N": 7,
+   "generic": true
+  },
+  {
+   "N": 10,
+   "generic": true
+  }
+ ],
+ "controls": {
+  "orthogonal_pair": {
+   "p0.p1": "0",
+   "channel_01_at_soft_points": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  "dependent_four_N6": {
+   "rank_of_first_four": 3,
+   "rank_after_deleting_last_two": 3,
+   "kernel_dimension": 2,
+   "a4_equals_a5_on_kernel": true,
+   "pairings_nonzero": true
+  },
+  "five_relation_with_dependent_four": {
+   "kernel_dimension": 1,
+   "coefficients": [
+    "-2",
+    "-4",
+    "32/189",
+    "1",
+    "0"
+   ]
+  },
+  "half_parent_partitions": {
+   "6": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "7": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  "half_parent_all_have_three_side": {
+   "6": false,
+   "7": true,
+   "8": true
+  },
+  "observation_six_points_common_shift": {
+   "tries": 2,
+   "ordinary_conditions": 120,
+   "half_parent_conditions": 70,
+   "violations": 0
+  }
+ }
+}

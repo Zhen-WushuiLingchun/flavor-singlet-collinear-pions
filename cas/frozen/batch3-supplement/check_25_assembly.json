@@ -1,0 +1,98 @@
+{
+ "blocks_n6": 9,
+ "conservation_forms_dim": 6,
+ "copy_legs_outside_Q_for_fixed_pair": [],
+ "face_forms": {
+  "6": {
+   "all_faces": 6,
+   "conservation": 6,
+   "copy_faces_of_pair_1_4": 6,
+   "one_face": 10,
+   "two_faces": 7
+  },
+  "8": {
+   "all_faces": 8,
+   "conservation": 8,
+   "copy_faces_of_pair_1_4": 8,
+   "one_face": 14,
+   "two_faces": 9
+  }
+ },
+ "forms_vanishing_on_all_faces_dim": 6,
+ "four_point_base": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "massive_leg_distinct_values": 15,
+ "pass": true,
+ "same_side_cases_n6": 60,
+ "soft_path_realisation": true,
+ "sympy": "1.14.0",
+ "trace_pair_independence": [
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 4,
+   "nonzero": true,
+   "pairs": 12
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 4,
+   "nonzero": true,
+   "pairs": 12
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 4,
+   "nonzero": true,
+   "pairs": 12
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 4,
+   "nonzero": true,
+   "pairs": 12
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 6,
+   "nonzero": true,
+   "pairs": 30
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 6,
+   "nonzero": true,
+   "pairs": 30
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 6,
+   "nonzero": true,
+   "pairs": 30
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 6,
+   "nonzero": true,
+   "pairs": 30
+  },
+  {
+   "equals_fA": true,
+   "independent": true,
+   "n": 8,
+   "nonzero": true,
+   "pairs": 56
+  }
+ ]
+}

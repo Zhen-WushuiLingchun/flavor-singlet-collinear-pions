@@ -1,0 +1,201 @@
+{
+ "pass": true,
+ "expansion": [
+  {
+   "n": 4,
+   "trees": 1,
+   "pass": true
+  },
+  {
+   "n": 6,
+   "trees": 4,
+   "pass": true
+  },
+  {
+   "n": 8,
+   "trees": 21,
+   "pass": true
+  },
+  {
+   "n": 10,
+   "trees": 126,
+   "pass": true
+  }
+ ],
+ "small_words": {
+  "[]": [
+   "0",
+   "0"
+  ],
+  "[2]": [
+   "1",
+   "1"
+  ],
+  "[1, 2]": [
+   "0",
+   "0"
+  ],
+  "[1, 2, 3, 4]": [
+   "0",
+   "0"
+  ]
+ },
+ "fuel_independent": true,
+ "totalised_point": {
+  "s123": "0",
+  "rootSum": "2266639/95200",
+  "amplitude": "2266639/95200"
+ },
+ "admissible_blocks": {
+  "4": true,
+  "6": true,
+  "8": true,
+  "10": true
+ },
+ "all_planar_trees": [
+  {
+   "letters": 1,
+   "trees": 1,
+   "pass": true,
+   "exhaustive": {
+    "crossing_pairs": 0,
+    "violations": 0
+   }
+  },
+  {
+   "letters": 2,
+   "trees": 1,
+   "pass": true,
+   "exhaustive": {
+    "crossing_pairs": 0,
+    "violations": 0
+   }
+  },
+  {
+   "letters": 3,
+   "trees": 3,
+   "pass": true,
+   "exhaustive": {
+    "crossing_pairs": 12,
+    "violations": 0
+   }
+  },
+  {
+   "letters": 4,
+   "trees": 11,
+   "pass": true,
+   "exhaustive": {
+    "crossing_pairs": 120,
+    "violations": 0
+   }
+  },
+  {
+   "letters": 5,
+   "trees": 45,
+   "pass": true,
+   "exhaustive": {
+    "crossing_pairs": 780,
+    "violations": 0
+   }
+  },
+  {
+   "letters": 6,
+   "trees": 197,
+   "pass": true,
+   "exhaustive": null
+  },
+  {
+   "letters": 7,
+   "trees": 903,
+   "pass": true,
+   "exhaustive": null
+  }
+ ],
+ "paper_case_all_trees": [
+  {
+   "lenI": 1,
+   "lenJ": 1,
+   "with_Ia": 3,
+   "with_Ib": 3,
+   "with_both": 0,
+   "with_Ia_and_Iab": 1
+  },
+  {
+   "lenI": 1,
+   "lenJ": 3,
+   "with_Ia": 45,
+   "with_Ib": 45,
+   "with_both": 0,
+   "with_Ia_and_Iab": 11
+  },
+  {
+   "lenI": 2,
+   "lenJ": 2,
+   "with_Ia": 33,
+   "with_Ib": 33,
+   "with_both": 0,
+   "with_Ia_and_Iab": 9
+  },
+  {
+   "lenI": 3,
+   "lenJ": 1,
+   "with_Ia": 33,
+   "with_Ib": 33,
+   "with_both": 0,
+   "with_Ia_and_Iab": 11
+  },
+  {
+   "lenI": 2,
+   "lenJ": 3,
+   "with_Ia": 135,
+   "with_Ib": 135,
+   "with_both": 0,
+   "with_Ia_and_Iab": 33
+  },
+  {
+   "lenI": 3,
+   "lenJ": 2,
+   "with_Ia": 121,
+   "with_Ib": 121,
+   "with_both": 0,
+   "with_Ia_and_Iab": 33
+  },
+  {
+   "lenI": 4,
+   "lenJ": 1,
+   "with_Ia": 135,
+   "with_Ib": 135,
+   "with_both": 0,
+   "with_Ia_and_Iab": 45
+  }
+ ],
+ "controls": {
+  "unary_node_blocks": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "unary_node_blocks_distinct": false,
+  "unary_node_admissible": false,
+  "binary_tree": {
+   "admissible": false,
+   "blocks": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "laminar": true
+  }
+ }
+}

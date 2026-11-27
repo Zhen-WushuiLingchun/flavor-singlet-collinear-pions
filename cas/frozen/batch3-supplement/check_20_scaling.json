@@ -1,0 +1,18 @@
+{
+ "negative": {
+  "momentum_rescaling_ratio": "9",
+  "no_anchor": {
+   "ratio": "9",
+   "value_nonzero": true
+  },
+  "single_anchor_values": [
+   "0",
+   "0"
+  ]
+ },
+ "pass": true,
+ "rays": 6,
+ "table_cases": 10,
+ "table_values_nonzero": 9,
+ "vector_cases": 36
+}

@@ -1,0 +1,361 @@
+{
+ "difference_numerator_zero_on_hyperplanes": 11,
+ "negative": {
+  "interpolation_without_block_123": false,
+  "interpolation_without_block_234": false,
+  "order_at_s13": 0
+ },
+ "orders": {
+  "4": [
+   {
+    "I": [
+     1,
+     2
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     2,
+     3
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   }
+  ],
+  "6": [
+   {
+    "I": [
+     1,
+     2
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     1,
+     2,
+     3
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     2,
+     3
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     2,
+     3,
+     4
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     3,
+     4
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     3,
+     4,
+     5
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     4,
+     5
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   }
+  ],
+  "8": [
+   {
+    "I": [
+     1,
+     2
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     1,
+     2,
+     3
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     2,
+     3
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     2,
+     3,
+     4
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     3,
+     4
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     3,
+     4,
+     5
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     4,
+     5
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     4,
+     5,
+     6
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     5,
+     6
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   },
+   {
+    "I": [
+     5,
+     6,
+     7
+    ],
+    "order_A": -1,
+    "order_Y": -1
+   },
+   {
+    "I": [
+     6,
+     7
+    ],
+    "order_A": 0,
+    "order_Y": 0
+   }
+  ]
+ },
+ "pass": true,
+ "polynomiality": {
+  "4": {
+   "blocks": 2,
+   "results": [
+    [
+     true,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     true
+    ]
+   ]
+  },
+  "6": {
+   "blocks": 9,
+   "results": [
+    [
+     true,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     true
+    ]
+   ]
+  },
+  "8": {
+   "blocks": 20,
+   "results": [
+    [
+     true,
+     true,
+     true,
+     true
+    ]
+   ]
+  }
+ }
+}

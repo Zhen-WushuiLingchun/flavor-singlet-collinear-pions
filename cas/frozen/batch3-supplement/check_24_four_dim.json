@@ -1,0 +1,96 @@
+{
+ "generic_locus": [
+  {
+   "N": 6,
+   "generic": true,
+   "on_shell": true,
+   "poly_nonzero": true
+  },
+  {
+   "N": 7,
+   "generic": true,
+   "on_shell": true,
+   "poly_nonzero": true
+  },
+  {
+   "case": "two proportional legs",
+   "generic": false,
+   "on_shell": true,
+   "poly_nonzero": false
+  },
+  {
+   "case": "three back-to-back pairs",
+   "generic": false,
+   "on_shell": true,
+   "poly_nonzero": false
+  }
+ ],
+ "gram_minor": [
+  {
+   "N": 6,
+   "minor4_on_four_dim_nonzero": true,
+   "minor5_on_four_dim": "0",
+   "minor5_on_free_table_nonzero": true
+  },
+  {
+   "N": 7,
+   "minor4_on_four_dim_nonzero": true,
+   "minor5_on_four_dim": "0",
+   "minor5_on_free_table_nonzero": true
+  }
+ ],
+ "pass": true,
+ "shift": {
+  "6": {
+   "degree_of_random_quartic": 8,
+   "monomial": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "monomial_degree_in_z": 8,
+   "monomial_has_all_zeros": true,
+   "monomial_nonzero": true,
+   "multiplicities_sum": 8
+  },
+  "7": {
+   "degree_of_random_quartic": 8,
+   "monomial": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "monomial_degree_in_z": 8,
+   "monomial_has_all_zeros": true,
+   "monomial_nonzero": true,
+   "multiplicities_sum": 8
+  }
+ },
+ "sympy": "1.14.0"
+}

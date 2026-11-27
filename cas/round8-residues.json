@@ -1,0 +1,1498 @@
+{
+  "exit_code": 0,
+  "hashes": {
+    "check_12_residues.py": "ef94925360be859957e2931dfaf20f1b3903d12878f9b09e0498e05be5c232b3",
+    "b3_lib.py": "fbc392c0142fec410a2fcb414d86247f1fa066eeb3abe01f1d1675bd5095366b",
+    "check_12_residues_full.json": "f8d7bdbae5bb7fb0cbb0886862ae5a278ba87d09bf024a856c5671403770480a",
+    "residues.wls": "c9fb3dccad839aa3d5f477a3a77190aee098a97c6df991ab7905853afaa0389f",
+    "residue-inputs.json": "40715762b3a912e0a03894c79fe8fecbb6373c698e3230bdec51e9cb2d466507"
+  },
+  "expected_cases": 67,
+  "version": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+  "nonzero": 28,
+  "paired_exact_values": [
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "value": [
+        "14",
+        "-14"
+      ],
+      "lowerProduct": [
+        "14",
+        "-14"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "value": [
+        "-12",
+        "12"
+      ],
+      "lowerProduct": [
+        "-12",
+        "12"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "-30",
+        "30"
+      ],
+      "lowerProduct": [
+        "-30",
+        "30"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "49",
+        "-49"
+      ],
+      "lowerProduct": [
+        "49",
+        "-49"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "-9",
+        "9"
+      ],
+      "lowerProduct": [
+        "-9",
+        "9"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "48",
+        "-48"
+      ],
+      "lowerProduct": [
+        "48",
+        "-48"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        4,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        4,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        1
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        1
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        1,
+        6
+      ],
+      "value": [
+        "147",
+        "-147"
+      ],
+      "lowerProduct": [
+        "147",
+        "-147"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        1,
+        6
+      ],
+      "value": [
+        "24",
+        "-24"
+      ],
+      "lowerProduct": [
+        "24",
+        "-24"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        1,
+        6,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        1,
+        6,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        6
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        6
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        6,
+        2
+      ],
+      "value": [
+        "1",
+        "-1"
+      ],
+      "lowerProduct": [
+        "1",
+        "-1"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        6,
+        2
+      ],
+      "value": [
+        "-60",
+        "60"
+      ],
+      "lowerProduct": [
+        "-60",
+        "60"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        6,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        6,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        6,
+        2,
+        5
+      ],
+      "value": [
+        "72",
+        "-72"
+      ],
+      "lowerProduct": [
+        "72",
+        "-72"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        6,
+        2,
+        5
+      ],
+      "value": [
+        "-4",
+        "4"
+      ],
+      "lowerProduct": [
+        "-4",
+        "4"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        1,
+        2
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "value": [
+        "-2328/65",
+        "-2328/65"
+      ],
+      "lowerProduct": [
+        "-2328/65",
+        "-2328/65"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "-216/5",
+        "-216/5"
+      ],
+      "lowerProduct": [
+        "-216/5",
+        "-216/5"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        2,
+        3
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "-2041/60",
+        "-2041/60"
+      ],
+      "lowerProduct": [
+        "-2041/60",
+        "-2041/60"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "value": [
+        "-406/13",
+        "-406/13"
+      ],
+      "lowerProduct": [
+        "-406/13",
+        "-406/13"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "675/56",
+        "675/56"
+      ],
+      "lowerProduct": [
+        "675/56",
+        "675/56"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "value": [
+        "221/20",
+        "221/20"
+      ],
+      "lowerProduct": [
+        "221/20",
+        "221/20"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        4,
+        5
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        4,
+        5,
+        6
+      ],
+      "value": [
+        "-365/2",
+        "-365/2"
+      ],
+      "lowerProduct": [
+        "-365/2",
+        "-365/2"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        5,
+        6
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        5,
+        6,
+        7
+      ],
+      "value": [
+        "-3604/35",
+        "-3604/35"
+      ],
+      "lowerProduct": [
+        "-3604/35",
+        "-3604/35"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        6,
+        7
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 10,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "value": [
+        "368473/627",
+        "-368473/627"
+      ],
+      "lowerProduct": [
+        "368473/627",
+        "-368473/627"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 10,
+      "cut": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "value": [
+        "252929/12236",
+        "-252929/12236"
+      ],
+      "lowerProduct": [
+        "252929/12236",
+        "-252929/12236"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 10,
+      "cut": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "value": [
+        "-159126160/1418157",
+        "159126160/1418157"
+      ],
+      "lowerProduct": [
+        "-159126160/1418157",
+        "159126160/1418157"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 10,
+      "cut": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 10,
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "value": [
+        "216116/7865",
+        "-216116/7865"
+      ],
+      "lowerProduct": [
+        "216116/7865",
+        "-216116/7865"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "value": [
+        "4491781/1980",
+        "-4491781/1980"
+      ],
+      "lowerProduct": [
+        "4491781/1980",
+        "-4491781/1980"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "-498/5",
+        "498/5"
+      ],
+      "lowerProduct": [
+        "-498/5",
+        "498/5"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "-1908093/1805",
+        "1908093/1805"
+      ],
+      "lowerProduct": [
+        "-1908093/1805",
+        "1908093/1805"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        2,
+        3
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "cut": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "value": [
+        "0",
+        "0"
+      ],
+      "lowerProduct": [
+        "0",
+        "0"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "cut": [
+        3,
+        4,
+        5
+      ],
+      "value": [
+        "22987048372425614/49326626437725",
+        "22987048372425614/49326626437725"
+      ],
+      "lowerProduct": [
+        "22987048372425614/49326626437725",
+        "22987048372425614/49326626437725"
+      ],
+      "secondDifference": [
+        0,
+        0
+      ],
+      "difference": 0,
+      "pass": true
+    }
+  ]
+}

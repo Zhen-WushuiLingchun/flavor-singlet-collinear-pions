@@ -1,6 +1,14 @@
-# Flavor-singlet collinear pions
+# Flavor-Singlet Amplitudes from Collinear Pions
 
-This repository accompanies the flavor-singlet collinear pion manuscript. It contains the scalar Lean library and exact SymPy and Wolfram Language calculations. The CAS snapshot uses equation labels from the manuscript revision preceding the hidden-zero section.
+Sirui Wang and Bin Zhu. The arXiv identifier and version are in preparation.
+
+The companion contains the Lean library and exact SymPy and Wolfram calculations for the manuscript with SHA-256 `3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc`. The [paper–Lean–CAS table](docs/paper-lean-cas.csv) locates each result by its stable manuscript label. The [input guide](docs/concordance-inputs.md) explains where the text uses a physical identification or a result from the literature.
+
+| Role of the input | Rows | Example |
+|---|---:|---|
+| Physical identification | 111 | The contour phase fixes the meaning of `DiskKernelRows.E` (D010). The CHY representation identifies the projected tree in P181. |
+| Alternative derivation | 76 | Tensor-state sewing yields the physical cut in D062. The scalar proof uses its own cut identity. |
+| Mathematical step | 2 | Momentum conservation and on-shell conditions simplify the denominators in P055 and D033. |
 
 ## Lean
 
@@ -35,10 +43,14 @@ The historical extraction check reused 646 authenticated project objects, elabor
 
 The scalar baseline at `68f19f17` completed a cold build of 882 modules. Its initial export included 132 compiler-generated partial definitions as roots, which three checkers rejected. The corrected export retains all 107,324 other declarations with identical types and bodies. The official Comparator compared all 11 frozen interfaces and exited with status 0 after all six kernels accepted the same file. [Baseline receipt](verification/baseline-68f19f17.json).
 
-For the double-soft successor, native Lean `--trust=0` elaborated the 26 new modules and the main import using authenticated baseline objects. An audit through that import checked all eleven frozen theorem types, their owners, universe arities and transitive axioms. A cold build, official Comparator and six-checker replay on a full export of the successor remain pending. [Double-soft manifest](lean/double-soft-manifest.json).
+For the double-soft successor, native Lean `--trust=0` elaborated the 26 new modules and the main import using authenticated baseline objects. An audit through that import checked all eleven frozen theorem types, their owners, universe arities and transitive axioms. [Double-soft manifest](lean/double-soft-manifest.json).
 
 ## Computer algebra
 
 The [CAS guide](cas/README.md) gives replay commands, equation coverage, versions and the scope of the saved exact comparisons.
 
 The double-soft SymPy and Wolfram Language scripts check six physical examples, including a recoil with a vanishing individual pairing, and the nine negative controls on the general witness. The exact outputs and their hashes are included. [Double-soft CAS checks](cas/general_soft/frozen_witnesses/README.md), [dual CAS receipt](cas/general_soft/frozen_witnesses/receipt.json).
+
+## Frozen interfaces for the complete scalar manuscript
+
+The [round-eight manifest](lean/round8-manifest.json) records 38 additional theorems and their source modules. They cover projected and Cayley residues, planar channels, soft shifts, the reduced Pfaffian, the contact-term argument and the normalization in equation (3.52). The [comparison targets](verification/frozen-targets-93.json) include the eight scalar interfaces, three dimensional-reduction interfaces and all later frozen statements. The proposed all-multiplicity hidden-zero conjecture H18 is listed as a research question in the correspondence table.

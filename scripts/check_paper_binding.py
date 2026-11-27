@@ -58,6 +58,31 @@ def check_group(repo, entries, revision):
             raise ValueError(f"SHA-256 mismatch: {repo.name}/{name}")
 
 
+def check_final_receipt(repo, binding, revision):
+    """Check the identity of the frozen targets and the export accepted by all six kernels."""
+    content = binding["companion_content_commit"]
+    if not re.fullmatch("[0-9a-f]{40}", content):
+        raise ValueError("invalid companion content commit")
+    for group in ("lean_manifests", "concordance", "frozen_statements"):
+        check_group(repo, binding[group], content)
+    raw = read(repo, "verification/final-93.json", revision)
+    if sha(raw) != binding["official_receipt_sha256"]:
+        raise ValueError("official receipt differs from the binding")
+    receipt = json.loads(raw)
+    targets = json.loads(read(repo, "verification/frozen-targets-93.json", content))
+    exp = binding["export_sha256"]
+    if not re.fullmatch("[0-9a-f]{64}", exp) or exp != receipt["solution_sha256"]:
+        raise ValueError("export differs from the binding")
+    if (receipt["library_source_commit"] != content or receipt["official_exit_code"] != 0
+            or receipt["comparison_count"] != 93 or receipt["cold_build"]["exit_code"] != 0
+            or targets["count"] != len({t["name"] for t in targets["targets"]})
+            or targets["count"] != 93 or targets["challenge_sha256"] != receipt["challenge_sha256"]):
+        raise ValueError("receipt and frozen comparison targets disagree")
+    kernels = receipt["kernels"]
+    if len(kernels) != 6 or any(k["exit_code"] != 0 or k["solution_sha256"] != exp for k in kernels.values()):
+        raise ValueError("six same-export acceptances are required")
+
+
 def verify(repo, staged=False):
     repo = repo.resolve()
     paper = repo / "paper"
@@ -81,10 +106,17 @@ def verify(repo, staged=False):
         "lean_manifests": {f"lean/{name}-manifest.json" for name in
                            ("source", "dr-source", "pion-projection", "migration", "double-soft", "batch2")},
     }
+    final = binding["stage"] == "final-93"
+    if final:
+        required["frozen_statements"].update(
+            f"docs/contracts/{name}.lean.txt" for name in ("batch3-statements", "batch3-supplement", "conversion-3-52"))
+        required["lean_manifests"].add("lean/round8-manifest.json")
     for group in groups:
         if not required[group].issubset(binding[group]):
             raise ValueError(f"missing required file in {group}")
         check_group(repo, binding[group], revision)
+    if final:
+        check_final_receipt(repo, binding, revision)
     inputs = binding["paper_inputs"]
     if not {"main.tex", "manuscript_section_revised.tex", "jheppub.sty", "latexmkrc"} <= inputs.keys():
         raise ValueError("one of the manuscript inputs is missing")
@@ -99,6 +131,9 @@ def verify(repo, staged=False):
         for group in ("lean_manifests", "concordance"):
             if reverse[group] != binding[group]:
                 raise ValueError(f"Overleaf and companion disagree on {group}")
+        if final and any(reverse[key] != binding[key] for key in
+                         ("companion_content_commit", "export_sha256", "official_receipt_sha256")):
+            raise ValueError("Overleaf and companion identify different verified exports")
     index_changes = git(paper, "diff", "--cached", "--name-only", "-z", head, "--",
                         *inputs, "verification/repo-binding.json")
     if index_changes:

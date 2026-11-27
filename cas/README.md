@@ -32,3 +32,7 @@ wolframscript -local -file verify_wolfram.wls
 ## Earlier calculations and their domains
 
 The eight-input period and chiral calculation uses fourteen independent invariants. The earlier SymPy record reconstructs the 120 diagram/row expressions and polynomial division, and the corresponding Wolfram record uses finite sampling for the complete 120-row H₃ check. The nine-external-state QTDS comparison concerns 70 squarefree degree-four source-label coefficients in a different calculation with 28 independent pair invariants. The large historical input packets for both calculations remain in the earlier companion and are outside the replay commands above.
+
+## Final scalar manuscript
+
+The [round-eight CAS guide](round8-guide.md) gives the replay command and the exact comparisons for the frozen manuscript.
