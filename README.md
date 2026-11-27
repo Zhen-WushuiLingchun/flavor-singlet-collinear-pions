@@ -2,13 +2,15 @@
 
 Sirui Wang and Bin Zhu. The arXiv identifier and version are in preparation.
 
-The companion contains the Lean library and exact SymPy and Wolfram calculations for the manuscript with SHA-256 `3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc`. The [paper–Lean–CAS table](docs/paper-lean-cas.csv) locates each result by its stable manuscript label. The [input guide](docs/concordance-inputs.md) explains where the text uses a physical identification or a result from the literature.
+The companion contains the Lean library and exact SymPy and Wolfram calculations for the manuscript with SHA-256 `3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc`. The [paper–Lean–CAS table](docs/paper-lean-cas.csv) locates the manuscript's claims, definitions and inputs by row ID and equation label. The [input guide](docs/concordance-inputs.md) explains how to read a row and which conclusions depend on its input.
 
 | Role of the input | Rows | Example |
 |---|---:|---|
-| Physical identification | 111 | The contour phase fixes the meaning of `DiskKernelRows.E` (D010). The CHY representation identifies the projected tree in P181. |
+| Object identification | 111 | The contour phase fixes the meaning of `DiskKernelRows.E` (D010). The Cachazo–He–Yuan representation identifies the projected tree in P181. |
 | Alternative derivation | 76 | Tensor-state sewing yields the physical cut in D062. The scalar proof uses its own cut identity. |
 | Mathematical step | 2 | Momentum conservation and on-shell conditions simplify the denominators in P055 and D033. |
+
+These 189 rows are grouped here by their role in the argument. The CSV also classifies them by source, with 76 literature inputs, 26 physical inputs and 87 conventions or definitions (73 labelled `约定或定义` and 14 labelled `约定`). All 26 physical inputs belong to alternative derivations. A further 43 rows record exact comparisons between the two computer algebra systems.
 
 ## Lean
 
@@ -54,3 +56,9 @@ The double-soft SymPy and Wolfram Language scripts check six physical examples, 
 ## Frozen interfaces for the complete scalar manuscript
 
 The [round-eight manifest](lean/round8-manifest.json) records 38 additional theorems and their source modules. They cover projected and Cayley residues, planar channels, soft shifts, the reduced Pfaffian, the contact-term argument and the normalization in equation (3.52). The [comparison targets](verification/frozen-targets-93.json) include the eight scalar interfaces, three dimensional-reduction interfaces and all later frozen statements. The proposed all-multiplicity hidden-zero conjecture H18 is listed as a research question in the correspondence table.
+
+## Round-eight verification
+
+The cold build checked all 1,134 project modules in 4 h 46 min 48 s with the pinned toolchain and Mathlib cache. The official Comparator matched all 93 frozen targets. Five checkers accepted the complete export, SHA-256 `423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2`. They were Lean default, Lean paranoid, Lean4Lean, con-leche and con-ron. Nanoda exhausted memory with four workers. The first official CLI run exited with code 1 after checking all six kernels. The second exited with code 137.
+
+In the final supplemental check, the same Nanoda binary read the same export with one worker. It exited with code 137 after 23 min 25 s, with a sampled peak proportional set size of 46.21 GiB. The automated receipt recorded an indeterminate exit because the host's crash directory acquired a dump from `snapd`. The Linux kernel identified the Nanoda process (PID 7308) as an out-of-memory victim. The final record preserves the automated status and lists five acceptances from the first official run. [Verification receipt and kernel log excerpt](verification/final-93.json)

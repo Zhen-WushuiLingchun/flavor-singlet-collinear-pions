@@ -59,28 +59,65 @@ def check_group(repo, entries, revision):
 
 
 def check_final_receipt(repo, binding, revision):
-    """Check the identity of the frozen targets and the export accepted by all six kernels."""
+    """Bind the frozen targets, original official run and final Nanoda verdict to one export."""
     content = binding["companion_content_commit"]
     if not re.fullmatch("[0-9a-f]{40}", content):
         raise ValueError("invalid companion content commit")
     for group in ("lean_manifests", "concordance", "frozen_statements"):
         check_group(repo, binding[group], content)
     raw = read(repo, "verification/final-93.json", revision)
-    if sha(raw) != binding["official_receipt_sha256"]:
-        raise ValueError("official receipt differs from the binding")
+    if sha(raw) != binding["verification_receipt_sha256"] or raw != read(repo, "verification/final-93.json", content):
+        raise ValueError("verification receipt differs from the bound content")
     receipt = json.loads(raw)
     targets = json.loads(read(repo, "verification/frozen-targets-93.json", content))
     exp = binding["export_sha256"]
     if not re.fullmatch("[0-9a-f]{64}", exp) or exp != receipt["solution_sha256"]:
         raise ValueError("export differs from the binding")
-    if (receipt["library_source_commit"] != content or receipt["official_exit_code"] != 0
-            or receipt["comparison_count"] != 93 or receipt["cold_build"]["exit_code"] != 0
-            or targets["count"] != len({t["name"] for t in targets["targets"]})
-            or targets["count"] != 93 or targets["challenge_sha256"] != receipt["challenge_sha256"]):
-        raise ValueError("receipt and frozen comparison targets disagree")
-    kernels = receipt["kernels"]
-    if len(kernels) != 6 or any(k["exit_code"] != 0 or k["solution_sha256"] != exp for k in kernels.values()):
-        raise ValueError("six same-export acceptances are required")
+    source = receipt["library_source_commit"]
+    if not re.fullmatch("[0-9a-f]{40}", source):
+        raise ValueError("invalid library source commit")
+    tree = git(repo, "rev-parse", source + ":lean").decode().strip()
+    if tree != receipt["lean_tree"] or tree != git(repo, "rev-parse", content + ":lean").decode().strip():
+        raise ValueError("the bound content and verified source have different Lean trees")
+    if git(repo, "diff", "--cached", "--name-only", content, "--", "lean") or git(repo, "diff", "--name-only", "--", "lean"):
+        raise ValueError("the Lean index or working tree differs from the verified content")
+    frozen_names = [entry["name"] for entry in targets["targets"]]
+    official = receipt["original_official_run"]
+    if (targets["count"] != 93 or len(frozen_names) != 93 or len(set(frozen_names)) != 93
+            or sorted(official["compared_targets"]) != sorted(frozen_names)
+            or receipt["cold_build"]["modules"] != 1134 or receipt["cold_build"]["exit_code"] != 0
+            or targets["challenge_sha256"] != receipt["challenge_sha256"]
+            or official["comparison_count"] != 93 or official["exit_code"] != 1):
+        raise ValueError("original official run or cold build disagrees with the frozen targets")
+    peers = {"Lean default", "Lean paranoid", "lean4lean", "con-leche", "con-ron"}
+    exits = official["kernel_exits"]
+    if set(exits) != peers | {"nanoda"} or any(exits[k] != 0 for k in peers) or exits["nanoda"] != 137:
+        raise ValueError("the original five native verdicts and Nanoda OOM are required")
+    last = receipt["final_nanoda"]
+    for run in (official, last):
+        if run["solution_sha256"] != exp or run["challenge_sha256"] != targets["challenge_sha256"]:
+            raise ValueError("runs refer to different exports or challenges")
+        if not re.fullmatch("[0-9a-f]{64}", run["source_receipt_sha256"]):
+            raise ValueError("missing run receipt digest")
+    if (last["threads"] != 1 or last["binary_sha256"] != official["nanoda_binary_sha256"]
+            or not re.fullmatch("[0-9a-f]{64}", last["binary_sha256"])):
+        raise ValueError("final Nanoda binary or worker count differs")
+    if (last["outer_sandbox_sha256"] != official["sandbox_sha256"]
+            or last["mode"] != "supplemental" or last["address_space_limit"] != "unlimited"
+            or last["core_limit_bytes"] != 0 or last["existing_swap_kib"] != 16777216):
+        raise ValueError("final Nanoda invocation does not match its approved runtime settings")
+    if (last["disposition_authority"] != "L-046" or last["original_automatic_status"] != "INDETERMINATE_UNEXPECTED_EXIT"
+            or last["windows_dump_inventory_unchanged"] is not False or last["new_nanoda_dump_count"] != 0
+            or len(last["new_windows_dumps"]) != 1 or not last["new_windows_dumps"][0].endswith("_usr_lib_snapd_snapd-7.dmp")):
+        raise ValueError("original automatic status or crash-dump attribution differs from the disposition")
+    if any(not re.fullmatch("[0-9a-f]{64}", last[key]) for key in ("pid_mapping_sha256", "kernel_observation_sha256")):
+        raise ValueError("missing Nanoda PID mapping or kernel observation digest")
+    message = f"Out of memory: Killed process {last['kernel_global_pid']} (nanoda_bin)"
+    if (last["verdict"] != "out_of_memory" or last["native_exit_code"] != 137 or last["kernel_global_pid"] != 7308
+            or not any(message in line for line in last["matched_kernel_messages"])):
+        raise ValueError("the final Nanoda verdict requires the kernel OOM record for the observed process")
+    if receipt["accepted_kernel_count"] != len(peers):
+        raise ValueError("five checkers accepted the export")
 
 
 def verify(repo, staged=False):
@@ -106,8 +143,13 @@ def verify(repo, staged=False):
         "lean_manifests": {f"lean/{name}-manifest.json" for name in
                            ("source", "dr-source", "pion-projection", "migration", "double-soft", "batch2")},
     }
+    if binding["stage"] not in ("working-binding", "final-93"):
+        raise ValueError("unrecognized verification stage")
     final = binding["stage"] == "final-93"
+    if not final and git(repo, "ls-files", "--", "verification/final-93.json"):
+        raise ValueError("the final receipt requires a final binding")
     if final:
+        required["concordance"].add("docs/concordance-inputs.md")
         required["frozen_statements"].update(
             f"docs/contracts/{name}.lean.txt" for name in ("batch3-statements", "batch3-supplement", "conversion-3-52"))
         required["lean_manifests"].add("lean/round8-manifest.json")
@@ -132,7 +174,7 @@ def verify(repo, staged=False):
             if reverse[group] != binding[group]:
                 raise ValueError(f"Overleaf and companion disagree on {group}")
         if final and any(reverse[key] != binding[key] for key in
-                         ("companion_content_commit", "export_sha256", "official_receipt_sha256")):
+                         ("companion_content_commit", "export_sha256", "verification_receipt_sha256")):
             raise ValueError("Overleaf and companion identify different verified exports")
     index_changes = git(paper, "diff", "--cached", "--name-only", "-z", head, "--",
                         *inputs, "verification/repo-binding.json")
