@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "stage": "final-93",
+  "companion_content_commit": "b118cec93b88e4462ae2e347b2838dd888d3a893",
+  "lean_manifests": {
+    "lean/batch2-manifest.json": "ded7c4ded11f7e4fb85eefe5eeef7f7ed91ff6e5aaa2da58b1cf7074eac1fe1d",
+    "lean/double-soft-manifest.json": "0face7af3cfd3379f1b0dddce73066156ef874a488a34a235c4e8bbace5fcbd7",
+    "lean/dr-source-manifest.json": "0147880fdda51effa6fcd717015aced9fadcea5517c5d9621e8b4c7af8a6e204",
+    "lean/migration-manifest.json": "28eaea88952d41f314e1a5f48350dc319d63623c07ba7b384a53519564b531fb",
+    "lean/pion-projection-manifest.json": "b22cce4d719e148341c39ea3cd66bd89dea14d54bf2138caae03ab5b2a2d43d1",
+    "lean/round8-manifest.json": "1136bae4d820b03af1f692f58f48477df810f040d12531374ccf148dd4c8d87f",
+    "lean/source-manifest.json": "49433c725187758e2e6c9ed3f81f2b59253099a63e083a9679b6b23b10e91cfb"
+  },
+  "concordance": {
+    "docs/concordance-inputs.md": "fd4d2d9a3eb08e57ae39b4ab4ce3dc523c54b39c015b1a801deec7f52b8a1963",
+    "docs/paper-lean-cas.csv": "90ad38111ae3277d370b43e6408abbf9a5e0b69ccf5dc1c49016a81c16fc782a"
+  },
+  "export_sha256": "423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2",
+  "verification_receipt_sha256": "40e5b45b8579d348b68e808450a2bdea5b7d35f8955fe8fe8bcdf0aef1e9f077",
+  "title": "Flavor-Singlet Amplitudes from Collinear Pions",
+  "authors": [
+    "Sirui Wang",
+    "Bin Zhu"
+  ],
+  "arxiv": {
+    "identifier": null,
+    "version": null,
+    "status": "in preparation"
+  },
+  "overleaf_commit": "bd7f8d5e670b364e18e745ff55f7706bcab21b52",
+  "paper_inputs": {
+    "jheppub.sty": "c4fed207fc31ea2fc1bb878ba959b1a94ef314252bfb9195b675e99252b0e9c5",
+    "latexmkrc": "87970dfd8ad47ac7868a04b94eef0f1e17700f63aef0db814c6c058b2f8b5687",
+    "main.tex": "b8452ae262565896ee121ee1f4a77484d42faefb91bb98b91a07cb8a24db1693",
+    "manuscript_section_revised.tex": "3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc"
+  },
+  "frozen_statements": {
+    "docs/contracts/batch2-fixtures.lean.txt": "78e263614f5b1962240697485370de870257217ad4b33e0e1412f68745690b34",
+    "docs/contracts/batch2-statements.lean.txt": "13e7b106248989b5ae7175821432545cd44b4e598bc5adbabeae4f436c3215de",
+    "docs/contracts/batch3-statements.lean.txt": "f3be95957e8aec2d0059cff8c2e805fb2c6284ed20ff395fb628fc27d6bcb72a",
+    "docs/contracts/batch3-supplement.lean.txt": "a824d574403469db926f8fafd8173935dd7821dedaa367dd497e535ac4b2dc23",
+    "docs/contracts/conversion-3-52.lean.txt": "562eeafd693e2ee88e836cd575a38b7a672d02201b986965ca701de5bff2f65c",
+    "docs/contracts/double-soft-statements.lean.txt": "33dfadd74e4267a3de12ca139d925a37b21d0b6108728fd93a4dece7f731d0f4",
+    "docs/contracts/dr-statements.lean.txt": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c",
+    "docs/contracts/scalar-eight.lean.txt": "90e49c010ab510dc36b1fbd6ef56254c323312b5f7a6cb58390d6ddbc84e79f5"
+  },
+  "overleaf_binding_sha256": "6c1117ac2c743fd404580a18f476706a888b48e3b0637272d1441e81ff77a8d1"
+}
