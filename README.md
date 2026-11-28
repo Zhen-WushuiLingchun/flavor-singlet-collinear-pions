@@ -14,7 +14,7 @@ The table above groups 189 rows by their role in the argument. The CSV also clas
 
 ## Lean
 
-The project has one Lake library, `FlavorSingletCollinearPions`. Its main import exposes eight declarations in `YMEYM.V118TrustedContracts` with their original names and source bytes. `t1_disk_source` and `qtds_finite_source` cover the scalar source equality and the finite-vertex dictionary. `worldsheet_BG_polynomial`, `worldsheet_BG_regular`, and `worldsheet_Peano` cover the worldsheet Berends–Giele (BG) coefficients and regular expansion. `klt_half_endpoint`, `klt_full_endpoint`, and `klt_alpha_dictionary` cover the Kawai–Lewellen–Tye (KLT) endpoint and the conversion between parameters.
+The manuscript proofs form one Lake library, `FlavorSingletCollinearPions`. Its main import exposes eight declarations in `YMEYM.V118TrustedContracts` with their original names and source bytes. `t1_disk_source` and `qtds_finite_source` cover the scalar source equality and the finite-vertex dictionary. `worldsheet_BG_polynomial`, `worldsheet_BG_regular`, and `worldsheet_Peano` cover the worldsheet Berends–Giele (BG) coefficients and regular expansion. `klt_half_endpoint`, `klt_full_endpoint`, and `klt_alpha_dictionary` cover the Kawai–Lewellen–Tye (KLT) endpoint and the conversion between parameters.
 
 Two dimensional-reduction theorems, `YMEYM.PureDRTransport20261018.actual_two_anchors_eq_cayley` and `YMEYM.PureDRTransport20261018.actual_V10_two_anchors_eq_cayley`, relate the two-anchor Yang–Mills amplitudes to the Cayley amplitude at even multiplicity, on the regular cyclic domain stated by each theorem.
 
@@ -23,6 +23,10 @@ The main import also exposes three theorems in the `PionProjection` namespace. `
 The projection audit checks exact theorem types, universe arities, and transitive axioms. After a local build, run `lake env lean --trust=0 audits/PionProjectionAudit.lean` from `lean/` to replay it. [Projection audit](lean/audits/PionProjectionAudit.lean)
 
 The scalar source manifest for the imported results identifies 68 additional named results and the origin of each of the 197 modules added to the library. The main import exposes the selected results, including channel kinematics, regular-value algebra, and the adjacent-pole specialization. [Manifest of imported results](lean/migration-manifest.json)
+
+### Reusing the Lean proofs
+
+For a different scattering problem, import just the result you need. The toolkit covers cancellation of simple poles, uniqueness from weighted soft zeros, vanishing on a prime cut, recursion on ordered blocks, and composition of truncated phases. Each entry links the original theorem to a worked example and a counterexample. [Lean toolkit and usage](toolkit/README.md)
 
 ### Adjacent double-soft expansion
 

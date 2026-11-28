@@ -1,0 +1,12 @@
+name = "PionToolkit"
+version = "0.1.0"
+defaultTargets = ["PionToolkit"]
+moreLeanArgs = ["--trust=0", "-DwarningAsError=true"]
+
+[[require]]
+name = "FlavorSingletCollinearPions"
+path = "../lean"
+
+[[lean_lib]]
+name = "PionToolkit"
+globs = ["PionToolkit.+"]
