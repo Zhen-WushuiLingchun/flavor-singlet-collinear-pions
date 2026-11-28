@@ -160,7 +160,9 @@ def verify(repo, staged=False):
     if final:
         check_final_receipt(repo, binding, revision)
     inputs = binding["paper_inputs"]
-    if not {"main.tex", "manuscript_section_revised.tex", "jheppub.sty", "latexmkrc"} <= inputs.keys():
+    required_inputs = {"main.tex", "manuscript_section_revised.tex", "jheppub.sty", "latexmkrc",
+                       "biblio.bib", "JHEP.bst"}
+    if not required_inputs <= inputs.keys():
         raise ValueError("one of the manuscript inputs is missing")
     for source in (head, None):
         check_group(paper, inputs, source)

@@ -1,6 +1,6 @@
 # Manuscript, Lean proofs, and CAS evidence
 
-The concordance uses stable row IDs to locate the manuscript's claims, equations, and conventions. Its TeX line numbers refer to the manuscript source with SHA-256 `ca38f3ae7b057b1de0dad02bc25b352c9022f3c8659d1eebc4371a60818286ff`. Lean records proofs using explicit definitions and theorem statements. The computer algebra systems (CAS) check coefficients and exact values. The **Evidence category** column identifies the evidence for a row, and **Role** explains how the manuscript uses the input. A row can record both a mathematical proof and the identification of its formal object. Read a claim with hypotheses alongside its **Scope** and linked Lean statement. [Concordance](paper-lean-cas.csv)
+The concordance uses stable row IDs to locate the manuscript's claims, equations, and conventions. Its TeX line numbers refer to the manuscript source with SHA-256 `efd5bddaccb049903964e707b9de1b51cabc11ff674801002a3b98830a84fa59`. Lean records proofs using explicit definitions and theorem statements. The computer algebra systems (CAS) check coefficients and exact values. The **Evidence category** column identifies the evidence for a row, and **Role** explains how the manuscript uses the input. A row can record both a mathematical proof and the identification of its formal object. Read a claim with hypotheses alongside its **Scope** and linked Lean statement. [Concordance](paper-lean-cas.csv)
 
 ## Terms used in the concordance
 
@@ -33,19 +33,19 @@ The companion uses citation keys from the manuscript's TeX source, such as `Ref0
 | `Ref51` | [19] | F. A. Berends and W. T. Giele, "Recursive Calculations for Processes with n Gluons", Nucl. Phys. B 306 (1988) 759–808 | none |
 | `Ref37` | [20] | Z. Guo and X. Yan, "One-loop unifying relations between Yang–Mills theory and the nonlinear sigma model from Berends–Giele currents" | 2610.25972v2 |
 | `Ref50` | [23] | N. E. J. Bjerrum-Bohr, P. H. Damgaard, and P. Vanhove, "Minimal Basis for Gauge Theory Amplitudes", Phys. Rev. Lett. 103 (2009) 161602 | 0907.1425v2 |
-| `Ref12` | [25] | F. Cachazo, S. He, and E. Y. Yuan, "New Double Soft Emission Theorems", Phys. Rev. D 92 (2015) 065030 | 1503.04816v1 |
-| `Ref13` | [26] | Y.-J. Du and H. Luo, "On single and double soft behaviors in NLSM", JHEP 08 (2015) 058 | 1505.04411v4 |
-| `Ref15` | [28] | C. Cheung, K. Kampf, J. Novotny, C.-H. Shen, and J. Trnka, "On-Shell Recursion Relations for Effective Field Theories", Phys. Rev. Lett. 116 (2016) 041601 | 1509.03309v1 |
-| `HzAHCD` | [30] | N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo, and S. He, "Hidden zeros for particle/string amplitudes and the unity of colored scalars, pions and gluons" | 2312.16282 |
-| `HzDiagrammatic` | [31] | Y. Li, T. Wang, T. Brauner, and D. Roest, "Diagrammatic Derivation of Hidden Zeros and Exact Factorisation of Pion Scattering Amplitudes" | 2412.14858 |
-| `HzBulk` | [32] | Q. Cao and L. Zhang, "General Form Factors from String Amplitudes" | 2611.02730 |
-| `HzExactSplittings` | [33] | Y. Li and L. Rodina, "From Hidden Zeros to Exact Splittings and New Zeros" | 2610.01775 |
-| `HzClassicalSplittings` | [34] | Y. Li, L. Rodina, and Z.-Z. Wang, "Exact Splitting of Amplitudes and One-Loop Integrands: A Classical Origin of Zeros" | 2611.06810 |
-| `HzSmooth` | [36] | C. R. T. Jones and S. Paranjape, "Smooth Splitting and Zeros from On-Shell Recursion" | 2505.02520 |
-| `Ref33` | [46] | A. A. Tseytlin, "Heterotic–type I superstring duality and low-energy effective actions", Nucl. Phys. B 467 (1996) 383–395 | hep-th/9512081v1 |
-| `Ref53` | [49] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles in Arbitrary Dimensions", Phys. Rev. Lett. 113 (2014) 171601 | 1307.2199v2 |
-| `Ref54` | [50] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles: Scalars, Gluons and Gravitons", JHEP 07 (2014) 033 | 1309.0885v1 |
-| `Ref27` | [53] | S. Rajan, S. Sverrisdóttir, and B. Sturmfels, "Kinematic Varieties for Massless Particles", Le Matematiche 80 (2025) 453–471 | 2408.16711v2 |
+| `Ref27` | [26] | S. Rajan, S. Sverrisdóttir, and B. Sturmfels, "Kinematic Varieties for Massless Particles", Le Matematiche 80 (2025) 453–471 | 2408.16711v2 |
+| `Ref12` | [27] | F. Cachazo, S. He, and E. Y. Yuan, "New Double Soft Emission Theorems", Phys. Rev. D 92 (2015) 065030 | 1503.04816v1 |
+| `Ref13` | [28] | Y.-J. Du and H. Luo, "On single and double soft behaviors in NLSM", JHEP 08 (2015) 058 | 1505.04411v4 |
+| `Ref15` | [30] | C. Cheung, K. Kampf, J. Novotny, C.-H. Shen, and J. Trnka, "On-Shell Recursion Relations for Effective Field Theories", Phys. Rev. Lett. 116 (2016) 041601 | 1509.03309v1 |
+| `HzAHCD` | [31] | N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo, and S. He, "Hidden zeros for particle/string amplitudes and the unity of colored scalars, pions and gluons", JHEP 10 (2024) 231 | 2312.16282 |
+| `HzDiagrammatic` | [32] | Y. Li, T. Wang, T. Brauner, and D. Roest, "Diagrammatic Derivation of Hidden Zeros and Exact Factorization of Pion Scattering Amplitudes", Phys. Rev. Lett. 135 (2025) 181601 | 2412.14858 |
+| `HzBulk` | [33] | Q. Cao and L. Zhang, "General Form Factors from String Amplitudes" | 2611.02730 |
+| `HzExactSplittings` | [34] | Y. Li and L. Rodina, "From Hidden Zeros to Exact Splittings and New Zeros" | 2610.01775 |
+| `HzClassicalSplittings` | [35] | Y. Li, L. Rodina, and Z.-Z. Wang, "Exact Splitting of Amplitudes and One-Loop Integrands: A Classical Origin of Zeros" | 2611.06810 |
+| `HzSmooth` | [37] | C. R. T. Jones and S. Paranjape, "Smooth Splitting and Zeros from On-Shell Recursion", JHEP 07 (2025) 251 | 2505.02520 |
+| `Ref33` | [47] | A. A. Tseytlin, "Heterotic–type I superstring duality and low-energy effective actions", Nucl. Phys. B 467 (1996) 383–395 | hep-th/9512081v1 |
+| `Ref53` | [50] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles in Arbitrary Dimensions", Phys. Rev. Lett. 113 (2014) 171601 | 1307.2199v2 |
+| `Ref54` | [51] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles: Scalars, Gluons and Gravitons", JHEP 07 (2014) 033 | 1309.0885v1 |
 
 ### Labels for Lean statements
 

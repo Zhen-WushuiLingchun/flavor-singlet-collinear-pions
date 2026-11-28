@@ -2,7 +2,7 @@
 
 Sirui Wang and Bin Zhu. The manuscript is being prepared for arXiv.
 
-This companion contains a Lean library and exact calculations in SymPy and Wolfram for the manuscript with SHA-256 `ca38f3ae7b057b1de0dad02bc25b352c9022f3c8659d1eebc4371a60818286ff`. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
+This companion contains a Lean library and exact calculations in SymPy and Wolfram for the manuscript with SHA-256 `efd5bddaccb049903964e707b9de1b51cabc11ff674801002a3b98830a84fa59`. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
 
 | Role of the input | Rows | Example |
 |---|---:|---|
@@ -26,7 +26,7 @@ The scalar source manifest for the imported results identifies 68 additional nam
 
 ### Adjacent double-soft expansion
 
-The main import exposes eleven theorems in `PionProjection.DoubleSoft`. They give the leading and first-order terms of the Cayley tree amplitude for adjacent soft legs with momenta \(Xp\) and \(Xq\) on a conserving on-shell hard path. The remainder lies in \(X^2K[[X]]\). The physical domain is given by positional channel conditions and the hard neighbors' endpoint pairings with \(p+q\). The collinear specialization makes both soft operators vanish, including at equal splitting. The package also includes the analytic recoil bridge and the conversion of the coupling and soft-operator conventions to those of Du and Luo (arXiv:1505.04411), reference [26] of the manuscript. [Double-soft guide](lean/double-soft-guide.md) · [Theorem types and source manifest](lean/double-soft-manifest.json)
+The main import exposes eleven theorems in `PionProjection.DoubleSoft`. They give the leading and first-order terms of the Cayley tree amplitude for adjacent soft legs with momenta \(Xp\) and \(Xq\) on a conserving on-shell hard path. The remainder lies in \(X^2K[[X]]\). The physical domain is given by positional channel conditions and the hard neighbors' endpoint pairings with \(p+q\). The collinear specialization makes both soft operators vanish, including at equal splitting. The package also includes the analytic recoil bridge and the conversion of the coupling and soft-operator conventions to those of Du and Luo (arXiv:1505.04411), reference [28] of the manuscript. [Double-soft guide](lean/double-soft-guide.md) · [Theorem types and source manifest](lean/double-soft-manifest.json)
 
 ### Build and verification
 
