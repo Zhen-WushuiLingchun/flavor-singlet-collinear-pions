@@ -9,7 +9,7 @@ python -I -B soft_controls.py
 wolframscript -file soft_controls.wls
 ~~~
 
-The Python script writes out the four- and six-point Cayley tree topologies. The Wolfram script builds their ordered odd partitions from the recursion. Both use exact rational functions of `x`, with the same frozen sign, root and metric conventions. They print results and return a nonzero exit status if a comparison fails.
+The Python script writes out the four- and six-point Cayley tree topologies. The Wolfram script builds their ordered odd partitions from the recursion. Both use exact rational functions of `x` and the same conventions for signs, roots and the metric. They print results and return a nonzero exit status if a comparison fails.
 
 | Input | Coefficients at orders 0, 1, 2 | What it tests |
 | --- | --- | --- |

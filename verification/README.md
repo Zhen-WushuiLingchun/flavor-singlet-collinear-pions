@@ -14,4 +14,4 @@ The following small regression test compiles a total function defined by well-fo
 python verification/check_selection.py --driver verification/ExportProject.lean --lean /path/to/pinned/lean
 ~~~~
 
-For a release, compare the export against the independently frozen theorem statements and record the native result of each of the six checkers on the same complete solution SHA-256, including a run that ends without a verdict. The small test covers export selection. The full replay checks the proofs.
+For a release, compare the export with the theorem statements specified independently before checking. Run all six native checkers on the same complete export, and record its SHA-256 and each checker's result, including any run that ends without a verdict. The small test covers export selection. The full replay checks the proofs.

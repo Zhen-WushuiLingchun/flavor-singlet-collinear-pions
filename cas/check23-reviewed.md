@@ -1,6 +1,6 @@
 # Deletion independence of the Pfaffian in Appendix A.1
 
-This record accompanies row P187.1 of the frozen manuscript. SymPy 1.14.0 computes the signed Pfaffian minors by first-row expansion and directly multiplies the matrices by the vectors. Wolfram 15.0.1 computes the Pfaffians of the same matrices by skew-symmetric elimination. The two systems compare exact rational values term by term. [Full comparison](check23-reviewed.json) · [SymPy replay](qualify_pfaffian.py) · [Wolfram replay](wolfram/check23_wolfram.wl)
+Concordance row P187.1 links this record to deletion independence of the reduced Pfaffian in Appendix A.1. SymPy 1.14.0 computes the signed Pfaffian minors by first-row expansion and directly multiplies the matrices by the vectors. Wolfram 15.0.1 computes the Pfaffians of the same matrices by skew-symmetric elimination. The two systems compare exact rational values term by term. [Full comparison](check23-reviewed.json) · [SymPy replay](qualify_pfaffian.py) · [Wolfram replay](wolfram/check23_wolfram.wl)
 
 | Check | Exact result | What it tests |
 |---|---|---|
@@ -11,4 +11,4 @@ This record accompanies row P187.1 of the frozen manuscript. SymPy 1.14.0 comput
 | Projected Ψ | There are 36 four-point and 225 six-point tests, 261 in all. For each pair of trace legs, every deletion gives the same normalized reference value. | An additional 21 reference values are recorded separately from the 261 tests. |
 | Three negative controls | Breaking the scattering equations or momentum conservation produces fifteen distinct values from fifteen deletions. Moving y out of the kernel produces a nonzero cross-product difference. | Tests the scattering-equation, conservation, and kernel-vector hypotheses. |
 
-The original `check_23` code and outputs are in the frozen directory. Their hashes appear under `frozen_original` in the full comparison. This record covers the finite samples above. For arbitrary even n, see `MinorIdentityContract` and `ReducedPfaffianContract`.
+The original `check_23` script and its saved output are in `frozen/batch3-supplement/`. Their hashes appear under `frozen_original` in the full comparison. This record covers the finite samples above. For arbitrary even n, see `MinorIdentityContract` and `ReducedPfaffianContract`.
