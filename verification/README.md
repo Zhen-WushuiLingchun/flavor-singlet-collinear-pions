@@ -1,6 +1,6 @@
 # Exporting the mathematical library for kernel replay
 
-Run the exporter with the pinned compiler in a Lake environment containing the compiled library. The module file has one project module name per line. Include the complete roster of project modules. The extra-roots file has one Lean name per line as a JSON array, with string and numeric name components preserved. For example, the entry for the regular dimensional-reduction theorem is `["PionProjection","regularContract"]`. Supply any standard primitive roots required by the Comparator configuration alongside the theorem roots.
+Run the exporter with the pinned compiler in a Lake environment containing the compiled library. The module file has one project module name per line. Include the complete roster of project modules. The extra-roots file has one Lean name per line as a JSON array, with string and numeric name components preserved. For the theorem on the projection at regular points, the entry is `["PionProjection","regularContract"]`. Supply any standard primitive roots required by the Comparator configuration alongside the theorem roots.
 
 ~~~~sh
 lake env lean --trust=0 --run ../verification/ExportProject.lean modules.txt required-roots.ndjson project-inventory.ndjson > solution.ndjson
@@ -14,4 +14,4 @@ The following small regression test compiles a total function defined by well-fo
 python verification/check_selection.py --driver verification/ExportProject.lean --lean /path/to/pinned/lean
 ~~~~
 
-For a release, compare against the independently frozen challenge and record all six native verdicts on the same complete solution SHA-256. The small test covers export selection. The full replay checks the proofs.
+For a release, compare the export against the independently frozen theorem statements and record the native result of each of the six checkers on the same complete solution SHA-256, including a run that ends without a verdict. The small test covers export selection. The full replay checks the proofs.

@@ -1,14 +1,14 @@
-# 附录 A.1 的 Pfaffian 换删法核验
+# Deletion independence of the Pfaffian in Appendix A.1
 
-这份补充记录对应冻结论文的 P187.1 行。SymPy 1.14.0 从矩阵按首行递推计算带符号 Pfaffian 子式，并直接计算矩阵乘向量。Wolfram 15.0.1 对相同矩阵用反对称消元计算 Pfaffian。两者逐项比较了精确有理值。[完整比较](check23-reviewed.json) · [SymPy 复算](qualify_pfaffian.py) · [Wolfram 复算](wolfram/check23_wolfram.wl)
+This record accompanies row P187.1 of the frozen manuscript. SymPy 1.14.0 computes the signed Pfaffian minors by first-row expansion and directly multiplies the matrices by the vectors. Wolfram 15.0.1 computes the Pfaffians of the same matrices by skew-symmetric elimination. The two systems compare exact rational values term by term. [Full comparison](check23-reviewed.json) · [SymPy replay](qualify_pfaffian.py) · [Wolfram replay](wolfram/check23_wolfram.wl)
 
-| 检查 | 精确结果 | 证据用途 |
+| Check | Exact result | What it tests |
 |---|---|---|
-| 原六点、八点，核维数 4 | 六点第一分量为 `(Mx)₁=−2838/37`、`(My)₁=50562/259`；八点为 `−164374/1023`、`−158179/3069` | x、y 不在核里。原脚本按分量重新抽取线性组合的系数。因秩为 n−4，删两行两列后的 Pfaffian 全为零，两侧恒为零。这两例不计作见证。 |
-| 同一六点、八点矩阵，改取两条真实核基向量 | 每个分量均满足 `Mx=My=0`，两向量的外积非零，各子式为零 | 退化分支检验 |
-| 四、六、八点，核维数 2 | 两向量独立，均在核内。每组至少一个带符号子式非零，全部交叉乘积之差为零 | 子式恒等式的非退化见证 |
-| 四、六、八点散射解 | 全部 6、15、28 种删法分别给出 `−2/5`、`−782/3185`、`−397/3600` | 约化 Pfaffian 的非退化见证 |
-| 投影后的 Ψ | 四点 36 例、六点 225 例，共 261 例；每个迹腿对的各删法与同一归一化参考值相等 | 另行保存了 21 个参考值，未计入 261 例 |
-| 三个负对照 | 破坏散射方程或动量守恒时，十五种删法分别产生十五个不同的值；将 y 移出核时，存在非零的交叉乘积之差 | 检验散射方程、守恒和核向量前提 |
+| Original six- and eight-point matrices with kernel dimension 4 | At six points the first components are `(Mx)₁=−2838/37` and `(My)₁=50562/259`. At eight points they are `−164374/1023` and `−158179/3069`. | The original script draws the linear combination coefficients separately for each component, resulting in x and y outside the kernel. At rank n−4, every Pfaffian obtained by deleting two rows and columns vanishes, so both sides vanish identically. Both samples are degenerate. |
+| Same six- and eight-point matrices with two actual kernel basis vectors | Every component satisfies `Mx=My=0`, the exterior product of the two vectors is nonzero, and the minors vanish. | Degenerate branch of the identity with the kernel hypotheses satisfied. |
+| Four-, six-, and eight-point matrices with kernel dimension 2 | Both vectors are independent and in the kernel. At least one signed minor is nonzero in each sample, and every cross-product difference vanishes. | Nondegenerate witnesses for the minor identity. |
+| Four-, six-, and eight-point scattering solutions | All 6, 15, and 28 deletions give `−2/5`, `−782/3185`, and `−397/3600`, respectively. | Nondegenerate witnesses for deletion independence of the reduced Pfaffian. |
+| Projected Ψ | There are 36 four-point and 225 six-point tests, 261 in all. For each pair of trace legs, every deletion gives the same normalized reference value. | An additional 21 reference values are recorded separately from the 261 tests. |
+| Three negative controls | Breaking the scattering equations or momentum conservation produces fifteen distinct values from fifteen deletions. Moving y out of the kernel produces a nonzero cross-product difference. | Tests the scattering-equation, conservation, and kernel-vector hypotheses. |
 
-原 check_23 的代码和输出保留在冻结目录，文件指纹列在完整比较的 `frozen_original` 中。本记录只陈述有限样本的结果，任意偶数 n 的陈述见 `MinorIdentityContract` 和 `ReducedPfaffianContract`。
+The original `check_23` code and outputs are in the frozen directory. Their hashes appear under `frozen_original` in the full comparison. This record covers the finite samples above. For arbitrary even n, see `MinorIdentityContract` and `ReducedPfaffianContract`.

@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 /cas-output/
 /paper/
+/zh/
