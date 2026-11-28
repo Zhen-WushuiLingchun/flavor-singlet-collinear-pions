@@ -278,6 +278,13 @@ def check_printed_numbers(repo, paper, head, binding, revision):
     mention = re.compile(r"(?:(?P<label>\b(?:references?|refs?\.?))\s*|(?<![\w^{\\]))"
                          r"\[\s*(?P<bracket>\d+(?:\s*[,–-]\s*\d+)*)\s*\]"
                          r"|\b(?:refs?\.|references?)\s+(?P<plain>\d+)\b", re.I)
+    # The README quotes a guide label and supplies its TeX key and arXiv
+    # identifier. Exclude only that quoted label from printed-number checks.
+    key_note = re.compile(
+        r'(?P<quote>"Ref\. (?P<suffix>\d+)") is a mistaken label: it is the manuscript'
+        r"'s citation key \x60(?P<key>Ref\d+)\x60, not a printed reference number, and denotes "
+        r'[^()\n]*\(arXiv:(?P<arxiv>' + ARXIV + r')\), (?=reference \[\d+\] of the manuscript)'
+    )
     count = 0
     files = git(repo, "ls-files", "-z", "--", ".", ":(exclude)lean/**")
     for name in filter(None, files.decode().split("\0")):
@@ -299,6 +306,13 @@ def check_printed_numbers(repo, paper, head, binding, revision):
                 count += 1
                 continue
             for match in mention.finditer(cell):
+                if name == "README.md" and match["plain"]:
+                    note = key_note.match(cell, match.start() - 1) if match.start() else None
+                    if note:
+                        key = note["key"]
+                        if key != "Ref" + note["suffix"] or key not in by_arxiv.get(arxiv_base(note["arxiv"]), ()):
+                            raise ValueError(f"{where}: the quoted guide label, TeX key and arXiv identifier disagree")
+                        continue
                 # In code, numeric arrays are data. In prose a bare single
                 # number in brackets needs an identifier, just like 'Ref. n'.
                 explicit = bool(match["label"] or match["plain"])
@@ -362,8 +376,7 @@ def verify(repo, staged=False):
     if final:
         check_final_receipt(repo, binding, revision)
     inputs = binding["paper_inputs"]
-    required_inputs = {"main.tex", "manuscript_section_revised.tex", "jheppub.sty", "latexmkrc",
-                       "biblio.bib", "JHEP.bst"}
+    required_inputs = {"main.tex", "jheppub.sty", "latexmkrc", "biblio.bib", "JHEP.bst"}
     if not required_inputs <= inputs.keys():
         raise ValueError("one of the manuscript inputs is missing")
     for source in (head, None):

@@ -28,6 +28,8 @@ The scalar source manifest for the imported results identifies 68 additional nam
 
 The main import exposes eleven theorems in `PionProjection.DoubleSoft`. They give the leading and first-order terms of the Cayley tree amplitude for adjacent soft legs with momenta \(Xp\) and \(Xq\) on a conserving on-shell hard path. The remainder lies in \(X^2K[[X]]\). The physical domain is given by positional channel conditions and the hard neighbors' endpoint pairings with \(p+q\). The collinear specialization makes both soft operators vanish, including at equal splitting. The package also includes the analytic recoil bridge and the conversion of the coupling and soft-operator conventions to those of Du and Luo (arXiv:1505.04411), reference [28] of the manuscript. [Double-soft guide](lean/double-soft-guide.md) · [Theorem types and source manifest](lean/double-soft-manifest.json)
 
+The double-soft guide belongs to the Lean tree recorded in the verification receipt and is left unchanged. In its table, "Ref. 13" is a mistaken label: it is the manuscript's citation key `Ref13`, not a printed reference number, and denotes Du and Luo (arXiv:1505.04411), reference [28] of the manuscript. "Advisor's implication" is the theorem `advisorChain`, which gives the \(X^2\) factor of the split amplitude in Eq. (3.58) of the manuscript.
+
 ### Build and verification
 
 The project uses Lean `4.35.0-rc3` at `470d5ce1400764999581fd26d5d72b00d990b0f4` and Mathlib at `c55e6e786f49471c72fbddbec5415808896aec1e`. Install the pinned Lean toolchain with Elan and run the source integrity check or the full local build from the repository root.
