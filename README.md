@@ -26,7 +26,7 @@ The scalar source manifest for the imported results identifies 68 additional nam
 
 ### Reusing the Lean proofs
 
-For a different scattering problem, import just the result you need. The toolkit covers cancellation of simple poles, uniqueness from weighted soft zeros, vanishing on a prime cut, recursion on ordered blocks, and composition of truncated phases. Each entry links the original theorem to a worked example and a counterexample. [Lean toolkit and usage](toolkit/README.md)
+For a different scattering problem, import just the result you need. Its eight entries cover cancellation of simple poles, uniqueness from weighted soft zeros, vanishing on prime cuts, recursion on ordered blocks, truncated phase composition, realization of formal Gram matrices, first-order expansions of reciprocal propagator denominators, and identification of arcs on a directed cycle. Each entry links the original theorem to a worked example and a counterexample. [Lean toolkit and usage](toolkit/README.md)
 
 ### Adjacent double-soft expansion
 

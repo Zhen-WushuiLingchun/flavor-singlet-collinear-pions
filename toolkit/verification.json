@@ -1,15 +1,15 @@
 {
-  "recorded_at_utc": "2026-11-28T07:00:01.775238+00:00",
-  "parent_repository_commit": "5de9deac84d72de73f6db1cb76e7406f3f166f52",
+  "recorded_at_utc": "2026-11-28T08:22:37.960113+00:00",
+  "parent_repository_commit": "c1915342e3bea2aff502789f1f57de0fee9daee4",
   "parent_lean_tree": "1b0136f9d04748aeb76b2c73586710fd668748ec",
   "parent_lean_lakefile_sha256": "eca8c52ca94e17d951c4a7e72334976e4d522967f204ae9305d219cb9d78bedc",
   "environment": {
-    "toolchain_file": "leanprover/lean4:v4.35.0-rc3",
+    "pinned_toolchain": "leanprover/lean4:v4.35.0-rc3",
     "lean_version": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
     "lake_version": "Lake version 5.0.0-src+470d5ce (Lean version 4.35.0-rc3)",
     "lean_binary_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
     "lake_binary_sha256": "5533e4b8acc951aab18835b27b1e631cc52a631c2a81b34d5853f2f54666aa5d",
-    "lake_scheduler_threads": 4
+    "thread_setting": 4
   },
   "external_dependency_source_revisions": {
     "mathlib": {
@@ -49,57 +49,150 @@
       "origin": "https://github.com/leanprover/lean4-cli"
     }
   },
-  "cache_scope": "Pinned external dependency cache only. The isolated paper and toolkit build outputs were empty.",
+  "cache_scope": "Only pinned external dependency artifacts were reused for the cold build.",
   "sources_sha256": {
-    "PionToolkit/GenericCuts.lean": "7f3830e26039cf27746e61e6739fe0de748a6c119f51b28939173dcb96e6e74b",
-    "PionToolkit/OddSplits.lean": "42f1afe9a1af662a553800c4979e31337be029feac6410bd228fffefd2d0a0e5",
-    "PionToolkit/Poles.lean": "cb38c23f3a7205a7102a0ab55c85711a156e4eaee8dd0ac50255f8232bd0d7c0",
-    "PionToolkit/Soft.lean": "3dbe1a13b2902586639ae2d6b68c00096c91f8ee14e41648f7d4270bf7ecd1eb",
-    "PionToolkit/TruncatedPhase.lean": "7f191e61bdc4841feb4e04f550b5f3bb9767625ed8e68f2c26656f3d1aed860d",
+    "check_examples.py": "e5e245df2aadee195cb23371e4c671aa44cc2d66346b43e841b7169dbb9623e7",
+    "examples/CyclicArcs.lean": "72626d8457cfbddc25e820969685f064d30940aa4ef0c031d6cb1a612547a084",
     "examples/GenericCuts.lean": "4e607ad0390fbece5e8fa53565afa868943845fb9ac6930ce3125cced4296e2a",
+    "examples/Gram.lean": "e9348d6e7ac4e7e4f2be282d786fe89f1a96cc04cebd592d66e7858508ef43a1",
     "examples/OddSplits.lean": "a46491f6c2d2ac4077cddcbe288b560d92496124c98e1c56fa5f19519ee99914",
     "examples/Poles.lean": "2085e7a81e7fabcf86b217fff5d45188509e2ff9da07797d524fffc47293f079",
     "examples/Soft.lean": "2af8068684f5cd102aee289934991fb511a445d0b9ec48f450cfc9aa439ffc11",
+    "examples/SoftJets.lean": "55aaf58e764712b6088ad1c5b3be824d40a5f4c78f687a585f1180aa455818ea",
     "examples/TruncatedPhase.lean": "e4940314636ef3c9afde7d6a61b97390dcd985d0b831993a66827297cf403a20",
+    "lake-manifest.json": "3a940855e719bea001722ac861b4c9a1045fc4973877c984192a57fd92fec65e",
+    "lakefile.toml": "f5b7622edb2b9adc6d7db69bffb590552232e8fe059c2af57fe4f3ecca668f90",
     "lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
-    "lakefile.toml": "63edd53d19b30c9ce61ade6a2488a5bc60c3436277c9c90c7f90d691a117a7db",
-    "lake-manifest.json": "3a940855e719bea001722ac861b4c9a1045fc4973877c984192a57fd92fec65e"
+    "PionToolkit/CyclicArcs.lean": "38d98851768c47a66659fb4ab28e9111c14eccdb502d6f319b24d4789362fbc0",
+    "PionToolkit/GenericCuts.lean": "7f3830e26039cf27746e61e6739fe0de748a6c119f51b28939173dcb96e6e74b",
+    "PionToolkit/Gram.lean": "1a5c5822fd50413b1a706cc2ab692271733e8e8c5639e0d353d10c29e0b493d4",
+    "PionToolkit/OddSplits.lean": "42f1afe9a1af662a553800c4979e31337be029feac6410bd228fffefd2d0a0e5",
+    "PionToolkit/Poles.lean": "cb38c23f3a7205a7102a0ab55c85711a156e4eaee8dd0ac50255f8232bd0d7c0",
+    "PionToolkit/Soft.lean": "3dbe1a13b2902586639ae2d6b68c00096c91f8ee14e41648f7d4270bf7ecd1eb",
+    "PionToolkit/SoftJets.lean": "072db1bd48bc066751dce9e9d3022b0f8bb6ee83dd77014286529987ea169ef1",
+    "PionToolkit/TruncatedPhase.lean": "7f191e61bdc4841feb4e04f550b5f3bb9767625ed8e68f2c26656f3d1aed860d"
   },
   "cold_build": {
-    "exit_code": 0,
-    "seconds": 54.18,
-    "log_sha256": "7a544a9ca8f6c219a065c9c1e4042f35c847cd0e708140afbc909f44c410e801",
     "command": [
       "lake",
       "--no-cache",
-      "--fail-fast",
       "--no-ansi",
       "-v",
-      "--wfail",
       "build"
     ],
+    "exit_code": 0,
+    "seconds": 280.92,
+    "log_sha256": "c28bf41283f552a6925f3746a8aff7bc4a2fb0a6c6907a50c19dad135d503edc",
     "initial_project_oleans": {
-      "toolkit": 0,
-      "paper_lean": 0
+      "lean": 0,
+      "toolkit": 0
     },
-    "fresh_project_module_count": 10,
+    "fresh_project_module_count": 40,
     "project_modules": {
+      "lean": {
+        "YMEYM/ActualKineticEuler20261014.olean": "7455954bdb7460758a9c8108c31eaaab583928184dfdcf74915bbf8b435c7dd9",
+        "YMEYM/ArcOddSplits20261015.olean": "057bcbc2e777fcf6145f2859bed8857c9bcc8e9a0d87b035a0f1b3ff92fa0079",
+        "YMEYM/CayleyDegree.olean": "7dcdc2881bfbb074832348fb3e907b5d06c9fb163c2df57a68318cb4753cdfc4",
+        "YMEYM/CayleyEndpoint.olean": "b60635904962dffa4d6e1a8438bd714b10c92e61ff02f849f96307cfcb54523b",
+        "YMEYM/CayleySingleSoft.olean": "a133240f56e2abafb696ca7778d52d021032208b4d62ce6da17a84977e709c01",
+        "YMEYM/CayleySoftRegular.olean": "40164bbbbcb1be8a39fed2ff0d35a7c7a4b1b8e5786f08717e8483ca93dc097b",
+        "YMEYM/CayleyTrees.olean": "cef8bf30f2b7f4c2febb2f8416c78479d89be5159f877e3156eece1fa55a9ee8",
+        "YMEYM/CayleyTwoJet.olean": "ee6fbaad14d15a5cdb8399143b94bca956003a116fb1eb7e67a9debeefcde703",
+        "YMEYM/ChiralAction.olean": "36c4cc9b58da9a376a47e826c0cefd6309c55a87d005b1f2ace8732c5c5acf9a",
+        "YMEYM/ChiralBridge.olean": "4fae0871a76eb995704181cbcdc8e1043eee745346fc36d7396679637a539eaf",
+        "YMEYM/ChiralDegree.olean": "9fcfe1679da7e90913294ad8402d001ee1d84151b2971df529e3a385964f19e3",
+        "YMEYM/ChiralSoftRegular.olean": "9272892f7d80fd850f47ab8215691942d0a0541dfa116c2b693a86f20396b5fd",
+        "YMEYM/CycleArcCombinatorics20261014.olean": "b9b02e2e43bb0f0fc482754f7a3d1f443d85ac77f4724cbda2856b993a6efa68",
+        "YMEYM/CycleChargePolynomial20261014.olean": "400ed887a24e32c0eec6b515aaa41357c86bdfbc32cef67c0ffc6b3074b0d98d",
+        "YMEYM/CyclicColorEvaluation20261014.olean": "39dcfda280130ef568f77bec6df0ef3e064c6451de619876e02718c876a18033",
+        "YMEYM/CyclicPositionDerivation20261014.olean": "dd4ce52a9779865ecf1ca6d4979168a84f017ec811b208d77da31d0494005a7e",
+        "YMEYM/FixedMetricSeriesGram208.olean": "f4642c110bfdb89b85381763eac05bdf6edd0e5bd975bc15ad7ef61451df03ba",
+        "YMEYM/GenericCutCancellation.olean": "00b2b1f370bf797fc2cb2b4a35ac8d87cd2bb5adab2b37dd2cf68b768bca0baa",
+        "YMEYM/JetFourierEvaluation20261014.olean": "7826d54a854d01e35914f07e795eef2c009128c6021194f49418e19c862d7f6b",
+        "YMEYM/PoleRemoval.olean": "f5b9603bba0469a267d320588f6254dbd59dd4629eeb9e1770680809cfcd7f6b",
+        "YMEYM/PolynomialProperOrder20261014.olean": "5a6ffd2ac856be2c08d92557307d4273765f368497627c4de7239911ad65af90",
+        "YMEYM/ProperEulerCurrentStep20261014.olean": "8178079dd9869af9132b6189a695d050fcd202515abb1a5b717a1afcdbfe8955",
+        "YMEYM/ProperEulerFiniteCurrent20261014.olean": "6f02b40523ecde468d7edf72b39c2e31afbb58e89effb750b6a22b300f16d70f",
+        "YMEYM/ProperEulerFourierModes20261014.olean": "84a088c87462707de084513f554fc7e77a736b2eef396bae57f67109d1bec753",
+        "YMEYM/QTDSFormalSeries120.olean": "ff2b12cfd6717c649b54ad8b7de4dc9f798e79ece112d37f0b3b4c2f296e17a3",
+        "YMEYM/QTDSLocalAlgebra119.olean": "1fe7ac44b9b19fc9c17ed63a87f613936059e5a748be35afb466175d4d4d0783",
+        "YMEYM/QTDSWordDerivation121.olean": "e3e37313f0d63e9f99fab47d880e1188587f3e7e1c33535efffd57dcbc1bb630",
+        "YMEYM/SixPointPhysical.olean": "888bbd4bc1eb5a256b722b922593fdd0891e65f288538032574d3d4a9e14d009",
+        "YMEYM/SixPointScalar.olean": "2297859eceecae9f4a81dfe49a0cd0e68bb0ae753de992fc246b9363a4d01365",
+        "YMEYM/SoftUniqueness.olean": "a5a891966f38d2642c3313547031b5785349e8ee8959ba083541281e5adcefb3",
+        "YMEYM/TruncatedPhase095.olean": "65cc5ac04b5e240a2efe3194ad1b4ef094e6d24fac74506aa81bdd0abc383731",
+        "YMEYM/TwoClosedSecondJetNoether20261014.olean": "f14e802fb096da490ea3ee841c859f97fda8bcf11c95186672acf029f010e59f"
+      },
       "toolkit": {
+        "PionToolkit/CyclicArcs.olean": "92f17413754dbad1f9601bc55f41c9f6619c960ae1939bb6cc6c2290905c5b8a",
         "PionToolkit/GenericCuts.olean": "310f260dc8699c2eb79d202506c4dcb68f8592c8b83605c60263af51f5039778",
+        "PionToolkit/Gram.olean": "5cda0f6f17970e948ec51a664b82311867d28a15489eedc26cfd95e2467ca166",
         "PionToolkit/OddSplits.olean": "2c1c9f16f8b355735ef55e9eb4258d4bb3ac4c3cedf420b9dd2dd0fa253528e4",
         "PionToolkit/Poles.olean": "00acc19e7cc7502e0522e25c7b4117fa3ad4abe0c7ba4f36f6b7580799434843",
         "PionToolkit/Soft.olean": "12688c920e05d23dcb4bd2934b971cf260197a847abf347d5f3ed4213ea10b25",
+        "PionToolkit/SoftJets.olean": "7ef872c7baa64fac56715db180d52dd1e85fa242e074f21cf16a31755e70426c",
         "PionToolkit/TruncatedPhase.olean": "d6fb98169b352a197e5ee86be4e34e70eb617581aa2d1de6f426b705a0813f97"
-      },
-      "paper_lean": {
-        "YMEYM/ArcOddSplits20261015.olean": "057bcbc2e777fcf6145f2859bed8857c9bcc8e9a0d87b035a0f1b3ff92fa0079",
-        "YMEYM/GenericCutCancellation.olean": "00b2b1f370bf797fc2cb2b4a35ac8d87cd2bb5adab2b37dd2cf68b768bca0baa",
-        "YMEYM/PoleRemoval.olean": "f5b9603bba0469a267d320588f6254dbd59dd4629eeb9e1770680809cfcd7f6b",
-        "YMEYM/SoftUniqueness.olean": "a5a891966f38d2642c3313547031b5785349e8ee8959ba083541281e5adcefb3",
-        "YMEYM/TruncatedPhase095.olean": "65cc5ac04b5e240a2efe3194ad1b4ef094e6d24fac74506aa81bdd0abc383731"
       }
     },
     "project_lean_args": {
+      "YMEYM.TwoClosedSecondJetNoether20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.QTDSLocalAlgebra119": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.GenericCutCancellation": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.PolynomialProperOrder20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.QTDSFormalSeries120": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "PionToolkit.GenericCuts": [
+        "--trust=0",
+        "-DwarningAsError=true"
+      ],
+      "YMEYM.CyclicColorEvaluation20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.ProperEulerFourierModes20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.QTDSWordDerivation121": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.SixPointScalar": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
       "YMEYM.ArcOddSplits20261015": [
         "--trust=0",
         "-DmaxRecDepth=65536",
@@ -118,15 +211,27 @@
         "-DmaxHeartbeats=10000000",
         "--tstack=131072"
       ],
-      "YMEYM.GenericCutCancellation": [
+      "PionToolkit.OddSplits": [
+        "--trust=0",
+        "-DwarningAsError=true"
+      ],
+      "YMEYM.ActualKineticEuler20261014": [
         "--trust=0",
         "-DmaxRecDepth=65536",
         "-DmaxHeartbeats=10000000",
         "--tstack=131072"
       ],
-      "PionToolkit.OddSplits": [
+      "YMEYM.CyclicPositionDerivation20261014": [
         "--trust=0",
-        "-DwarningAsError=true"
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.CayleyTrees": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
       ],
       "PionToolkit.Poles": [
         "--trust=0",
@@ -136,11 +241,37 @@
         "--trust=0",
         "-DwarningAsError=true"
       ],
-      "PionToolkit.GenericCuts": [
+      "YMEYM.ProperEulerCurrentStep20261014": [
         "--trust=0",
-        "-DwarningAsError=true"
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.JetFourierEvaluation20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.CayleyDegree": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.CayleySingleSoft": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
       ],
       "YMEYM.TruncatedPhase095": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.ProperEulerFiniteCurrent20261014": [
         "--trust=0",
         "-DmaxRecDepth=65536",
         "-DmaxHeartbeats=10000000",
@@ -149,39 +280,920 @@
       "PionToolkit.TruncatedPhase": [
         "--trust=0",
         "-DwarningAsError=true"
+      ],
+      "YMEYM.ChiralAction": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.CycleChargePolynomial20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.ChiralDegree": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.CycleArcCombinatorics20261014": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "PionToolkit.CyclicArcs": [
+        "--trust=0",
+        "-DwarningAsError=true"
+      ],
+      "YMEYM.CayleyEndpoint": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.SixPointPhysical": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.ChiralBridge": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.ChiralSoftRegular": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.FixedMetricSeriesGram208": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "YMEYM.CayleySoftRegular": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "PionToolkit.Gram": [
+        "--trust=0",
+        "-DwarningAsError=true"
+      ],
+      "YMEYM.CayleyTwoJet": [
+        "--trust=0",
+        "-DmaxRecDepth=65536",
+        "-DmaxHeartbeats=10000000",
+        "--tstack=131072"
+      ],
+      "PionToolkit.SoftJets": [
+        "--trust=0",
+        "-DwarningAsError=true"
       ]
     },
     "host_memory_minimum_5s_samples": {
-      "available_physical_bytes": 35056476160,
-      "available_commit_bytes": 17253089280
+      "available_physical_bytes": 34353352704,
+      "available_commit_bytes": 4880207872
     }
   },
   "warning_census": {
-    "diagnostic_build_log_sha256": "cf3947faec96d6dc9e98e1fcbdd0165d780d1bd5469a4a975f07deaf598aed60",
-    "rejected_topics": {
+    "distinct_upstream_warning_count": 89,
+    "toolkit_warning_count": 0,
+    "by_topic": {
       "CyclicArcs": {
-        "YMEYM.ActualKineticEuler20261014": 11,
-        "YMEYM.CycleArcCombinatorics20261014": 15,
-        "YMEYM.CycleChargePolynomial20261014": 1,
-        "YMEYM.ProperEulerCurrentStep20261014": 13,
-        "YMEYM.ProperEulerFiniteCurrent20261014": 4,
-        "YMEYM.ProperEulerFourierModes20261014": 3
+        "count": 47,
+        "kinds": {
+          "deprecation": 17,
+          "unused_section_variable": 11,
+          "unused_simp_argument": 19
+        },
+        "modules": {
+          "YMEYM.ActualKineticEuler20261014": 11,
+          "YMEYM.CycleArcCombinatorics20261014": 15,
+          "YMEYM.CycleChargePolynomial20261014": 1,
+          "YMEYM.ProperEulerCurrentStep20261014": 13,
+          "YMEYM.ProperEulerFiniteCurrent20261014": 4,
+          "YMEYM.ProperEulerFourierModes20261014": 3
+        }
+      },
+      "GenericCuts": {
+        "count": 0,
+        "kinds": {},
+        "modules": {}
       },
       "Gram": {
-        "YMEYM.CayleyDegree": 1,
-        "YMEYM.CayleyTrees": 3,
-        "YMEYM.ChiralAction": 20,
-        "YMEYM.ChiralSoftRegular": 1,
-        "YMEYM.FixedMetricSeriesGram208": 2
+        "count": 27,
+        "kinds": {
+          "deprecation": 25,
+          "unused_section_variable": 2
+        },
+        "modules": {
+          "YMEYM.CayleyDegree": 1,
+          "YMEYM.CayleyTrees": 3,
+          "YMEYM.ChiralAction": 20,
+          "YMEYM.ChiralSoftRegular": 1,
+          "YMEYM.FixedMetricSeriesGram208": 2
+        }
+      },
+      "OddSplits": {
+        "count": 0,
+        "kinds": {},
+        "modules": {}
+      },
+      "Poles": {
+        "count": 0,
+        "kinds": {},
+        "modules": {}
+      },
+      "Soft": {
+        "count": 0,
+        "kinds": {},
+        "modules": {}
       },
       "SoftJets": {
-        "YMEYM.CayleyDegree": 1,
-        "YMEYM.CayleySingleSoft": 9,
-        "YMEYM.CayleySoftRegular": 2,
-        "YMEYM.CayleyTrees": 3,
-        "YMEYM.CayleyTwoJet": 4,
-        "YMEYM.ChiralAction": 20,
-        "YMEYM.ChiralSoftRegular": 1
+        "count": 40,
+        "kinds": {
+          "deprecation": 36,
+          "unnecessary_tactic_sequencing": 4
+        },
+        "modules": {
+          "YMEYM.CayleyDegree": 1,
+          "YMEYM.CayleySingleSoft": 9,
+          "YMEYM.CayleySoftRegular": 2,
+          "YMEYM.CayleyTrees": 3,
+          "YMEYM.CayleyTwoJet": 4,
+          "YMEYM.ChiralAction": 20,
+          "YMEYM.ChiralSoftRegular": 1
+        }
+      },
+      "TruncatedPhase": {
+        "count": 0,
+        "kinds": {},
+        "modules": {}
+      }
+    },
+    "upstream_diagnostics": [
+      {
+        "source": "YMEYM/ProperEulerFourierModes20261014.lean",
+        "module": "YMEYM.ProperEulerFourierModes20261014",
+        "line": 35,
+        "column": 23,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ProperEulerFourierModes20261014.lean",
+        "module": "YMEYM.ProperEulerFourierModes20261014",
+        "line": 37,
+        "column": 23,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ProperEulerFourierModes20261014.lean",
+        "module": "YMEYM.ProperEulerFourierModes20261014",
+        "line": 77,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerFourierModes20261014.actual_Euler_coefficient_strict`:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 28,
+        "column": 31,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 28,
+        "column": 51,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 37,
+        "column": 31,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 37,
+        "column": 51,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 46,
+        "column": 28,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 68,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ActualKineticEuler20261014.Euler_add`:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 115,
+        "column": 37,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 115,
+        "column": 57,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 124,
+        "column": 37,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 124,
+        "column": 57,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ActualKineticEuler20261014.lean",
+        "module": "YMEYM.ActualKineticEuler20261014",
+        "line": 140,
+        "column": 34,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/CayleyTrees.lean",
+        "module": "YMEYM.CayleyTrees",
+        "line": 352,
+        "column": 25,
+        "category": "deprecation",
+        "message": "`if_false` has been deprecated: Use `ite_false` instead"
+      },
+      {
+        "source": "YMEYM/CayleyTrees.lean",
+        "module": "YMEYM.CayleyTrees",
+        "line": 407,
+        "column": 15,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CayleyTrees.lean",
+        "module": "YMEYM.CayleyTrees",
+        "line": 486,
+        "column": 20,
+        "category": "deprecation",
+        "message": "`if_false` has been deprecated: Use `ite_false` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 37,
+        "column": 20,
+        "category": "deprecation",
+        "message": "`dif_pos` has been deprecated: Use `dite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 46,
+        "column": 20,
+        "category": "deprecation",
+        "message": "`dif_neg` has been deprecated: Use `dite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 51,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerCurrentStep20261014.coefficient_truncate`:"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 64,
+        "column": 43,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 61,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerCurrentStep20261014.truncate_belowEq`:"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 66,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerCurrentStep20261014.truncate_zeroConstant`:"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 68,
+        "column": 75,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 83,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerCurrentStep20261014.coefficient_correctionShell`:"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 117,
+        "column": 30,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 117,
+        "column": 40,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 141,
+        "column": 43,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 147,
+        "column": 4,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerCurrentStep20261014.lean",
+        "module": "YMEYM.ProperEulerCurrentStep20261014",
+        "line": 147,
+        "column": 22,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CayleyDegree.lean",
+        "module": "YMEYM.CayleyDegree",
+        "line": 161,
+        "column": 19,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 215,
+        "column": 18,
+        "category": "deprecation",
+        "message": "`if_true` has been deprecated: Use `ite_true` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 218,
+        "column": 18,
+        "category": "deprecation",
+        "message": "`if_false` has been deprecated: Use `ite_false` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 228,
+        "column": 18,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 406,
+        "column": 46,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 424,
+        "column": 46,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 701,
+        "column": 63,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 704,
+        "column": 43,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 1160,
+        "column": 38,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CayleySingleSoft.lean",
+        "module": "YMEYM.CayleySingleSoft",
+        "line": 1167,
+        "column": 38,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ProperEulerFiniteCurrent20261014.lean",
+        "module": "YMEYM.ProperEulerFiniteCurrent20261014",
+        "line": 29,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerFiniteCurrent20261014.seed_zeroConstant`:"
+      },
+      {
+        "source": "YMEYM/ProperEulerFiniteCurrent20261014.lean",
+        "module": "YMEYM.ProperEulerFiniteCurrent20261014",
+        "line": 35,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.ProperEulerFiniteCurrent20261014.seed_only_linear`:"
+      },
+      {
+        "source": "YMEYM/ProperEulerFiniteCurrent20261014.lean",
+        "module": "YMEYM.ProperEulerFiniteCurrent20261014",
+        "line": 42,
+        "column": 38,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ProperEulerFiniteCurrent20261014.lean",
+        "module": "YMEYM.ProperEulerFiniteCurrent20261014",
+        "line": 151,
+        "column": 15,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 263,
+        "column": 16,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 264,
+        "column": 16,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 265,
+        "column": 16,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 266,
+        "column": 16,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 270,
+        "column": 42,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 270,
+        "column": 57,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 270,
+        "column": 72,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 271,
+        "column": 8,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 273,
+        "column": 19,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 274,
+        "column": 19,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 275,
+        "column": 19,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 276,
+        "column": 19,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 664,
+        "column": 40,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 669,
+        "column": 64,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 678,
+        "column": 4,
+        "category": "deprecation",
+        "message": "`if_true` has been deprecated: Use `ite_true` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 687,
+        "column": 22,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 691,
+        "column": 50,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 697,
+        "column": 8,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 752,
+        "column": 34,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/ChiralAction.lean",
+        "module": "YMEYM.ChiralAction",
+        "line": 1310,
+        "column": 29,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CycleChargePolynomial20261014.lean",
+        "module": "YMEYM.CycleChargePolynomial20261014",
+        "line": 155,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.CycleChargePolynomial20261014.charged_modeJetValue`:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 18,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.CycleArcCombinatorics20261014.degree_finite`:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 69,
+        "column": 10,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 81,
+        "column": 8,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 121,
+        "column": 34,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 121,
+        "column": 45,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 121,
+        "column": 34,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 138,
+        "column": 24,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 138,
+        "column": 35,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 138,
+        "column": 55,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 143,
+        "column": 24,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 143,
+        "column": 45,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 143,
+        "column": 65,
+        "category": "deprecation",
+        "message": "`if_neg` has been deprecated: Use `ite_eq_right` instead"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 134,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.CycleArcCombinatorics20261014.endpoint_injective`:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 138,
+        "column": 24,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/CycleArcCombinatorics20261014.lean",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "line": 143,
+        "column": 45,
+        "category": "unused_simp_argument",
+        "message": "This simp argument is unused:"
+      },
+      {
+        "source": "YMEYM/ChiralSoftRegular.lean",
+        "module": "YMEYM.ChiralSoftRegular",
+        "line": 116,
+        "column": 19,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/FixedMetricSeriesGram208.lean",
+        "module": "YMEYM.FixedMetricSeriesGram208",
+        "line": 35,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.FixedMetricSeriesGram208.fixedMetric_symmetric`:"
+      },
+      {
+        "source": "YMEYM/FixedMetricSeriesGram208.lean",
+        "module": "YMEYM.FixedMetricSeriesGram208",
+        "line": 53,
+        "column": 0,
+        "category": "unused_section_variable",
+        "message": "automatically included section variable(s) unused in theorem `YMEYM.FixedMetricSeriesGram208.seriesMetric_seriesLeg`:"
+      },
+      {
+        "source": "YMEYM/CayleySoftRegular.lean",
+        "module": "YMEYM.CayleySoftRegular",
+        "line": 110,
+        "column": 28,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CayleySoftRegular.lean",
+        "module": "YMEYM.CayleySoftRegular",
+        "line": 110,
+        "column": 56,
+        "category": "deprecation",
+        "message": "`if_pos` has been deprecated: Use `ite_eq_left` instead"
+      },
+      {
+        "source": "YMEYM/CayleyTwoJet.lean",
+        "module": "YMEYM.CayleyTwoJet",
+        "line": 144,
+        "column": 36,
+        "category": "unnecessary_tactic_sequencing",
+        "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      },
+      {
+        "source": "YMEYM/CayleyTwoJet.lean",
+        "module": "YMEYM.CayleyTwoJet",
+        "line": 151,
+        "column": 29,
+        "category": "unnecessary_tactic_sequencing",
+        "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      },
+      {
+        "source": "YMEYM/CayleyTwoJet.lean",
+        "module": "YMEYM.CayleyTwoJet",
+        "line": 160,
+        "column": 36,
+        "category": "unnecessary_tactic_sequencing",
+        "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      },
+      {
+        "source": "YMEYM/CayleyTwoJet.lean",
+        "module": "YMEYM.CayleyTwoJet",
+        "line": 167,
+        "column": 32,
+        "category": "unnecessary_tactic_sequencing",
+        "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      }
+    ],
+    "scope": "The per-topic counts include each topic's full project import closure. Shared diagnostics contribute to each applicable topic.",
+    "global_gate_diagnostic": {
+      "command": [
+        "lake",
+        "--wfail",
+        "build"
+      ],
+      "exit_code": 1,
+      "seconds": 5.58,
+      "log_sha256": "c9348c1ac66993366741ce25460538768fefd165602af39d986d6b34ad8d9cca",
+      "expected_exit_code": 1,
+      "observed_inherited_warnings": 89,
+      "reason": "The Lake-wide gate also treats pinned dependency warnings as build failures."
+    }
+  },
+  "upstream_proof_provenance": {
+    "accepted_export_sha256": "423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2",
+    "statement_evidence": "Earlier complete export scan, rechecked against the authenticated declaration inventory and current Git source hashes.",
+    "added_topics": {
+      "Gram": {
+        "decl": "YMEYM.FixedMetricSeriesGram208.seriesMetric_eq_gram",
+        "module": "YMEYM.FixedMetricSeriesGram208",
+        "source_sha256": "87fb90f43cb7d5b5b2068e988fb98a6c3bfcc7ab6b8facfc7cc4b3d583ee2ccd",
+        "closure_modules": 10,
+        "closure_lines": 3364
+      },
+      "SoftJets": {
+        "decl": "YMEYM.CayleyTwoJet.Jet.inv",
+        "module": "YMEYM.CayleyTwoJet",
+        "source_sha256": "30cb56707407b6b7f1140b692a409ce93b7a7bcd7d5e25ff2e568dcda5e05c9f",
+        "closure_modules": 12,
+        "closure_lines": 4971
+      },
+      "CyclicArcs": {
+        "decl": "YMEYM.CycleArcCombinatorics20261014.squarefree_proper_charge_is_arc",
+        "module": "YMEYM.CycleArcCombinatorics20261014",
+        "source_sha256": "e57cf9521c675dcc254cafe18408a3050b6c4534f4bf85e03d048543ffe3e258",
+        "closure_modules": 14,
+        "closure_lines": 2698
       }
     }
   },
@@ -191,6 +1203,9 @@
       "python",
       "check_examples.py"
     ],
+    "exit_code": 0,
+    "seconds": 118.42,
+    "log_sha256": "5222ffc930926eaa641a35acc60e8724b2e8716e5a5d4c35060373b50d1f1680",
     "flags": [
       "--trust=0",
       "-DwarningAsError=true"
@@ -201,22 +1216,65 @@
       "Quot.sound",
       "propext"
     ],
-    "source_scan": "No sorry, admit or native_decide tokens were present in the new Lean sources.",
-    "axiom_log_sha256": "df4ad5fd9016e802f94f32d3c74f956fb829b90590b159ebe2fafd9e24f02cff",
+    "source_scan": "No sorry, admit or native_decide tokens were present in the toolkit Lean sources.",
     "facade_declarations": 0,
-    "new_declarations": 12,
+    "total_example_declarations": 26,
     "examples": {
+      "CyclicArcs": {
+        "source": "examples/CyclicArcs.lean",
+        "positive_theorem": "PionToolkit.Examples.CyclicArcs.wraparoundArc",
+        "counterexample": {
+          "theorem": "PionToolkit.Examples.CyclicArcs.fullLoopCounterexample",
+          "expected": "A squarefree seven-edge loop on Fin 7 has coincident endpoints when the strict length bound is omitted.",
+          "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
+        },
+        "transitive_axioms_all_declarations": {
+          "PionToolkit.Examples.CyclicArcs.fullLoopCounterexample": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PionToolkit.Examples.CyclicArcs.wraparoundArc": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "_private.examples.CyclicArcs.0.PionToolkit.Examples.CyclicArcs.wraparoundEdges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "_private.examples.CyclicArcs.0.PionToolkit.Examples.CyclicArcs.wraparoundEdges._proof_1": [
+            "propext"
+          ],
+          "_private.examples.CyclicArcs.0.PionToolkit.Examples.CyclicArcs.wraparoundEdges.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "strict_standalone_example": {
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--trust=0",
+            "-DwarningAsError=true",
+            "examples/CyclicArcs.lean"
+          ],
+          "exit_code": 0,
+          "seconds": 18.71,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
       "GenericCuts": {
         "source": "examples/GenericCuts.lean",
-        "elapsed_seconds": 8.71,
         "positive_theorem": "PionToolkit.Examples.GenericCuts.zeroOffCoordinate",
         "counterexample": {
           "theorem": "PionToolkit.Examples.GenericCuts.emptyTestLocus",
           "expected": "With a zero regularity multiplier, the test locus is empty and the constant one survives.",
           "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
         },
-        "exit_code": 0,
-        "olean_sha256": "ccb4ae95997261c3b2110489441a4d64c64f72df70c28340d824b34ac757733b",
         "transitive_axioms_all_declarations": {
           "PionToolkit.Examples.GenericCuts.emptyTestLocus": [
             "Classical.choice",
@@ -230,17 +1288,57 @@
           ]
         }
       },
+      "Gram": {
+        "source": "examples/Gram.lean",
+        "positive_theorem": "PionToolkit.Examples.twoLegFormalGramRealization",
+        "counterexample": {
+          "theorem": "PionToolkit.Examples.asymmetricFormalGramCounterexample",
+          "expected": "Opposite Gram entries six and zero violate symmetry and the constructed pairing differs from the entry six.",
+          "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
+        },
+        "transitive_axioms_all_declarations": {
+          "PionToolkit.Examples.asymmetricFormalGramCounterexample": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PionToolkit.Examples.twoLegFormalGramRealization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PionToolkit.Examples.asymmetricFormalGramCounterexample._sparseCasesOn_1": [
+            "propext"
+          ],
+          "PionToolkit.Examples.asymmetricFormalGramCounterexample._sparseCasesOn_2": [
+            "propext"
+          ],
+          "PionToolkit.Examples.asymmetricFormalGramCounterexample.match_1": [
+            "propext"
+          ]
+        },
+        "strict_standalone_example": {
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--trust=0",
+            "-DwarningAsError=true",
+            "examples/Gram.lean"
+          ],
+          "exit_code": 0,
+          "seconds": 11.02,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
       "OddSplits": {
         "source": "examples/OddSplits.lean",
-        "elapsed_seconds": 6.61,
         "positive_theorem": "PionToolkit.Examples.fiveLetterOddSplitShortensEveryBlock",
         "counterexample": {
           "theorem": "PionToolkit.Examples.oneBlockSplitCounterexample",
           "expected": "A one-block consecutive partition fails the strict decrease and is excluded by oddSplits.",
           "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
         },
-        "exit_code": 0,
-        "olean_sha256": "3e8a30698faac622a620fce8f90c8195153e9080432e105c17c5bb229b283ce9",
         "transitive_axioms_all_declarations": {
           "PionToolkit.Examples.fiveLetterOddSplitShortensEveryBlock": [
             "Quot.sound",
@@ -254,15 +1352,12 @@
       },
       "Poles": {
         "source": "examples/Poles.lean",
-        "elapsed_seconds": 8.25,
         "positive_theorem": "PionToolkit.Examples.twoSimplePolesCancel",
         "counterexample": {
           "theorem": "PionToolkit.Examples.missingSecondResidueCounterexample",
           "expected": "A numerator vanishing at -3 can still be nonzero at 5 and fail simultaneous cancellation.",
           "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
         },
-        "exit_code": 0,
-        "olean_sha256": "fa3b485598eb6c72e3baea15f909618b8af033779182e2bd97a5aced25cf30f2",
         "transitive_axioms_all_declarations": {
           "PionToolkit.Examples.missingSecondResidueCounterexample": [
             "Classical.choice",
@@ -288,15 +1383,12 @@
       },
       "Soft": {
         "source": "examples/Soft.lean",
-        "elapsed_seconds": 7.78,
         "positive_theorem": "PionToolkit.Examples.twoWeightedSoftPointsForceZero",
         "counterexample": {
           "theorem": "PionToolkit.Examples.softWeightEqualityCounterexample",
           "expected": "The product of two double factors survives at degree four, when the weight sum is also four.",
           "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
         },
-        "exit_code": 0,
-        "olean_sha256": "9fbb2a62197eecc654611801bec1404707188c53a34d24fe573c402221c338cf",
         "transitive_axioms_all_declarations": {
           "PionToolkit.Examples.softWeightEqualityCounterexample": [
             "Classical.choice",
@@ -310,17 +1402,58 @@
           ]
         }
       },
+      "SoftJets": {
+        "source": "examples/SoftJets.lean",
+        "positive_theorem": "PionToolkit.Examples.SoftJets.inverseRegularDenominator",
+        "counterexample": {
+          "theorem": "PionToolkit.Examples.SoftJets.zeroConstantDenominatorCounterexample",
+          "expected": "A nonzero Laurent element represented by 5*X has zero constant coefficient and no regular inverse jet.",
+          "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
+        },
+        "transitive_axioms_all_declarations": {
+          "PionToolkit.Examples.SoftJets.inverseRegularDenominator": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PionToolkit.Examples.SoftJets.zeroConstantDenominatorCounterexample": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "_private.examples.SoftJets.0.PionToolkit.Examples.SoftJets.denominator": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "_private.examples.SoftJets.0.PionToolkit.Examples.SoftJets.denominator.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "strict_standalone_example": {
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--trust=0",
+            "-DwarningAsError=true",
+            "examples/SoftJets.lean"
+          ],
+          "exit_code": 0,
+          "seconds": 11.22,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
       "TruncatedPhase": {
         "source": "examples/TruncatedPhase.lean",
-        "elapsed_seconds": 19.82,
         "positive_theorem": "PionToolkit.Examples.TruncatedPhase.oppositeSignPhaseWeights",
         "counterexample": {
           "theorem": "PionToolkit.Examples.TruncatedPhase.oppositeSignPhaseWeights_notPolynomialEquality",
           "expected": "The multiplicative identity fails in the unquotiented polynomial ring, as seen at one.",
           "actual": "The named counterexample theorem elaborated and passed the Lean kernel."
         },
-        "exit_code": 0,
-        "olean_sha256": "0db88e1674bef1bcb193c618500f2079d1172ff158a766c49258c46323f7aba8",
         "transitive_axioms_all_declarations": {
           "PionToolkit.Examples.TruncatedPhase.oppositeSignPhaseWeights": [
             "Classical.choice",
@@ -336,72 +1469,86 @@
       }
     }
   },
-  "reproduction_smoke_checks": {
-    "target": {
-      "exit_code": 0,
-      "seconds": 2.27,
-      "log_sha256": "9d4df6a45e767f5fb404d5547e4fd0280845ea38e8fd39615ff09db3cb280964",
-      "command": [
-        "lake",
-        "--wfail",
-        "build",
-        "+PionToolkit.Poles:olean"
-      ]
-    },
-    "example": {
-      "exit_code": 0,
-      "seconds": 8.09,
-      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "command": [
-        "lake",
-        "env",
-        "lean",
-        "--trust=0",
-        "-DwarningAsError=true",
-        "examples/Poles.lean"
-      ]
+  "readme_commands": {
+    "readme_sha256": "e0112d9b47f3af287c14f48199ce8ba823b596efd1c686c2e0b82c4c9baf92cf",
+    "commands": {
+      "toolkit_build": {
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "seconds": 5.51,
+        "log_sha256": "c1388eecc7bb7f0fe6aeea44a06b94298735cd694046ccb7e117736d8ff6e7f6"
+      },
+      "single_poles": {
+        "command": [
+          "lake",
+          "build",
+          "+PionToolkit.Poles:olean"
+        ],
+        "exit_code": 0,
+        "seconds": 2.26,
+        "log_sha256": "9d4df6a45e767f5fb404d5547e4fd0280845ea38e8fd39615ff09db3cb280964"
+      },
+      "poles_example": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "examples/Poles.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 8.07,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "toolkit_axiom_audit": {
+        "command": [
+          "python",
+          "check_examples.py"
+        ],
+        "exit_code": 0,
+        "seconds": 118.42,
+        "log_sha256": "5222ffc930926eaa641a35acc60e8724b2e8716e5a5d4c35060373b50d1f1680"
+      },
+      "client_update": {
+        "command": [
+          "lake",
+          "update"
+        ],
+        "exit_code": 0,
+        "seconds": 2.52,
+        "log_sha256": "77eb0eaa8cecfc5bf0e9567c108c641bf75921385df3ae37ef3cb4ee6e30b094"
+      },
+      "client_build": {
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "seconds": 7.99,
+        "log_sha256": "e98cc8595654fc180255b5d9452403fe903fffa9422abc30a9f55736af9b9a3c"
+      }
     }
   },
   "fresh_lake_client": {
-    "dependency": "PionToolkit",
-    "import": "PionToolkit.OddSplits",
-    "client_sources_sha256": {
-      "lakefile.toml": "ae0af30910e089f0003e48e7c5966112967822a285d673b4d52d96fe808674cc",
+    "initial_project_oleans": 0,
+    "sources_sha256": {
+      "lakefile.toml": "0eff58b4d228afd64a674b941426d7a5fd7fe09f506da95efe3f42961e956aa6",
       "lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
-      "PionToolkitClient.lean": "d798ae4cada5a31f27c45726a5d0cbde8db0e7d763cb6744fcbd0cc13a2f508b"
+      "ToolkitClient.lean": "39b6cbbaec1bb4457f7a3925fc1e5ac6772f630ad39abe2959b7196852511fa5"
     },
-    "client_proof": "import PionToolkit.OddSplits\n\nopen YMEYM.ArcOddSplits20261015\n\nexample : ([true] : List Bool).length + 2 \u2264 [true, false, true].length := by\n  have hsplit : ([[true], [false], [true]] : List (List Bool)) \u2208 oddSplits [true, false, true] := by\n    decide\n  exact length_add_two_le_of_mem_oddSplits hsplit (b := [true]) (by simp)\n",
-    "resolved_relative_path_dependencies": {
-      "PionToolkit": "../../toolkit",
-      "FlavorSingletCollinearPions": "../../lean"
+    "manifest_sha256": "9f8c8d68969583a75524bcff651914ce24c761f8392024c3b8399a94a002b180",
+    "package_and_parent_objects_unchanged": true,
+    "built_oleans": {
+      "ToolkitClient.olean": "5af9830f28403da440ab02fbfeec195ba53aee5cde9201e88380355db75c766a"
     },
-    "manifest_sha256": "01c2d5ff0e56fc736e4b46ae629730cb7b03586ce918d0e9d6883f7ea9dcfd22",
-    "initial_client_olean_count": 0,
-    "built_client_oleans": {
-      "PionToolkitClient.olean": "c1a185b47b6450997a9ddc4feef9834bffafc945594f38d60aa7cf0454617173"
-    },
-    "unchanged_accepted_dependency_oleans": true,
-    "steps": {
-      "update": {
-        "exit_code": 0,
-        "seconds": 2.7,
-        "log_sha256": "ed118fb617c40fb187baf1cc0990e9291f23816786574bd127b8d60a2a4af39b"
-      },
-      "build": {
-        "exit_code": 0,
-        "seconds": 7.51,
-        "log_sha256": "065be21a8fd8cabc03bd39f715ff78a834cdaab380c36a64837e04215df2bb58"
-      },
-      "up-to-date": {
-        "exit_code": 0,
-        "seconds": 2.12,
-        "log_sha256": "bf6a8d12fab9b6c961d23333cd5eed1fb298303bc1a12e84daeb395256a623e4"
-      },
-      "paths": {
-        "exit_code": 0,
-        "seconds": 2.09,
-        "log_sha256": "89854b6ee4fc532de47078fcf9ea3a179188aa5fc6fec39d716871bdb0f1c960"
-      }
-    }
+    "dependency": "PionToolkit",
+    "import": "PionToolkit.Poles",
+    "client_proof": "import PionToolkit.Poles\n\nopen Polynomial\n\nexample (s : Finset \u211a) (p : \u211a[X])\n    (h : \u2200 a \u2208 s, YMEYM.simpleResidue s p a = 0) :\n    YMEYM.channelDenominator s \u2223 p :=\n  YMEYM.channelDenominator_dvd s p h\n",
+    "dependency_layout": "ToolkitClient and flavor-singlet-collinear-pions are siblings.",
+    "registry_downloads": "Pre-staged pinned external packages were reused. Cache download on Mathlib update was disabled."
   }
 }

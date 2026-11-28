@@ -1,6 +1,7 @@
 name = "PionToolkit"
 version = "0.1.0"
 defaultTargets = ["PionToolkit"]
+# These Lean arguments apply to toolkit modules. The path dependency uses its own arguments.
 moreLeanArgs = ["--trust=0", "-DwarningAsError=true"]
 
 [[require]]
