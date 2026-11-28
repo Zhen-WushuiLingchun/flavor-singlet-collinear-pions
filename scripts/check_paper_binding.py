@@ -1,6 +1,8 @@
 """Verify the local Overleaf checkout and the companion's bidirectional content binding."""
 import argparse
+import csv
 import hashlib
+import io
 import json
 import re
 import subprocess
@@ -120,6 +122,205 @@ def check_final_receipt(repo, binding, revision):
         raise ValueError("five checkers accepted the export")
 
 
+# JHEP.bst emits entries in citation order. Read literal \cite and \nocite
+# commands, including their optional notes, at the point each input is read.
+# Comments, quoted source and the embedded filecontents copy of jheppub are inert.
+TEX_INERT = re.compile(
+    r"\\(?:begin\{(?P<literal>filecontents\*?|verbatim\*?|lstlisting)\}.*?\\end\{(?P=literal)\}"
+    r"|verb\*?(?P<delimiter>[^\w\s]).*?(?P=delimiter)|[\\%])|%[^\n]*(?:\n|$)",
+    re.DOTALL,
+)
+TEX_TOKEN = re.compile(
+    r"\\(?P<command>[Cc]ite(?:t|p|alt|alp|author|yearpar|year|num)?|nocite|input|include)"
+    r"\b\*?\s*(?:\[(?:[^\[\]]|\[[^\[\]]*\])*\]\s*)*"
+    r"\{(?P<argument>[^{}]*)\}|\\end\s*\{(?P<end>document)\}"
+)
+ARXIV = r"(?:\d{4}\.\d{4,5}|[A-Za-z][A-Za-z.-]*/\d{7})(?:v\d+)?"
+
+
+def tex_citations(paper, head, inputs, name="main.tex", ancestors=()):
+    if name in ancestors or name not in inputs:
+        raise ValueError(f"recursive or unbound manuscript input: {name}")
+    source = read(paper, name, head).decode("utf-8-sig")
+    # An escaped percent is literal. A TeX comment consumes the end of the line.
+    source = TEX_INERT.sub(lambda m: "" if m[0].startswith("%") else " ", source)
+    for token in TEX_TOKEN.finditer(source):
+        if token["end"]:
+            return True
+        command, argument = token["command"], token["argument"]
+        if command in ("input", "include"):
+            path = PurePosixPath(argument.strip())
+            child = str(path if path.suffix else path.with_suffix(".tex"))
+            ended = yield from tex_citations(paper, head, inputs, child, (*ancestors, name))
+            if ended:
+                return True
+        else:
+            yield from (key.strip() for key in argument.split(","))
+
+
+def paper_reference_order(paper, head, binding):
+    bib = read(paper, "biblio.bib", head).decode("utf-8-sig")
+    # The bound database uses literal entry keys and literal eprint identifiers.
+    headers = list(re.finditer(r"(?im)^[ \t]*@(\w+)\s*[{(]\s*([^,\s{}()]+)\s*,", bib))
+    identifiers = {}
+    for index, entry in enumerate(headers):
+        if entry[1].lower() in ("comment", "preamble", "string"):
+            continue
+        key = entry[2]
+        if key in identifiers:
+            raise ValueError(f"duplicate bibliography key: {key}")
+        end = headers[index+1].start() if index+1 < len(headers) else len(bib)
+        match = re.search(r'(?i)(?:^|,)\s*eprint\s*=\s*[{"](' + ARXIV + r')[}"]', bib[entry.end()-1:end])
+        identifiers[key] = match[1] if match else None
+
+    numbers = {}
+    for key in tex_citations(paper, head, binding["paper_inputs"]):
+        if key != "*" and key not in identifiers:
+            raise ValueError(f"cited key {key!r} is missing from biblio.bib")
+        for cited in identifiers if key == "*" else (key,):
+            numbers.setdefault(cited, len(numbers) + 1)
+    recorded = binding.get("printed_numbers")
+    if (not isinstance(recorded, dict) or any(type(n) is not int for n in recorded.values())
+            or recorded != numbers):
+        actual = recorded if isinstance(recorded, dict) else {}
+        different = [k for k in dict.fromkeys([*numbers, *actual])
+                     if type(actual.get(k)) is not int or actual.get(k) != numbers.get(k)]
+        raise ValueError("printed number table differs from the TeX citation order: " + ", ".join(different))
+    return numbers, identifiers
+
+
+def arxiv_base(identifier):
+    return re.sub(r"v\d+$", "", identifier, flags=re.I).lower()
+
+
+def citation_cells(name, text):
+    """Return (location, prose) or (location, (key, printed number, arXiv))."""
+    suffix = PurePosixPath(name).suffix.lower()
+
+    def table_cells(columns, values, where):
+        if len(columns) != len(values):
+            raise ValueError(f"{where}: malformed printed number table row")
+        row = dict(zip(columns, values))
+        yield where, (row.get("key", "").strip(" \x60"), row["printed number"], row.get("arxiv", ""))
+        for field, value in row.items():
+            if field not in ("key", "printed number", "arxiv"):
+                yield where, value
+
+    if suffix == ".json":
+        def strings(obj, where):
+            if isinstance(obj, str):
+                yield where, obj
+            elif isinstance(obj, dict):
+                fields = {k.lower().replace("_", " "): v for k, v in obj.items()}
+                if "printed number" in fields:
+                    yield where, (fields.get("key", ""), fields["printed number"], fields.get("arxiv", ""))
+                for k, value in obj.items():
+                    if k.lower().replace("_", " ") != "printed number":
+                        yield from strings(value, f"{where}.{k}")
+            elif isinstance(obj, list):
+                for n, value in enumerate(obj):
+                    yield from strings(value, f"{where}[{n}]")
+        yield from strings(json.loads(text), name)
+        return
+    if suffix in (".csv", ".tsv"):
+        rows = csv.reader(io.StringIO(text, newline=""), delimiter="\t" if suffix == ".tsv" else ",")
+        columns = [s.strip().lower().replace("_", " ") for s in next(rows, [])]
+        for row in rows:
+            where = f"{name}:{rows.line_num}"
+            if "printed number" in columns:
+                yield from table_cells(columns, row, where)
+            else:
+                for col, cell in enumerate(row, 1):
+                    yield f"{where} (column {col})", cell
+        return
+    columns = []
+    paragraph = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        where = f"{name}:{lineno}"
+        if suffix != ".md":
+            yield where, line
+            continue
+        if "|" in line:
+            cells = [s.strip() for s in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+            header = [s.lower() for s in cells]
+            if "printed number" in header:
+                columns = header
+            elif columns:
+                if not all(re.fullmatch("[:-]+", s) for s in cells):
+                    yield from table_cells(columns, cells, where)
+        else:
+            columns = []
+        if columns or not line.strip():
+            if paragraph:
+                yield f"{name}:{lineno-len(paragraph)}", "\n".join(paragraph)
+                paragraph = []
+        else:
+            paragraph.append(line)
+    if paragraph:
+        yield f"{name}:{lineno+1-len(paragraph)}", "\n".join(paragraph)
+
+
+def check_printed_numbers(repo, paper, head, binding, revision):
+    numbers, identifiers = paper_reference_order(paper, head, binding)
+    by_arxiv = {}
+    for key in numbers:
+        if identifiers[key]:
+            by_arxiv.setdefault(arxiv_base(identifiers[key]), set()).add(key)
+    key_pattern = "|".join(re.escape(k) for k in sorted(numbers, key=len, reverse=True))
+    # Treat a key as a complete token, including internal BibTeX punctuation.
+    identity = rf"(?<![\w./:+-])(?:({key_pattern})|(?i:arxiv:\s*)?({ARXIV}))(?![\w/+]|[.:-][\w-])"
+    before = re.compile(identity + r"[\x60)\]\s,;:]*$")
+    # A comma after a complete citation can introduce the next paper.
+    after = re.compile(r"^(?:\s+of the manuscript)?[\s(\x60:]*" + identity)
+    # Only use the adjacent identifier in the same prose cell. A single cell
+    # can cite different papers. Numeric CAS indices and perturbative orders
+    # (aa[1], C^[2], Z^{[2]}) are not citations. Read JSON arrays as data.
+    mention = re.compile(r"(?:(?P<label>\b(?:references?|refs?\.?))\s*|(?<![\w^{\\]))"
+                         r"\[\s*(?P<bracket>\d+(?:\s*[,–-]\s*\d+)*)\s*\]"
+                         r"|\b(?:refs?\.|references?)\s+(?P<plain>\d+)\b", re.I)
+    count = 0
+    files = git(repo, "ls-files", "-z", "--", ".", ":(exclude)lean/**")
+    for name in filter(None, files.decode().split("\0")):
+        suffix = PurePosixPath(name).suffix.lower()
+        raw = git(repo, "show", ":" + name) if revision is not None else (repo / name).read_bytes()
+        if b"\0" in raw:
+            continue
+        for where, cell in citation_cells(name, raw.decode("utf-8-sig")):
+            if isinstance(cell, tuple):
+                key, printed, arxiv = cell
+                digits = re.fullmatch(r"(?:\[(\d+)\]|(\d+))", str(printed).strip())
+                arxiv_keys = by_arxiv.get(arxiv_base(arxiv), set()) if arxiv and arxiv != "none" else set()
+                if not key and len(arxiv_keys) == 1:
+                    key = next(iter(arxiv_keys))
+                if key not in numbers or not digits or int(digits[1] or digits[2]) != numbers[key]:
+                    raise ValueError(f"{where}: printed number {printed!r} disagrees with key {key!r}")
+                if arxiv and arxiv != "none" and key not in arxiv_keys:
+                    raise ValueError(f"{where}: arXiv {arxiv} disagrees with key {key}")
+                count += 1
+                continue
+            for match in mention.finditer(cell):
+                # In code, numeric arrays are data. In prose a bare single
+                # number in brackets needs an identifier, just like 'Ref. n'.
+                explicit = bool(match["label"] or match["plain"])
+                if not explicit and suffix not in (".md", ".csv", ".tsv", ".json"):
+                    continue
+                ids = [m for m in (before.search(cell[:match.start()]), after.match(cell[match.end():])) if m]
+                number = match["plain"] or match["bracket"]
+                if not number.isdigit():
+                    if explicit or ids:
+                        raise ValueError(f"{where}: cannot identify each paper in {match[0]!r}")
+                    continue
+                candidates = [{m[1]} if m[1] else by_arxiv.get(arxiv_base(m[2]), set()) for m in ids]
+                keys = set.intersection(*candidates) if candidates else set()
+                if len(keys) != 1:
+                    raise ValueError(f"{where}: cannot identify the paper for {match[0]!r}")
+                key = keys.pop()
+                if int(number) != numbers[key]:
+                    raise ValueError(f"{where}: printed number {match[0]!r} should be [{numbers[key]}] ({key})")
+                count += 1
+    return len(numbers), count
+
+
 def verify(repo, staged=False):
     repo = repo.resolve()
     paper = repo / "paper"
@@ -135,6 +336,7 @@ def verify(repo, staged=False):
     groups = ("lean_manifests", "concordance", "frozen_statements")
     if binding["schema_version"] != 1:
         raise ValueError("unsupported companion binding schema")
+    keys, mentions = check_printed_numbers(repo, paper, head, binding, revision)
     required = {
         "concordance": {"docs/paper-lean-cas.csv"},
         "frozen_statements": {f"docs/contracts/{name}.lean.txt" for name in
@@ -183,7 +385,8 @@ def verify(repo, staged=False):
     if index_changes:
         raise ValueError("the Overleaf index contains pending changes to bound inputs")
     print(f"Paper binding verified at {head} ({len(inputs)} inputs, "
-          f"{sum(len(binding[k]) for k in groups)} companion files, {binding['stage']}).")
+          f"{sum(len(binding[k]) for k in groups)} companion files, {binding['stage']}; "
+          f"{keys} citation keys, {mentions} printed reference numbers).")
 
 
 if __name__ == "__main__":
