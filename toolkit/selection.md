@@ -2,7 +2,7 @@
 
 This review covers 21 candidates. Eight are included in the toolkit and thirteen are available directly from the scalar library.
 
-Each closure counts distinct modules in the pinned `lean/` project and their physical source lines, including the module that defines the theorem. The counts exclude the toolkit facades and examples, Lean itself, and Mathlib. For Lake workspace compatibility, consult the module-name comparison against the complete v1.20 companion library. [Companion module comparison](companion-module-overlap.json).
+Each closure counts distinct modules in the pinned `lean/` project and their physical source lines, including the module that defines the theorem. The counts exclude the toolkit facades and examples, Lean itself, and Mathlib.
 
 All 21 principal declarations occur as theorems in export `423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2`, checked against the declaration names in the export. Lean default, Lean paranoid, Lean4Lean, con-leche, and con-ron accepted the same export. Nanoda ran out of memory before reaching a verdict. The separate 93-interface comparison is recorded per candidate below. **Export membership** means the declaration occurs in the complete export, with zero matches by declaration or witness name in the frozen comparison map. **Compared** gives the exact name used for the separate comparison. The selected toolkit sources and new examples have their own build and audit evidence. [Release verification](../verification/final-93.json) and [frozen comparison map](../verification/frozen-targets-93.json).
 

@@ -91,7 +91,3 @@ Warnings are errors for the toolkit's own Lean modules and when checking its exa
 | CyclicArcs | 47 | 17 | 19 | 11 | 0 |
 
 The cold build reported 89 distinct inherited diagnostics. Counts are per entry point's transitive project imports, so a warning in a shared module can appear in more than one row. The diagnostics cover deprecated conditional rewrites (`if_pos`, `if_neg`, `if_true`, `if_false`, `dif_pos`, `dif_neg`), unused arguments or variables, and a suggestion to simplify `<;>` sequencing. The original proof terms for the eight core declarations are covered by the accepted library export. [Warning details](verification.json)
-
-## Using the v1.20 companion
-
-Use separate Lake workspaces for `PionToolkit` and `collinear-disk-amplitudes`, the v1.20 companion to the earlier paper. Their Lean libraries share 486 `YMEYM` module names. Of those, 460 match byte for byte and 26 have different source bytes. [Module overlap](companion-module-overlap.json)
