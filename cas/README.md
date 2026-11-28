@@ -7,7 +7,7 @@ python cas/run_checks.py --out cas-output/replay-001
 python cas/run_checks.py --check seed --out cas-output/seed-001
 ```
 
-The source inventory binds these calculations to the manuscript. The equation table records labels and row IDs from the concordance used for these calculations. Use the equation labels to find the corresponding rows in the current concordance. The replay receipt records the paired residual checks and exact sample results. [Source inventory](source-provenance.json) · [Equation table](paper-equations.tsv) · [Replay receipt](replay-receipt.json)
+The source inventory binds these calculations to the manuscript. The equation table records the equation labels and the row IDs of the earlier concordance that was current when these calculations were made. Use the equation labels to find the corresponding rows in the current concordance. The replay receipt records the paired residual checks and exact sample results. [Source inventory](source-provenance.json) · [Equation table](paper-equations.tsv) · [Replay receipt](replay-receipt.json)
 
 | Check | Manuscript labels | Exact data covered |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Manuscript, Lean proofs, and CAS evidence
 
-The concordance uses stable row IDs to locate the manuscript's claims, equations, and conventions. Its TeX line numbers refer to the frozen manuscript with SHA-256 `3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc`. Lean records proofs using explicit definitions and theorem statements. The computer algebra systems (CAS) check coefficients and exact values. The **Evidence category** column identifies the evidence for a row, and **Role** explains how the manuscript uses the input. A row can record both a mathematical proof and the identification of its formal object. Read a claim with hypotheses alongside its **Scope** and linked Lean statement. [Concordance](paper-lean-cas.csv)
+The concordance uses stable row IDs to locate the manuscript's claims, equations, and conventions. Its TeX line numbers refer to the frozen manuscript with SHA-256 `ca38f3ae7b057b1de0dad02bc25b352c9022f3c8659d1eebc4371a60818286ff`. Lean records proofs using explicit definitions and theorem statements. The computer algebra systems (CAS) check coefficients and exact values. The **Evidence category** column identifies the evidence for a row, and **Role** explains how the manuscript uses the input. A row can record both a mathematical proof and the identification of its formal object. Read a claim with hypotheses alongside its **Scope** and linked Lean statement. [Concordance](paper-lean-cas.csv)
 
 ## Terms used in the concordance
 
@@ -8,10 +8,57 @@ The concordance uses stable row IDs to locate the manuscript's claims, equations
 - **Charge.** The source charge of hard leg $i$ is $t_i=2P\cdot k_i$.
 - **Words and orderings.** A word is an ordered list of external-leg labels. A hard word contains only hard legs. The admissible orderings are the permutations of the hard legs listed by `YMEYM.DiskKernelRows.columns`. Appending the two half-parent legs to an ordering gives an equal-split word. An odd block is a consecutive segment of odd length at least three.
 - **Channels.** A channel invariant is the square of the total momentum of a set of external legs. The channels of an ordered tree use consecutive legs in the word. A hard channel contains only hard legs. A mixed or half-parent channel contains hard legs and one half-parent leg. A marked channel is the one singled out by a theorem to vanish at the point under consideration, with the other channels required to be nonzero.
-- **Regularity.** Regular kinematics have all required channel invariants nonzero. `YMEYM.DiskSource.RegularWord` requires the squared total momentum of each odd block to be nonzero whenever at least two entries of the word lie outside the block. For example, the condition skips a block of length 3 in a word of length 4. `YMEYM.DiskSource.RegularChannels` checks `RegularWord` on each admissible equal-split word after removing its last entry, and on every cyclic rotation of the hard word. The common regular domain consists of the kinematic points satisfying all these conditions.
+- **Regularity.** Regular kinematics have all required channel invariants nonzero. `YMEYM.DiskSource.RegularWord` requires the squared total momentum of each odd block of length at least three to be nonzero whenever at least two entries of the word lie outside the block. For example, the condition skips a block of length 3 in a word of length 4. `YMEYM.DiskSource.RegularChannels` checks `RegularWord` on each admissible equal-split word after removing its last entry, and on every cyclic rotation of the hard word. The common regular domain consists of the kinematic points satisfying all these conditions.
 - **Kernel rows, weight-two periods, and the disk source.** The phase weights are expanded in the string parameter $\xi$, with linear and cubic coefficient rows $K_1$ and $K_3$. The second-order coefficient matrix $P_2$ in the $\alpha'$ expansion of the disk periods is called the weight-two period. The scalar disk source is $2(K_3C+K_1P_2C/6)$, where $C$ is the equal-split column of Cayley trees. In Lean the source is `YMEYM.DiskSource.diskSource`.
 - **Power-series paths.** Theorems for poles express the momenta as formal power series in a parameter $X$. A quantity is regular along the path when it has a power series in $X$. A simple zero is a channel of the form $X$ times a power series with nonzero constant term.
 - **Manuscript derivation.** This is the argument given in the manuscript itself.
+
+### Citation keys
+
+The concordance cites the literature by the citation keys of the manuscript's TeX source, such as `Ref08`. A key is not the number printed in the manuscript's reference list. The table gives the printed number and the reference for every key used in the concordance and in these notes.
+
+| Key | Printed number | Reference | arXiv |
+| --- | --- | --- | --- |
+| `Ref08` | [2] | S. Stieberger and T. R. Taylor, "Disk Scattering of Open and Closed Strings (I)", Nucl. Phys. B 903 (2016) 104–117 | 1510.01774v1 |
+| `Ref07` | [8] | J. Dong and S. Stieberger, "Subleading Collinear Limits of Yang–Mills Amplitudes from Recursions" | 2609.00120v1 |
+| `Ref11` | [9] | J. Dong and S. Stieberger, "Subleading Collinear Limits of Yang–Mills Amplitudes from Gravity" | 2609.00153v1 |
+| `Ref10` | [13] | J. Dong, X. Li, and F. Zhu, "Pions from higher-dimensional gluons: general realizations and stringy models", JHEP 07 (2024) 149 | 2404.11648v2 |
+| `Ref18` | [17] | C. R. Mafra and O. Schlotterer, "Non-abelian Z-theory: Berends–Giele recursion for the α′-expansion of disk integrals", JHEP 01 (2017) 031 | 1609.07078v2 |
+| `Ref16` | [18] | J. Broedel, O. Schlotterer, S. Stieberger, and T. Terasoma, "All order α′-expansion of superstring trees from the Drinfeld associator", Phys. Rev. D 89 (2014) 066014 | 1304.7304v2 |
+| `Ref51` | [19] | F. A. Berends and W. T. Giele, "Recursive Calculations for Processes with n Gluons", Nucl. Phys. B 306 (1988) 759–808 | none |
+| `Ref37` | [20] | Z. Guo and X. Yan, "One-loop unifying relations between Yang–Mills theory and the nonlinear sigma model from Berends–Giele currents" | 2610.25972v2 |
+| `Ref50` | [23] | N. E. J. Bjerrum-Bohr, P. H. Damgaard, and P. Vanhove, "Minimal Basis for Gauge Theory Amplitudes", Phys. Rev. Lett. 103 (2009) 161602 | 0907.1425v2 |
+| `HzAHCD` | [30] | N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo, and S. He, "Hidden zeros for particle/string amplitudes and the unity of colored scalars, pions and gluons" | 2312.16282 |
+| `HzDiagrammatic` | [31] | Y. Li, T. Wang, T. Brauner, and D. Roest, "Diagrammatic Derivation of Hidden Zeros and Exact Factorisation of Pion Scattering Amplitudes" | 2412.14858 |
+| `HzBulk` | [32] | Q. Cao and L. Zhang, "General Form Factors from String Amplitudes" | 2611.02730 |
+| `HzExactSplittings` | [33] | Y. Li and L. Rodina, "From Hidden Zeros to Exact Splittings and New Zeros" | 2610.01775 |
+| `HzClassicalSplittings` | [34] | Y. Li, L. Rodina, and Z.-Z. Wang, "Exact Splitting of Amplitudes and One-Loop Integrands: A Classical Origin of Zeros" | 2611.06810 |
+| `HzSmooth` | [36] | C. R. T. Jones and S. Paranjape, "Smooth Splitting and Zeros from On-Shell Recursion" | 2505.02520 |
+| `Ref53` | [49] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles in Arbitrary Dimensions", Phys. Rev. Lett. 113 (2014) 171601 | 1307.2199v2 |
+| `Ref27` | [53] | S. Rajan, S. Sverrisdóttir, and B. Sturmfels, "Kinematic Varieties for Massless Particles", Le Matematiche 80 (2025) 453–471 | 2408.16711v2 |
+
+### Labels for Lean statements
+
+Some cells name Lean statements by a short label.
+
+- **S1–S8** are the eight theorems of `YMEYM.V118TrustedContracts`, in the order of that file: `t1_disk_source`, `qtds_finite_source`, `worldsheet_BG_polynomial`, `worldsheet_BG_regular`, `worldsheet_Peano`, `klt_half_endpoint`, `klt_full_endpoint`, and `klt_alpha_dictionary`.
+- **A1–A3, G1, and G2** are the steps of the adjacent double-soft expansion, proved by the theorems `a1`, `a2`, `a3`, `g1`, and `g2` of `PionProjection.DoubleSoft`. [Double-soft guide](../lean/double-soft-guide.md)
+- **H01–H31** are the labels of the archived statements for Section 5 of the manuscript, listed in the table below. All of them are in the namespace `PionProjection.HiddenZeros`. H02a and H02b are the two statements under H02. [Archived statements](contracts/batch2-statements.lean.txt)
+- **X01–X06** mark the six comparisons with the literature in Section 5. They have no Lean statement.
+
+| Label | Statements in `PionProjection.HiddenZeros` | Subject |
+| --- | --- | --- |
+| H01 | `SourceRepresentationContract` | The two representations of the source tree |
+| H02 | `GenericDiskContract` (H02a), `DiskValueContract` (H02b) | The disk coefficient as a regular value |
+| H03 | `TransportContract`, `RegularValueUniqueContract` | Transport to the table of invariants and uniqueness of regular values |
+| H04–H06, H11, H12 | `SkinnyZeroContract`, `BulkZeroContract`, `RectangleDegenerationContract` | The zero loci, the skinny zero, and the bulk zero |
+| H07–H10 | `RootedContract`, `SkinnyReleaseContract` | Sourced currents and the rooted expansion |
+| H13–H15 | `TwoRootContract`, `TwoRootSupportContract`, `TwoPionArcContract` | The two-pion arc |
+| H16, H17 | `WideEightContract` (H16), `FixtureContract` (H17) | Wider rectangles at eight points, and exact values at fixed rational samples |
+| H18 | `WideRectangleConjecture` | The open conjecture for wider rectangles |
+| H19–H23 | `SevenCompactContract`, `SevenReducedContract`, `SevenSumContract`, `SevenHardReleaseContract`, `SevenChargeReleaseContract` | The seven-point relations |
+| H24–H30 | `LocalDifferenceContract`, `ChargeMapContract`, `BulkQuarticContract`, `SkinnyReachContract`, `RegularPointContract`, `ContactProductContract`, `ContactUniquenessContract` | Contact terms |
+| H31 | `DiskPointsContract` | Five seven-point values of the disk coefficient |
 
 ## Lean proofs and verification
 

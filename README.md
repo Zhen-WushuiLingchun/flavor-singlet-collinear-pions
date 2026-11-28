@@ -2,7 +2,7 @@
 
 Sirui Wang and Bin Zhu. The manuscript is being prepared for arXiv.
 
-This companion contains a Lean library and exact calculations in SymPy and Wolfram for the manuscript with SHA-256 `3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc`. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
+This companion contains a Lean library and exact calculations in SymPy and Wolfram for the manuscript with SHA-256 `ca38f3ae7b057b1de0dad02bc25b352c9022f3c8659d1eebc4371a60818286ff`. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
 
 | Role of the input | Rows | Example |
 |---|---:|---|

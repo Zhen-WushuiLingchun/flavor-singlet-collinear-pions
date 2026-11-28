@@ -1,6 +1,6 @@
 # Exact CAS replay for the complete manuscript
 
-This directory accompanies `manuscript_section_revised.tex` with SHA-256 `3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc`. The checks compare rational values, Laurent coefficients, or canonical polynomial coefficients on common inputs. The coverage table gives the manuscript line numbers, normalizations, and domains. The filenames and commands retain the `round8` prefix from the recorded calculations. [Calculation coverage](round8-coverage.md)
+This directory accompanies `manuscript_section_revised.tex` with SHA-256 `ca38f3ae7b057b1de0dad02bc25b352c9022f3c8659d1eebc4371a60818286ff`. The checks compare rational values, Laurent coefficients, or canonical polynomial coefficients on common inputs. The coverage table gives the manuscript line numbers, normalizations, and domains. The filenames and commands retain the `round8` prefix from the recorded calculations. [Calculation coverage](round8-coverage.md)
 
 Use Python 3.11 or later, SymPy, and a licensed Wolfram Engine with `wolframscript` on PATH. The recorded run used Python 3.13.5, SymPy 1.14.0, and Wolfram Engine 15.0.1. Run the command from the repository root with a new output directory.
 
