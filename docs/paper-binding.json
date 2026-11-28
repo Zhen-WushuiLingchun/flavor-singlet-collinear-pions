@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "final-93",
-  "companion_content_commit": "b118cec93b88e4462ae2e347b2838dd888d3a893",
+  "companion_content_commit": "64b473a33c42ae0186e3014b164e6c2d6a8ff13a",
   "lean_manifests": {
     "lean/batch2-manifest.json": "ded7c4ded11f7e4fb85eefe5eeef7f7ed91ff6e5aaa2da58b1cf7074eac1fe1d",
     "lean/double-soft-manifest.json": "0face7af3cfd3379f1b0dddce73066156ef874a488a34a235c4e8bbace5fcbd7",
@@ -12,8 +12,8 @@
     "lean/source-manifest.json": "49433c725187758e2e6c9ed3f81f2b59253099a63e083a9679b6b23b10e91cfb"
   },
   "concordance": {
-    "docs/concordance-inputs.md": "fd4d2d9a3eb08e57ae39b4ab4ce3dc523c54b39c015b1a801deec7f52b8a1963",
-    "docs/paper-lean-cas.csv": "90ad38111ae3277d370b43e6408abbf9a5e0b69ccf5dc1c49016a81c16fc782a"
+    "docs/concordance-inputs.md": "4b9f94a7e2605b131c75ec11c197ba004556eb1713727d278025cf4a2ff71431",
+    "docs/paper-lean-cas.csv": "5114dccd36bf6e9a45a34c4abbddc0c3e61a9cb087c4d4ec3c3c9f11351c5095"
   },
   "export_sha256": "423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2",
   "verification_receipt_sha256": "40e5b45b8579d348b68e808450a2bdea5b7d35f8955fe8fe8bcdf0aef1e9f077",
@@ -27,12 +27,12 @@
     "version": null,
     "status": "in preparation"
   },
-  "overleaf_commit": "bd7f8d5e670b364e18e745ff55f7706bcab21b52",
+  "overleaf_commit": "c6f8bb5f6952e7c2642072742bf235c2e121f2c2",
   "paper_inputs": {
     "jheppub.sty": "c4fed207fc31ea2fc1bb878ba959b1a94ef314252bfb9195b675e99252b0e9c5",
     "latexmkrc": "87970dfd8ad47ac7868a04b94eef0f1e17700f63aef0db814c6c058b2f8b5687",
     "main.tex": "b8452ae262565896ee121ee1f4a77484d42faefb91bb98b91a07cb8a24db1693",
-    "manuscript_section_revised.tex": "3fb28e722b585e4efca6004e13536caa432a42f419f922cf2e526c1e125e05cc"
+    "manuscript_section_revised.tex": "ca38f3ae7b057b1de0dad02bc25b352c9022f3c8659d1eebc4371a60818286ff"
   },
   "frozen_statements": {
     "docs/contracts/batch2-fixtures.lean.txt": "78e263614f5b1962240697485370de870257217ad4b33e0e1412f68745690b34",
@@ -44,5 +44,5 @@
     "docs/contracts/dr-statements.lean.txt": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c",
     "docs/contracts/scalar-eight.lean.txt": "90e49c010ab510dc36b1fbd6ef56254c323312b5f7a6cb58390d6ddbc84e79f5"
   },
-  "overleaf_binding_sha256": "6c1117ac2c743fd404580a18f476706a888b48e3b0637272d1441e81ff77a8d1"
+  "overleaf_binding_sha256": "caa47b73eafe2f4287190aef452c7f8ad44e424ad6c1cd839e362e97c5e7cd28"
 }
