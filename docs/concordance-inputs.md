@@ -15,26 +15,36 @@ The concordance uses stable row IDs to locate the manuscript's claims, equations
 
 ### Citation keys
 
-The concordance cites the literature by the citation keys of the manuscript's TeX source, such as `Ref08`. A key is not the number printed in the manuscript's reference list. The table gives the printed number and the reference for every key used in the concordance and in these notes.
+The companion uses citation keys from the manuscript's TeX source, such as `Ref08`, as well as printed reference numbers and arXiv identifiers. The table maps these identifiers to the entries in the manuscript's bibliography.
 
 | Key | Printed number | Reference | arXiv |
 | --- | --- | --- | --- |
+| `Ref30` | [1] | S. Stieberger, "Open & Closed vs. Pure Open String Disk Amplitudes" | 0907.2211v2 |
 | `Ref08` | [2] | S. Stieberger and T. R. Taylor, "Disk Scattering of Open and Closed Strings (I)", Nucl. Phys. B 903 (2016) 104–117 | 1510.01774v1 |
+| `Ref06` | [3] | S. Stieberger and T. R. Taylor, "Graviton as a Pair of Collinear Gauge Bosons", Phys. Lett. B 739 (2014) 457–461 | 1409.4771v2 |
+| `Ref41` | [6] | D. Nandan, J. Plefka, O. Schlotterer, and C. Wen, "Einstein–Yang–Mills from pure Yang–Mills amplitudes", JHEP 10 (2016) 070 | 1607.05701v2 |
 | `Ref07` | [8] | J. Dong and S. Stieberger, "Subleading Collinear Limits of Yang–Mills Amplitudes from Recursions" | 2609.00120v1 |
 | `Ref11` | [9] | J. Dong and S. Stieberger, "Subleading Collinear Limits of Yang–Mills Amplitudes from Gravity" | 2609.00153v1 |
 | `Ref10` | [13] | J. Dong, X. Li, and F. Zhu, "Pions from higher-dimensional gluons: general realizations and stringy models", JHEP 07 (2024) 149 | 2404.11648v2 |
+| `Ref03` | [15] | D. A. Ivanov and M. A. Skvortsov, "Dyson–Maleev representation of nonlinear sigma-models", J. Phys. A 41 (2008) 215003 | 0801.2180v1 |
+| `Ref04` | [16] | Q. Cao, Z. Han, and F. Zhu, "NLSM amplitudes from a quartic two-derivative theory" | 2607.27345v1 |
 | `Ref18` | [17] | C. R. Mafra and O. Schlotterer, "Non-abelian Z-theory: Berends–Giele recursion for the α′-expansion of disk integrals", JHEP 01 (2017) 031 | 1609.07078v2 |
 | `Ref16` | [18] | J. Broedel, O. Schlotterer, S. Stieberger, and T. Terasoma, "All order α′-expansion of superstring trees from the Drinfeld associator", Phys. Rev. D 89 (2014) 066014 | 1304.7304v2 |
 | `Ref51` | [19] | F. A. Berends and W. T. Giele, "Recursive Calculations for Processes with n Gluons", Nucl. Phys. B 306 (1988) 759–808 | none |
 | `Ref37` | [20] | Z. Guo and X. Yan, "One-loop unifying relations between Yang–Mills theory and the nonlinear sigma model from Berends–Giele currents" | 2610.25972v2 |
 | `Ref50` | [23] | N. E. J. Bjerrum-Bohr, P. H. Damgaard, and P. Vanhove, "Minimal Basis for Gauge Theory Amplitudes", Phys. Rev. Lett. 103 (2009) 161602 | 0907.1425v2 |
+| `Ref12` | [25] | F. Cachazo, S. He, and E. Y. Yuan, "New Double Soft Emission Theorems", Phys. Rev. D 92 (2015) 065030 | 1503.04816v1 |
+| `Ref13` | [26] | Y.-J. Du and H. Luo, "On single and double soft behaviors in NLSM", JHEP 08 (2015) 058 | 1505.04411v4 |
+| `Ref15` | [28] | C. Cheung, K. Kampf, J. Novotny, C.-H. Shen, and J. Trnka, "On-Shell Recursion Relations for Effective Field Theories", Phys. Rev. Lett. 116 (2016) 041601 | 1509.03309v1 |
 | `HzAHCD` | [30] | N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo, and S. He, "Hidden zeros for particle/string amplitudes and the unity of colored scalars, pions and gluons" | 2312.16282 |
 | `HzDiagrammatic` | [31] | Y. Li, T. Wang, T. Brauner, and D. Roest, "Diagrammatic Derivation of Hidden Zeros and Exact Factorisation of Pion Scattering Amplitudes" | 2412.14858 |
 | `HzBulk` | [32] | Q. Cao and L. Zhang, "General Form Factors from String Amplitudes" | 2611.02730 |
 | `HzExactSplittings` | [33] | Y. Li and L. Rodina, "From Hidden Zeros to Exact Splittings and New Zeros" | 2610.01775 |
 | `HzClassicalSplittings` | [34] | Y. Li, L. Rodina, and Z.-Z. Wang, "Exact Splitting of Amplitudes and One-Loop Integrands: A Classical Origin of Zeros" | 2611.06810 |
 | `HzSmooth` | [36] | C. R. T. Jones and S. Paranjape, "Smooth Splitting and Zeros from On-Shell Recursion" | 2505.02520 |
+| `Ref33` | [46] | A. A. Tseytlin, "Heterotic–type I superstring duality and low-energy effective actions", Nucl. Phys. B 467 (1996) 383–395 | hep-th/9512081v1 |
 | `Ref53` | [49] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles in Arbitrary Dimensions", Phys. Rev. Lett. 113 (2014) 171601 | 1307.2199v2 |
+| `Ref54` | [50] | F. Cachazo, S. He, and E. Y. Yuan, "Scattering of Massless Particles: Scalars, Gluons and Gravitons", JHEP 07 (2014) 033 | 1309.0885v1 |
 | `Ref27` | [53] | S. Rajan, S. Sverrisdóttir, and B. Sturmfels, "Kinematic Varieties for Massless Particles", Le Matematiche 80 (2025) 453–471 | 2408.16711v2 |
 
 ### Labels for Lean statements

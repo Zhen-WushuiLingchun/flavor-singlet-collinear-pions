@@ -26,7 +26,7 @@ The scalar source manifest for the imported results identifies 68 additional nam
 
 ### Adjacent double-soft expansion
 
-The main import exposes eleven theorems in `PionProjection.DoubleSoft`. They give the leading and first-order terms of the Cayley tree amplitude for adjacent soft legs with momenta \(Xp\) and \(Xq\) on a conserving on-shell hard path. The remainder lies in \(X^2K[[X]]\). The physical domain is given by positional channel conditions and the hard neighbors' endpoint pairings with \(p+q\). The collinear specialization makes both soft operators vanish, including at equal splitting. The package also includes the analytic recoil bridge and the conversion of the coupling and soft-operator conventions to those of Ref. 13. [Double-soft guide](lean/double-soft-guide.md) · [Theorem types and source manifest](lean/double-soft-manifest.json)
+The main import exposes eleven theorems in `PionProjection.DoubleSoft`. They give the leading and first-order terms of the Cayley tree amplitude for adjacent soft legs with momenta \(Xp\) and \(Xq\) on a conserving on-shell hard path. The remainder lies in \(X^2K[[X]]\). The physical domain is given by positional channel conditions and the hard neighbors' endpoint pairings with \(p+q\). The collinear specialization makes both soft operators vanish, including at equal splitting. The package also includes the analytic recoil bridge and the conversion of the coupling and soft-operator conventions to those of Du and Luo (arXiv:1505.04411), reference [26] of the manuscript. [Double-soft guide](lean/double-soft-guide.md) · [Theorem types and source manifest](lean/double-soft-manifest.json)
 
 ### Build and verification
 
