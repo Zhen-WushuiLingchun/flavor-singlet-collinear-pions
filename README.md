@@ -1,6 +1,6 @@
 # Flavor-Singlet Amplitudes from Collinear Pions
 
-Sirui Wang and Bin Zhu. The manuscript is being prepared for arXiv.
+Sirui Wang and Bin Zhu.
 
 This companion contains a Lean library and exact calculations in SymPy and Wolfram for the arXiv source `main.tex` (SHA-256 `dc54890095ebfacf618d6dd2786432b8df3909dc056cc5efbcf78c76a14cfdb2`), obtained by removing comments from the bound manuscript. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
 
@@ -47,9 +47,11 @@ The kernel replay guide explains how to export the compiled library and check th
 
 The scalar and dimensional-reduction (DR) manifests record source SHA-256 checksums and original paths. The library preserves the original Windows line endings where present. Seven DR dependencies retain only the declarations used by the imported proofs. The DR manifest records their original byte ranges and checksums. [Scalar sources](lean/source-manifest.json) · [DR sources](lean/dr-source-manifest.json)
 
+Comments at the top of some Lean modules are development notes written when the module was added. Some describe a statement as open or awaiting review although a later module proves it. The comments are left unchanged so that the sources match the verified build. The status of each manuscript statement is given by the theorem manifests, the concordance, and the final verification: every module was built with `--trust=0`, the official Comparator matched all 93 theorem statements to the frozen statements, the theorem types and transitive axioms were audited, and the concordance records how each Lean definition corresponds to the manuscript's objects.
+
 To verify the extracted library, the build reused 646 authenticated project objects. Lean elaborated the 28 DR modules that required a rebuild, `YMEYM.V118TrustedContracts`, and the main import, then checked all ten theorem interfaces. The Lake package passes `--trust=0` to Lean. Both DR statement types match the expression trees in the original library. The comparison also checks the transitive definitions in their statements and accounts for the relocation of the shared frame. [Extraction receipt](lean/extraction-receipt.json)
 
-The scalar baseline at `68f19f17` completed a cold build of 882 modules. Its initial export included 132 compiler-generated partial definitions as roots, which three checkers rejected. The corrected export retains all 107,324 other declarations with identical types and bodies. The official Comparator matched all 11 theorem statements and exited with status 0 after all six kernels accepted the same file. [Baseline receipt](verification/baseline-68f19f17.json)
+The scalar baseline at `68f19f17` completed a cold build of 882 modules. Its export contains 107,324 declarations, including all 29,912 safe, total project declarations. It omits the 132 partial implementation companions that the compiler generates for recursive definitions; the exporter follows every dependency of the theorem roots, and all six kernels accepted the export without them, so no exported declaration refers to them. The official Comparator matched all 11 theorem statements and exited with status 0. [Baseline receipt](verification/baseline-68f19f17.json) · [Export selection](verification/README.md)
 
 For the adjacent double-soft expansion, native Lean `--trust=0` elaborated the 26 new modules and the main import using authenticated objects from that baseline. An audit through the main import compared the types of all eleven theorems with the archived statements. It also checked each theorem's defining module, universe arity, and transitive axioms. [Double-soft manifest](lean/double-soft-manifest.json)
 
