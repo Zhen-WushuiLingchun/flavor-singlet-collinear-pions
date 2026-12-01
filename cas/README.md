@@ -29,9 +29,11 @@ python verify_sympy.py
 wolframscript -local -file verify_wolfram.wls
 ```
 
-## Earlier calculations and their domains
+## Six-pion and eight-pion calculations
 
-The eight-input period and chiral calculation uses fourteen independent invariants. The earlier SymPy record reconstructs the 120 diagram/row expressions and polynomial division, and the corresponding Wolfram record uses finite sampling for the complete 120-row H₃ check. The nine-external-state QTDS comparison concerns 70 squarefree degree-four source-label coefficients in a different calculation with 28 independent pair invariants. The large input files for both calculations remain in the earlier companion. The commands above replay the calculations packaged here. [Earlier companion](https://github.com/Zhen-WushuiLingchun/collinear-disk-amplitudes)
+For six pions and one singlet, the disk and Cayley calculations use 14 independent invariants. The SymPy calculation compares the complete 120-column contraction symbolically; the Wolfram calculation checks it at exact rational kinematics. For nine external states, the finite-source comparison resolves 70 squarefree quartic coefficients in 28 pair invariants. Each directory includes the inputs, commands and results for that calculation. [Six pions and one singlet](scalar14/README.md) · [Nine external states](qtds70/README.md)
+
+The seven-point examples include the single-soft cancellation, the alternative local vertex, the two splitting formulas, and five Laurent constant terms of the disk contraction. [Seven-point calculations](scalar_examples/README.md)
 
 ## Final scalar manuscript
 

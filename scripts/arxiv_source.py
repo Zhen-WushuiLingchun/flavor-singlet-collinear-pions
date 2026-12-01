@@ -3,13 +3,7 @@
 import re
 
 
-_STYLE_BEGIN = r"\begin{filecontents*}{jheppub.sty}" + "\n"
-_STYLE_END = r"\end{filecontents*}" + "\n"
 _UPSTREAM = "https://jhep.sissa.it/jhep/help/JHEP/TeXclass/DOCS/jheppub.sty"
-_UPSTREAM_R534 = (
-    "https://raw.githubusercontent.com/johngarg/jhep-template/"
-    "aae7117ff0483b9234c4bc0e5860b0e506c4adbd/jheppub.sty"
-)
 _ESCAPE_OR_COMMENT = re.compile(r"\\[^\n]|%")
 _CONTROL_WORD_AT_END = re.compile(r"(?:^|[^\\])(?:\\\\)*\\[A-Za-z@]+$")
 
@@ -82,16 +76,7 @@ def _submission_style(source: str, version: str, upstream: str, earlier_change: 
 
 def strip_main_tex(source: bytes) -> bytes:
     """Convert the working copy or Git blob to one LF arXiv main.tex byte stream."""
-    main = _text(source)
-    before, begin, rest = main.partition(_STYLE_BEGIN)
-    embedded, end, after = rest.partition(_STYLE_END)
-    if not begin or not end or _STYLE_BEGIN in after:
-        raise ValueError("Expected one embedded jheppub filecontents block")
-    style = _submission_style(
-        embedded, "2013/03/21 r534", _UPSTREAM_R534,
-        "adds the no-natbib-sort option and moves option processing before package imports.",
-    )
-    return (_strip_comments(before) + begin + style + end + _strip_comments(after)).encode("utf-8")
+    return _strip_comments(_text(source)).encode("utf-8")
 
 
 def strip_jheppub(source: bytes) -> bytes:

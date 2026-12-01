@@ -1,0 +1,276 @@
+{
+  "status": "CROSS_CAS_CHECKED",
+  "disk": {
+    "common_values": [
+      {
+        "case": "skinny",
+        "finite": "0",
+        "principal": [
+          "0",
+          "0"
+        ],
+        "C_columns_with_principal_part": 0,
+        "nonzero_weighted_columns_constant": 48
+      },
+      {
+        "case": "bulk",
+        "finite": "0",
+        "principal": [
+          "0",
+          "0"
+        ],
+        "C_columns_with_principal_part": 0,
+        "nonzero_weighted_columns_constant": 44
+      },
+      {
+        "case": "rectangle",
+        "finite": "0",
+        "principal": [
+          "0",
+          "0"
+        ],
+        "C_columns_with_principal_part": 0,
+        "nonzero_weighted_columns_constant": 31
+      },
+      {
+        "case": "hard14",
+        "finite": "-15536709760/84309",
+        "principal": [
+          "0",
+          "0"
+        ],
+        "C_columns_with_principal_part": 0,
+        "nonzero_weighted_columns_constant": 53
+      },
+      {
+        "case": "charge1",
+        "finite": "723713375/362",
+        "principal": [
+          "0",
+          "0"
+        ],
+        "C_columns_with_principal_part": 0,
+        "nonzero_weighted_columns_constant": 31
+      }
+    ],
+    "sympy": {
+      "python": "3.13.5",
+      "sympy": "1.14.0",
+      "seconds": 11.289271,
+      "cases": [
+        {
+          "case": "skinny",
+          "finite": "0",
+          "principal": [
+            "0",
+            "0"
+          ],
+          "C_columns_with_principal_part": 0,
+          "nonzero_weighted_columns_constant": 48,
+          "source": "0",
+          "charges": [
+            "0",
+            "101",
+            "100",
+            "-68",
+            "-59",
+            "-74"
+          ],
+          "pion_channels": [
+            "-158",
+            "-99",
+            "59",
+            "43",
+            "34",
+            "32"
+          ],
+          "raw_graphs_with_zero_den": 480
+        },
+        {
+          "case": "bulk",
+          "finite": "0",
+          "principal": [
+            "0",
+            "0"
+          ],
+          "C_columns_with_principal_part": 0,
+          "nonzero_weighted_columns_constant": 44,
+          "source": "0",
+          "charges": [
+            "0",
+            "138",
+            "0",
+            "-88",
+            "0",
+            "-50"
+          ],
+          "pion_channels": [
+            "-95",
+            "-95",
+            "55",
+            "43",
+            "-45",
+            "-33"
+          ],
+          "raw_graphs_with_zero_den": 672
+        },
+        {
+          "case": "rectangle",
+          "finite": "0",
+          "principal": [
+            "0",
+            "0"
+          ],
+          "C_columns_with_principal_part": 0,
+          "nonzero_weighted_columns_constant": 31,
+          "source": "0",
+          "charges": [
+            "0",
+            "0",
+            "236",
+            "-40",
+            "-81",
+            "-115"
+          ],
+          "pion_channels": [
+            "-184",
+            "-129",
+            "69",
+            "52",
+            "67",
+            "184"
+          ],
+          "raw_graphs_with_zero_den": 576
+        },
+        {
+          "case": "hard14",
+          "finite": "-15536709760/84309",
+          "principal": [
+            "0",
+            "0"
+          ],
+          "C_columns_with_principal_part": 0,
+          "nonzero_weighted_columns_constant": 53,
+          "source": "-15536709760/84309",
+          "charges": [
+            "0",
+            "0",
+            "253",
+            "-88",
+            "-61",
+            "-104"
+          ],
+          "pion_channels": [
+            "-179",
+            "-119",
+            "53",
+            "74",
+            "46",
+            "157"
+          ],
+          "raw_graphs_with_zero_den": 576
+        },
+        {
+          "case": "charge1",
+          "finite": "723713375/362",
+          "principal": [
+            "0",
+            "0"
+          ],
+          "C_columns_with_principal_part": 0,
+          "nonzero_weighted_columns_constant": 31,
+          "source": "723713375/362",
+          "charges": [
+            "165",
+            "0",
+            "101",
+            "-70",
+            "-85",
+            "-111"
+          ],
+          "pion_channels": [
+            "-181",
+            "36",
+            "70",
+            "85",
+            "67",
+            "16"
+          ],
+          "raw_graphs_with_zero_den": 96
+        }
+      ],
+      "exit_status": 0
+    },
+    "wolfram": {
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+      "seconds": 1.4192025,
+      "exit_status": 0
+    }
+  },
+  "splitting": {
+    "x_plus_y_conservation": "0",
+    "free_coordinates_and_residual": {
+      "reduced": [
+        13,
+        "0"
+      ],
+      "hard-14": [
+        10,
+        "0"
+      ],
+      "hard-15": [
+        10,
+        "0"
+      ],
+      "hard-24": [
+        10,
+        "0"
+      ],
+      "hard-25": [
+        10,
+        "0"
+      ],
+      "charge-1": [
+        10,
+        "0"
+      ],
+      "charge-2": [
+        10,
+        "0"
+      ]
+    },
+    "sympy": {
+      "python": "3.13.5",
+      "sympy": "1.14.0",
+      "seconds": 0.867863,
+      "exit_status": 0
+    },
+    "wolfram": {
+      "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+      "seconds": 0.1815189,
+      "exit_status": 0
+    }
+  },
+  "source_sha256": {
+    "cas/scalar_examples/seven_point/prepare.py": "ae658de1593f12b8fc3b627279e2558caa796ca8d2a90893eecb36ceea71190d",
+    "cas/scalar_examples/seven_point/disk_sympy.py": "a3178ec05913641a32d1cb97b523469bb98ac4026814a84cdf2d9b3c3c79ef4b",
+    "cas/scalar_examples/seven_point/disk_wolfram.wls": "9de6d4b39ed8d65032f6195e34ff7edf13c1933741933142e09c9759a1d5f0cc",
+    "cas/scalar_examples/seven_point/splitting_sympy.py": "26862ec256e3f687b2c19dd6a8df9d7bc73315cbb0b645fde03310b8cd1f8d53",
+    "cas/scalar_examples/seven_point/splitting_wolfram.wls": "e6681840f8af467fc79275704c3684924a745f199bfe48518214b0ad6866e324",
+    "cas/scalar_examples/seven_point/compare.py": "65ced6f3a9c25cbc6178756623461def3155c9f14ec7340e39dacd4def008621",
+    "cas/scalar14/build_inputs.py": "fc98dbb18dae61c26a88a5a1bec5dfc500a0698933a5823ae85c1c7f45aaee3c",
+    "cas/scalar14/sympy_h3.py": "c20963c56910b7b9e86a5a866717d19b9ab422045fbc1d985264b27b4ec6a906",
+    "cas/scalar14/generators.py": "954c6dbf82ce68e4de62903fdee83d3b621ba386231705c57d55e9b99e008924",
+    "cas/scalar14/polynomials.py": "d00e6976fd2e1d8f5762ded4608ec95e66d7ad53f5c6f1ada1526c59c9721420",
+    "cas/scalar14/inputs/canonical-p2.wl": "da1d2e310ffdeb52e4dacac493192548714111660b682a9a9d8352393c0c0749"
+  },
+  "commands": {
+    "period_inputs": "python -B cas/scalar14/build_inputs.py --out seven-point-run/period-inputs",
+    "prepare": "python -B cas/scalar_examples/seven_point/prepare.py seven-point-run/period-inputs seven-point-run/disk-inputs.json",
+    "disk_sympy": "python -B cas/scalar_examples/seven_point/disk_sympy.py seven-point-run/disk-inputs.json seven-point-run/disk-sympy.json",
+    "disk_wolfram": "wolframscript -local -file cas/scalar_examples/seven_point/disk_wolfram.wls seven-point-run/disk-inputs.json seven-point-run/disk-wolfram.json",
+    "splitting_sympy": "python -B cas/scalar_examples/seven_point/splitting_sympy.py seven-point-run/splitting-sympy.json",
+    "splitting_wolfram": "wolframscript -local -file cas/scalar_examples/seven_point/splitting_wolfram.wls seven-point-run/splitting-wolfram.json",
+    "comparison": "python -B cas/scalar_examples/seven_point/compare.py seven-point-run"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "CROSS_CAS_CHECKED",
+  "equations": [
+    "eq:scalar-seven-adler",
+    "eq:seven-ambiguity-vertex"
+  ],
+  "commands": {
+    "generate": "python -B cas/scalar_examples/make_recoil_path.py scalar-examples-run/recoil-path.json",
+    "sympy": "python -B cas/scalar_examples/check_sympy.py scalar-examples-run/recoil-path.json scalar-examples-run/sympy.json",
+    "wolfram": "wolframscript -local -file cas/scalar_examples/check_wolfram.wls scalar-examples-run/recoil-path.json scalar-examples-run/wolfram.json",
+    "compare": "python -B cas/scalar_examples/compare.py scalar-examples-run/sympy.json scalar-examples-run/wolfram.json"
+  },
+  "exact_matches": [
+    "Adler residual",
+    "Weak-contact polynomial coefficients",
+    "Soft-scaling residuals"
+  ],
+  "sympy": {
+    "sympy": "1.14.0",
+    "python": "3.13.5",
+    "adler": {
+      "residual_terms": 0
+    },
+    "weak_contact": {
+      "seed": 13017,
+      "valuation": 2,
+      "coefficients": [
+        "0",
+        "0",
+        "1087611668416/25",
+        "305995860352/5",
+        "15950398464"
+      ]
+    },
+    "soft_scaling": {
+      "pion_residuals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "singlet_residual": "0"
+    },
+    "seconds": 0.053318,
+    "exit_status": 0
+  },
+  "wolfram": {
+    "wolfram": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+    "adler": {
+      "residual_terms": 0
+    },
+    "weak_contact": {
+      "seed": 13017,
+      "valuation": 2,
+      "coefficients": [
+        "0",
+        "0",
+        "1087611668416/25",
+        "305995860352/5",
+        "15950398464"
+      ]
+    },
+    "soft_scaling": {
+      "pion_residuals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "singlet_residual": "0"
+    },
+    "seconds": 0.2436876,
+    "exit_status": 0
+  },
+  "source_sha256": {
+    "make_recoil_path.py": "1ec7a4e6eda33a039fb176e93f81b3ab4441b06655c201a3543f5d31fe677fa6",
+    "check_sympy.py": "4a43585388af9e4d81e2fea46cba0433598b33b5c1e05475b3e5df73be235cb7",
+    "check_wolfram.wls": "628d27b8f7183a92f1d3888076780e18e2dbcb7c8ff918c126c0099277594148",
+    "recoil-path.json": "56736e384e5a2adbbf43e4b7340a5fc853de3e153873594679b9d9d84bb0252a",
+    "compare.py": "89f15d40cc2282810abe8b2faf0c147ea15eb4977c30cc7595d7da2facd1723b"
+  }
+}

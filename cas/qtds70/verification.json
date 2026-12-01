@@ -1,0 +1,137 @@
+{
+  "started_utc": "2026-12-01T10:45:05+00:00",
+  "source_sha256": {
+    "checks_sympy.py": "1519ffedea311c662eba6df5743e02ae4140e1e27516024659807eb621bdbedf",
+    "checks_wolfram.wls": "29af991747e57a90599aa94f01cad647df70b30887133e9b8d6f35667b4a3b3c",
+    "qtds_core/gen_part3.py": "08c82fb80474919c9cefe6f9f43dcc05da4536098b4291d9ea48560be1a1aa1f",
+    "qtds_core/gen_part4.py": "eaf383cebbe570457afcbf1fd5f3477c158c24c088306b7b8fcd925de472731b",
+    "replay.py": "d1753b9b2de30182c45da4ab6c9b0e277e571fe62ba98df19cf38311d69c18e2",
+    "requirements.txt": "54e8416c37be5f9e3cf392b68629354c5d91f8ca8f01c388f733899ba10fb1e3"
+  },
+  "phases": {
+    "sympy-field": {
+      "command": [
+        "python",
+        "-B",
+        "cas/qtds70/checks_sympy.py",
+        "field",
+        "sympy-field.json"
+      ],
+      "cwd_relative_to_run": "sympy-field/attempt-001",
+      "exit_code": 0,
+      "wall_seconds": 7.298,
+      "kernel_seconds": 6.378618,
+      "software": {
+        "python": "3.13.5",
+        "sympy": "1.14.0",
+        "python_flint": "0.9.0",
+        "ground_types": "flint"
+      },
+      "output": "recorded/sympy-field.json",
+      "sha256": "1551a173aceda1ad02087d6b51002c8164a2f2ef9e0b2796ae8e0d18eddb0512"
+    },
+    "wolfram-field": {
+      "command": [
+        "wolframscript",
+        "-local",
+        "-file",
+        "cas/qtds70/checks_wolfram.wls"
+      ],
+      "cwd_relative_to_run": "wolfram-field/attempt-001",
+      "exit_code": 0,
+      "wall_seconds": 2.921,
+      "kernel_seconds": 0.176482,
+      "software": {
+        "wolfram_kernel": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+      },
+      "output": "recorded/wolfram-field.json",
+      "sha256": "a3fc73a059387b2f2964849d9faa5f14078aaf0de7df6b7eeae04e117a644101",
+      "environment": {
+        "QTDS70_MODE": "field"
+      },
+      "recorded_line_endings": "CRLF normalized to LF"
+    },
+    "sympy-mapped": {
+      "command": [
+        "python",
+        "-B",
+        "cas/qtds70/checks_sympy.py",
+        "mapped",
+        "sympy-mapped.json"
+      ],
+      "cwd_relative_to_run": "sympy-mapped/attempt-001",
+      "exit_code": 0,
+      "wall_seconds": 1.277,
+      "kernel_seconds": 0.510886,
+      "software": {
+        "python": "3.13.5",
+        "sympy": "1.14.0",
+        "python_flint": "0.9.0",
+        "ground_types": "flint"
+      },
+      "output": "recorded/sympy-mapped.json",
+      "sha256": "12133478e331f241557d277df0fe7a09d8617773bb9578c404722118bfac10ed"
+    },
+    "wolfram-mapped": {
+      "command": [
+        "wolframscript",
+        "-local",
+        "-file",
+        "cas/qtds70/checks_wolfram.wls"
+      ],
+      "cwd_relative_to_run": "wolfram-mapped/attempt-001",
+      "exit_code": 0,
+      "wall_seconds": 3.19,
+      "kernel_seconds": 0.202595,
+      "software": {
+        "wolfram_kernel": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)"
+      },
+      "output": "recorded/wolfram-mapped.json",
+      "sha256": "903e27cad75d95b5d4321e30a4633fafccc6c0a66dca3282c670629d245e7eb5",
+      "environment": {
+        "QTDS70_MODE": "mapped"
+      },
+      "recorded_line_endings": "CRLF normalized to LF"
+    }
+  },
+  "status": "CROSS_CAS_CHECKED",
+  "completed_utc": "2026-12-01T10:45:20+00:00",
+  "comparison": {
+    "field": {
+      "independent_pair_invariants": 28,
+      "orientations": [
+        1,
+        -1
+      ],
+      "source_partitions_each": 29,
+      "current_dictionary_residuals_each": 16,
+      "squarefree_source_coefficients_each": 70,
+      "residual": "0"
+    },
+    "mapped": {
+      "variables": [
+        "u",
+        "v"
+      ],
+      "orientation": 1,
+      "numerator_terms": 231,
+      "denominator_terms": 153,
+      "residual": "0"
+    }
+  },
+  "run_id": "qtds70-20261201-002",
+  "replay": [
+    "python",
+    "-B",
+    "cas/qtds70/replay.py",
+    "--out",
+    "work/qtds70"
+  ],
+  "equation_labels": [
+    "eq:odd-gap-vertex",
+    "eq:qtds-action",
+    "eq:qtds-vertices",
+    "eq:qtds-current-dictionary",
+    "eq:qtds-alln"
+  ]
+}

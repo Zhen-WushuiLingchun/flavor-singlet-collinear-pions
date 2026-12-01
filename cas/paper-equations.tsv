@@ -43,3 +43,11 @@ general_soft	eq:double-soft-subleading	D069	Literature input	The linear coeffici
 general_soft	eq:equal-split-cancellation	D070	Proved in Lean	The collinear fixtures check the vanishing leading and subleading jets on the prescribed slice.
 general_soft	eq:soft-propagator-unit	D071	Proved in Lean	The exact exceptional-channel and unit checks are performed before extracting the path jets.
 general_soft	eq:parent-c-soft	D072	Proved in Lean	The collinear fixtures compare the zero constant and linear jets for their fixed regular hard continuations.
+scalar14		P177.3	Data note	The complete ordered disk contraction equals the Cayley result over fourteen independent invariants. The Wolfram comparison evaluates all hard orderings at five rational kinematic points.
+qtds70		P177.4	Checked in both CAS	All 70 squarefree quartic charge coefficients at eight pions and a singlet, in both alternating orientations on the regular domain.
+scalar_examples	eq:scalar-seven-adler	D042	Checked in both CAS	The three surviving terms in the seven-point single-soft limit cancel on regular kinematics.
+scalar_examples	eq:seven-ambiguity-vertex	D123	Proved in Lean	The seven-point vertex of the alternative local source has pion Adler zeros and a generically quadratic singlet soft limit.
+scalar_examples/seven_point	eq:hz-seven-reduced	D098	Proved in Lean	The reduced seven-point Cayley expression in two channels on the stated charge locus.
+scalar_examples/seven_point	eq:hz-hard-release	D100	Proved in Lean	Four single-invariant releases on the seven-point rectangle.
+scalar_examples/seven_point	eq:hz-charge-release	D101	Proved in Lean	Two single-charge releases on the seven-point rectangle.
+scalar_examples/seven_point		P175.2	Proved in Lean	Direct Laurent extraction on five specified paths in the 120-column disk contraction, compared with the regular chiral source.

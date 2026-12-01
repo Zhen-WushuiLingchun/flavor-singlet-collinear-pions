@@ -1,0 +1,188 @@
+{
+  "status": "PASS",
+  "date_utc": "2026-12-01",
+  "scope": {
+    "symbolic": "Six pions and one massless singlet at tree level, fixed pion cyclic order, equal-split disk normalization, rational functions of fourteen free invariants.",
+    "samples": "Five exact Gram matrices with leg 1 first and all 120 permutations of legs 2 to 6.",
+    "exclusions": "Zeros of any generated Cayley or singlet propagator factor.",
+    "shared_inputs": [
+      "inputs/canonical-p2.wl",
+      "inputs/hard-grams.json"
+    ]
+  },
+  "versions": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "wolfram_kernel": "15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+    "wolframscript": "WolframScript 1.14.0 for Microsoft Windows (64-bit)"
+  },
+  "processes": {
+    "build_inputs": {
+      "command": "python -B cas/scalar14/build_inputs.py --out replay-001/inputs",
+      "started_utc": "2026-12-01T10:48:07.4103970Z",
+      "finished_utc": "2026-12-01T10:48:51.8755962Z",
+      "exit_code": 0,
+      "seconds": 44.4669029
+    },
+    "sympy": {
+      "command": "python -B cas/scalar14/sympy_h3.py --inputs replay-001/inputs --out replay-001/sympy",
+      "started_utc": "2026-12-01T10:49:05.0684587Z",
+      "finished_utc": "2026-12-01T10:51:18.9493484Z",
+      "exit_code": 0,
+      "seconds": 133.8825967
+    },
+    "wolfram": {
+      "command": "wolframscript -local -file cas/scalar14/wolfram_samples.wls replay-001/inputs replay-001/wolfram.json",
+      "started_utc": "2026-12-01T10:49:05.0956501Z",
+      "finished_utc": "2026-12-01T10:49:09.4015369Z",
+      "exit_code": 0,
+      "seconds": 4.3074191
+    },
+    "compare": {
+      "command": "python -B cas/scalar14/compare.py --inputs replay-001/inputs --sympy replay-001/sympy --wolfram replay-001/wolfram.json --out replay-001/comparison.json",
+      "started_utc": "2026-12-01T10:53:57.8120703Z",
+      "finished_utc": "2026-12-01T10:55:26.8686358Z",
+      "exit_code": 0,
+      "seconds": 89.0580448
+    }
+  },
+  "generated_inputs": {
+    "degree": 2,
+    "coordinates": [
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s23",
+      "s24",
+      "s25",
+      "s26",
+      "s27",
+      "s34",
+      "s35",
+      "s36",
+      "s37",
+      "s45",
+      "s46",
+      "s47",
+      "s56",
+      "s57",
+      "s67"
+    ],
+    "columns": 120,
+    "exact_interpolation_points": 231,
+    "unused_control_points": 2,
+    "leading_kernel_identity_passed_at_each_point": true,
+    "homogeneity_constraints_passed": true
+  },
+  "symbolic": {
+    "cayley_columns": 120,
+    "cayley_graphs": 2520,
+    "cayley_poles": 3840,
+    "h3_coefficients": 120,
+    "singlet_contact": 1,
+    "singlet_exchanges": 6,
+    "division_steps": {
+      "one_pole": 41,
+      "two_pole": 160
+    },
+    "exact_quotients_compared": 361,
+    "nonzero_division_remainders": 0,
+    "polynomial_remainder": "0",
+    "stage_checkpoint_payloads": {
+      "one-pole": {
+        "seconds": 9.723267,
+        "sha256": "4fd76e12ecff6ba7792a7bf5a50eff267b92e1808ab66ed9d37e3f4e11dfe903"
+      },
+      "reconstructed": {
+        "seconds": 11.234422,
+        "sha256": "9d97e94aebd7ec1716028bdd8c38eb47de9bdcd159c4382a477fb816e6336248"
+      },
+      "samples": {
+        "seconds": 10.209271,
+        "sha256": "29d225fd614a3dbb0fc5c4270b063c8bedc4d1669160117739ef2295a73bce14"
+      },
+      "two-pole": {
+        "seconds": 87.510573,
+        "sha256": "560ae5af6144c472d3781df83357391161f58cfb2c68d0f6c5a36b58d9b3fcac"
+      }
+    }
+  },
+  "exact_samples": {
+    "number_of_points": 5,
+    "number_of_words_per_point": 120,
+    "matching_amplitudes": 600,
+    "nonzero_sample_residuals": 0,
+    "matching_contact_polynomials": 2
+  },
+  "method_overlap": "Both amplitude programs share the generated period polynomial and the five Gram fixtures. They implement the Cayley and disk rules separately. The Wolfram singlet contact terms come from a matrix expansion and the SymPy terms come from ordered chiral vertices.",
+  "checkpoint_tests": {
+    "period_node_cache": {
+      "exit_code": 0,
+      "exact_period_bytes": true,
+      "exact_fixture_bytes": true
+    },
+    "sympy_completed_checkpoints": {
+      "exit_code": 0,
+      "unchanged": true,
+      "sha256": "effdb45a4a5219d4e8ae7e6424bbe2cc53c9fa12bbebb04c7f0cd1fdf01599ba"
+    }
+  },
+  "recorded_artifacts": {
+    "inputs/canonical-p2.wl": {
+      "replay_output": "inputs/canonical-p2.wl",
+      "content": "unchanged bytes",
+      "sha256": "da1d2e310ffdeb52e4dacac493192548714111660b682a9a9d8352393c0c0749"
+    },
+    "inputs/hard-grams.json": {
+      "replay_output": "inputs/hard-grams.json",
+      "content": "unchanged bytes",
+      "sha256": "e101ffc82ded81d64371e37dea9ebed37a776f75ac586f62cbbaeb650e775701"
+    },
+    "recorded/inputs-generation.json": {
+      "replay_output": "inputs/generation.json",
+      "content": "unchanged bytes",
+      "sha256": "6131b39099113e6f03570974756161d89aff6b88379b4721c069803bc8f2aa25"
+    },
+    "recorded/comparison.json": {
+      "replay_output": "comparison.json",
+      "content": "unchanged bytes",
+      "sha256": "45a05dd3cca54ce5655599dd0c3e6015fe19934683bb7ed871656b52a41fb98e"
+    },
+    "recorded/h3-reconstruction.json.gz": {
+      "replay_output": "sympy/reconstructed.json.gz",
+      "content": "data only",
+      "canonical_json_sha256": "9d97e94aebd7ec1716028bdd8c38eb47de9bdcd159c4382a477fb816e6336248"
+    },
+    "recorded/h3-chiral-certificate.json.gz": {
+      "replay_output": [
+        "sympy/two-pole.json.gz",
+        "sympy/one-pole.json.gz"
+      ],
+      "content": "concatenated step lists and final polynomial remainder",
+      "canonical_json_sha256": "12ba14d7e3d48d79eae230b13e7c6ce112d2712058827fbd312783824cbbdb63"
+    },
+    "recorded/wolfram-samples.json": {
+      "replay_output": "wolfram.json",
+      "content": "engine version, word order, both contact polynomials, sample names, disk values and residuals",
+      "canonical_json_sha256": "c8a4242a65f399e9e2f8f29b0badbf655a8650c1471ce6c39a3a3f5de582e9e5"
+    }
+  },
+  "file_sha256": {
+    "README.md": "fa46c79cd09ad994ecd4baeb220388b31a7e2ebae29b4e039f490f378d7a71c9",
+    "build_inputs.py": "fc98dbb18dae61c26a88a5a1bec5dfc500a0698933a5823ae85c1c7f45aaee3c",
+    "compare.py": "b1ae70cb4e5992b0ec76cadd329ad51b4e0b2a902c683aa62f743c3ab77c64b9",
+    "generators.py": "954c6dbf82ce68e4de62903fdee83d3b621ba386231705c57d55e9b99e008924",
+    "inputs/canonical-p2.wl": "da1d2e310ffdeb52e4dacac493192548714111660b682a9a9d8352393c0c0749",
+    "inputs/hard-grams.json": "e101ffc82ded81d64371e37dea9ebed37a776f75ac586f62cbbaeb650e775701",
+    "polynomials.py": "d00e6976fd2e1d8f5762ded4608ec95e66d7ad53f5c6f1ada1526c59c9721420",
+    "recorded/comparison.json": "45a05dd3cca54ce5655599dd0c3e6015fe19934683bb7ed871656b52a41fb98e",
+    "recorded/h3-chiral-certificate.json.gz": "d2f4a90ba41ebd2ca33c3a9933d4c7257d8413d54c90747bcf58f94cb8187e6b",
+    "recorded/h3-reconstruction.json.gz": "cbea270d127ea56ac4b4965ca36cd8f1b9024e10348c8c1a921554b69f3054c4",
+    "recorded/inputs-generation.json": "6131b39099113e6f03570974756161d89aff6b88379b4721c069803bc8f2aa25",
+    "recorded/wolfram-samples.json": "77796ed05a196d25054fc44fe2a1fcc0beb434eec30a53d6025f3ddca0c6d449",
+    "sympy_h3.py": "c20963c56910b7b9e86a5a866717d19b9ab422045fbc1d985264b27b4ec6a906",
+    "wolfram_samples.wls": "b66647f829a88a2bc6571502d0f2bb1a3006c400f038ed04af3074f7c45eb456"
+  }
+}

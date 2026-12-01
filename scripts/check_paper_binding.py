@@ -10,6 +10,7 @@ import sys
 import zipfile
 from pathlib import Path, PurePosixPath
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from arxiv_source import strip_main_tex
 
 

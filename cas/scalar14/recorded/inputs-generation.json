@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "seconds": 42.785736,
+  "started_utc": "2026-12-01T10:48:08.994583+00:00",
+  "finished_utc": "2026-12-01T10:48:51.780331+00:00",
+  "versions": {
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "build_inputs.py": "fc98dbb18dae61c26a88a5a1bec5dfc500a0698933a5823ae85c1c7f45aaee3c",
+    "generators.py": "954c6dbf82ce68e4de62903fdee83d3b621ba386231705c57d55e9b99e008924"
+  },
+  "outputs": {
+    "canonical-p2.wl": "da1d2e310ffdeb52e4dacac493192548714111660b682a9a9d8352393c0c0749",
+    "hard-grams.json": "e101ffc82ded81d64371e37dea9ebed37a776f75ac586f62cbbaeb650e775701"
+  },
+  "periods": {
+    "degree": 2,
+    "coordinates": [
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s23",
+      "s24",
+      "s25",
+      "s26",
+      "s27",
+      "s34",
+      "s35",
+      "s36",
+      "s37",
+      "s45",
+      "s46",
+      "s47",
+      "s56",
+      "s57",
+      "s67"
+    ],
+    "columns": 120,
+    "exact_interpolation_points": 231,
+    "unused_control_points": 2,
+    "leading_kernel_identity_passed_at_each_point": true,
+    "homogeneity_constraints_passed": true
+  },
+  "gram_ranks": [
+    4,
+    4,
+    6,
+    6,
+    6
+  ]
+}
