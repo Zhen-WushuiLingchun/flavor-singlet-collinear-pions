@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "final-93",
-  "companion_content_commit": "664818f95e9196e5b55a1c4aac81297093d4feca",
+  "companion_content_commit": "29e54d04caa777e1fd16f2cce488425f89c94c27",
   "lean_manifests": {
     "lean/batch2-manifest.json": "ded7c4ded11f7e4fb85eefe5eeef7f7ed91ff6e5aaa2da58b1cf7074eac1fe1d",
     "lean/double-soft-manifest.json": "0face7af3cfd3379f1b0dddce73066156ef874a488a34a235c4e8bbace5fcbd7",
@@ -12,11 +12,11 @@
     "lean/source-manifest.json": "49433c725187758e2e6c9ed3f81f2b59253099a63e083a9679b6b23b10e91cfb"
   },
   "concordance": {
-    "README.md": "d03e5beb2929dc999448c5147e4f67646b36e0d31c4ef9635ddc2725480e13ab",
-    "cas/paper-equations.tsv": "79a6f3507e890ee37b6e8345bed6ca0e6fa937d9fd01f65eb0ac25cc714ccb79",
+    "README.md": "3a6433d39d85bef9457e3eafa7a1bcf3ab51f7a65b11eb1235967ca0531d2fc2",
+    "cas/paper-equations.tsv": "72a4e1ae920ae763e656ec0d7ff6cab2f9382111b5657c88460b1a2be494e3ba",
     "cas/source-provenance.json": "6641eeef9661ee5696ec3c8206bc62b10f9dccdb43da38bde053016f252b5615",
-    "docs/concordance-inputs.md": "77d51693b6f9c5b71d8be3c175514a9813ca5c426f5f8528d1fdf3ac679c27bf",
-    "docs/paper-lean-cas.csv": "fc7fe70653f0b30b408865f5c9a442a211970e3e93679c8718c7db3e6dcf39c5"
+    "docs/concordance-inputs.md": "d5d28293017c36193e2ef59e50784beeee02236fa1c6f5f63caae695088a3755",
+    "docs/paper-lean-cas.csv": "f683e80547b0a1658c8705bf77378cc259602c27bfdf1c0d808109aa6532c775"
   },
   "export_sha256": "423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2",
   "verification_receipt_sha256": "40e5b45b8579d348b68e808450a2bdea5b7d35f8955fe8fe8bcdf0aef1e9f077",
@@ -30,13 +30,13 @@
     "version": null,
     "status": "in preparation"
   },
-  "overleaf_commit": "2bc93fe36c43e5b5618705af455595757824da04",
+  "overleaf_commit": "df6f401705561a5b18fbcd8463337380491416e9",
   "paper_inputs": {
     "JHEP.bst": "1853d514619385d348c4936d88617d664c764c3c5350ee3d765c71c0d4ac94ec",
-    "biblio.bib": "02045ac409cfbbe6e039f633129c7921e02c9c9b6f2bcd1338a9e53ad03499aa",
+    "biblio.bib": "f68609461e8e637da666ea2653f9521a84534e57f87ab21e60fe2aea78a21380",
     "jheppub.sty": "c4fed207fc31ea2fc1bb878ba959b1a94ef314252bfb9195b675e99252b0e9c5",
     "latexmkrc": "87970dfd8ad47ac7868a04b94eef0f1e17700f63aef0db814c6c058b2f8b5687",
-    "main.tex": "efd5bddaccb049903964e707b9de1b51cabc11ff674801002a3b98830a84fa59"
+    "main.tex": "24d14a2c337117fef75df5c246313d0ef18a661c2e3871e28b01c73802a5348e"
   },
   "frozen_statements": {
     "docs/contracts/batch2-fixtures.lean.txt": "78e263614f5b1962240697485370de870257217ad4b33e0e1412f68745690b34",
@@ -48,7 +48,7 @@
     "docs/contracts/dr-statements.lean.txt": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c",
     "docs/contracts/scalar-eight.lean.txt": "90e49c010ab510dc36b1fbd6ef56254c323312b5f7a6cb58390d6ddbc84e79f5"
   },
-  "overleaf_binding_sha256": "aa589929b10dc202845731f9c35c8192fa97aad0e10387008ff2cf6368b3208e",
+  "overleaf_binding_sha256": "87d4bdf96649df91b433c4b3931b01bd59826d10efe55073e194dfb14df0ccc8",
   "printed_numbers": {
     "Ref30": 1,
     "Ref08": 2,
@@ -101,7 +101,9 @@
     "Ref56": 49,
     "Ref53": 50,
     "Ref54": 51,
-    "Ref48": 52,
-    "Ref19": 53
-  }
+    "DolanGoddard2014": 52,
+    "Ref48": 53,
+    "Ref19": 54
+  },
+  "arxiv_main_sha256": "e96a8417f3669b01c438aa030cf737c9a445457332b4012ac964659dae8a1470"
 }
