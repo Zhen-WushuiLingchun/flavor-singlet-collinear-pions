@@ -2,7 +2,7 @@
 
 Sirui Wang and Bin Zhu. The manuscript is being prepared for arXiv.
 
-This companion contains a Lean library and exact calculations in SymPy and Wolfram for the manuscript with SHA-256 `efd5bddaccb049903964e707b9de1b51cabc11ff674801002a3b98830a84fa59`. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
+This companion contains a Lean library and exact calculations in SymPy and Wolfram for the manuscript with SHA-256 `24d14a2c337117fef75df5c246313d0ef18a661c2e3871e28b01c73802a5348e`. The paper–Lean–CAS table locates the manuscript's claims, definitions, and inputs by row ID and equation label. The input guide explains how to read a row and which conclusions depend on the input it records. [Paper–Lean–CAS table](docs/paper-lean-cas.csv) · [Input guide](docs/concordance-inputs.md)
 
 | Role of the input | Rows | Example |
 |---|---:|---|
@@ -10,7 +10,7 @@ This companion contains a Lean library and exact calculations in SymPy and Wolfr
 | Alternative derivation | 76 | Tensor-state sewing yields the physical cut in D062. The scalar proof uses its own cut identity. |
 | Mathematical step | 2 | Momentum conservation and on-shell conditions simplify the denominators in P055 and D033. |
 
-The table above groups 189 rows by their role in the argument. The CSV also classifies them by source, with 76 literature inputs, 26 physical inputs, and 87 conventions or definitions (73 labeled `Convention or definition` and 14 labeled `Convention`). All 26 physical inputs belong to alternative derivations. A further 43 rows record exact comparisons between the two computer algebra systems.
+The table above groups 189 rows by their role in the argument. The CSV also classifies them by source, with 76 literature inputs, 26 physical inputs, and 87 conventions or definitions (73 labeled `Convention or definition` and 14 labeled `Convention`). All 26 physical inputs belong to alternative derivations. A further 44 rows record exact comparisons between the two computer algebra systems.
 
 ## Lean
 

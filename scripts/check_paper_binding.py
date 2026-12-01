@@ -7,7 +7,10 @@ import json
 import re
 import subprocess
 import sys
+import zipfile
 from pathlib import Path, PurePosixPath
+
+from arxiv_source import strip_main_tex
 
 
 def git(repo, *args):
@@ -335,7 +338,20 @@ def check_printed_numbers(repo, paper, head, binding, revision):
     return len(numbers), count
 
 
-def verify(repo, staged=False):
+def check_arxiv_main(paper, head, binding, archive):
+    expected = binding["arxiv_main_sha256"]
+    stripped = strip_main_tex(read(paper, "main.tex", head))
+    if sha(stripped) != expected:
+        raise ValueError("arXiv main.tex digest differs from the comment-free bound manuscript")
+    if archive is not None:
+        with zipfile.ZipFile(archive) as submission:
+            if sorted(submission.namelist()) != ["jheppub.sty", "main.bbl", "main.tex"]:
+                raise ValueError("unexpected file list in the arXiv source package")
+            if submission.read("main.tex") != stripped:
+                raise ValueError("the packaged main.tex differs from the bound arXiv source")
+
+
+def verify(repo, staged=False, arxiv_zip=None):
     repo = repo.resolve()
     paper = repo / "paper"
     if Path(git(paper, "rev-parse", "--show-toplevel").decode().strip()).resolve() != paper:
@@ -393,6 +409,7 @@ def verify(repo, staged=False):
         if final and any(reverse[key] != binding[key] for key in
                          ("companion_content_commit", "export_sha256", "verification_receipt_sha256")):
             raise ValueError("Overleaf and companion identify different verified exports")
+    check_arxiv_main(paper, head, binding, arxiv_zip)
     index_changes = git(paper, "diff", "--cached", "--name-only", "-z", head, "--",
                         *inputs, "verification/repo-binding.json")
     if index_changes:
@@ -405,8 +422,9 @@ def verify(repo, staged=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--staged", action="store_true", help="inspect the companion Git index")
+    parser.add_argument("--arxiv-zip", type=Path, help="also check main.tex in the submission ZIP")
     args = parser.parse_args()
     try:
-        verify(Path(__file__).resolve().parents[1], args.staged)
-    except (ValueError, OSError, TypeError, KeyError) as exc:
+        verify(Path(__file__).resolve().parents[1], args.staged, args.arxiv_zip)
+    except (ValueError, OSError, TypeError, KeyError, zipfile.BadZipFile) as exc:
         sys.exit(f"Paper binding failed: {exc}")

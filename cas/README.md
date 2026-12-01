@@ -7,16 +7,16 @@ python cas/run_checks.py --out cas-output/replay-001
 python cas/run_checks.py --check seed --out cas-output/seed-001
 ```
 
-The source inventory binds these calculations to the manuscript. The equation table records the equation labels and the row IDs of the earlier concordance that was current when these calculations were made. Use the equation labels to find the corresponding rows in the current concordance. The replay receipt records the paired residual checks and exact sample results. [Source inventory](source-provenance.json) · [Equation table](paper-equations.tsv) · [Replay receipt](replay-receipt.json)
+The source inventory binds these calculations to the manuscript. The equation table links each calculation to the labels and stable row IDs in the current manuscript concordance. The replay receipt records the paired residual checks and exact sample results. [Source inventory](source-provenance.json) · [Equation table](paper-equations.tsv) · [Replay receipt](replay-receipt.json)
 
 | Check | Manuscript labels | Exact data covered |
 |---|---|---|
 | `disk_bg` | `eq:open-four-period`, `eq:gd-z-normalization`, `eq:klt-product-residue` and related period equations | Berends–Giele (BG) and Kawai–Lewellen–Tye (KLT) coefficients through weight two at n=4,5 and one denominator-cleared endpoint with individually nonzero poles. |
-| `seed` | `eq:five-state-normalization`, `eq:cayley-current-rules`, `eq:seed-row-definitions`, `eq:main` | Seeds for six open-string slots and five mixed states, including the 36 P₂ polynomials read independently from Lean. |
+| `seed` | `eq:five-state-normalization`, `eq:cayley-current-rules`, `eq:five-state-cubic-weight`, `eq:six-pion-seed-component` | Seeds for six open-string slots and five mixed states, including the 36 P₂ polynomials read independently from Lean. |
 | `phase_soft` | `eq:dr-pfaffian-phase`, `eq:scalar-cut-phase`, `eq:scalar-disk-conversion`, `eq:parent-c-soft` and related equations | Local sign, contour, and adjacent-collapse identities, reduced Pfaffian checks, and two exact collinear tree paths. |
 | `gap` | `eq:scalar-same-side-gap-sum`, `eq:gd-cross-sum`, `eq:gd-source`, `eq:gd-half-zero` | Leading kernel, gap, and divider sums at n=8,10 with rank-6 and rank-8 Gram matrices. The half-residue proof uses separate evidence. |
 | `dr_action` | `eq:chy-action-conversion`, `eq:scalar-pure-pion-cut-coefficients`, `eq:scalar-cut-phase` | Independent Yang–Mills and Cayley trees at n=4,6,8 and the 4-by-6 physical cut at n=8. The scripts generate the trees directly, without the Cachazo–He–Yuan (CHY) representation. |
-| `qtds` | `eq:qtds-block-current`, `eq:qtds-current-dictionary` | The regular three-pion current and six-pion contact/exchange polynomial. |
+| `qtds` | `eq:qtds-three-pion-currents`, `eq:qtds-six-pion-contact-shift`, `fig:qtds-contact-exchange` | The regular three-pion current and six-pion contact/exchange polynomial. |
 
 ## Adjacent double-soft samples
 

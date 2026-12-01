@@ -1,43 +1,45 @@
 group	equation_label	paper_alignment_row	paper_category	checked_scope
-disk_bg	eq:period-computation	D092	Proved in Lean on a different domain	Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.
-disk_bg	eq:open-four-period	D093	Checked in both CAS	Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.
-disk_bg	eq:gd-z-normalization	D094	Proved in Lean on a different domain	Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.
-disk_bg	eq:period-constant-insertion	D096	Proved in Lean	Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.
-disk_bg	eq:klt-one-propagator	D100	Proved in Lean	Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.
-disk_bg	eq:klt-product-residue	D101	Not formalized	Exact weight-0, 1 and 2 n=4,5 BG/KLT generators and a cleared singular endpoint, with nonzero individual poles.
-dr_action	eq:chy-four-calibration	D082	Checked in both CAS	Independent tree generators for Klein-signature Yang–Mills copy/anchor and Cayley at regular n=4,6,8 and for the 4-by-6 cut at n=8. Ref07 helicity runs are separate vertex normalization controls. No CHY generation in this calculation.
-dr_action	eq:chy-action-conversion	D083	Not formalized	Independent tree generators for Klein-signature Yang–Mills copy/anchor and Cayley at regular n=4,6,8 and for the 4-by-6 cut at n=8. Ref07 helicity runs are separate vertex normalization controls. No CHY generation in this calculation.
-dr_action	eq:scalar-pure-pion-cut-coefficients	D041	Convention or definition	Independent tree generators for Klein-signature Yang–Mills copy/anchor and Cayley at regular n=4,6,8 and for the 4-by-6 cut at n=8. Ref07 helicity runs are separate vertex normalization controls. No CHY generation in this calculation.
-dr_action	eq:scalar-cut-phase	D043	Not formalized	Independent tree generators for Klein-signature Yang–Mills copy/anchor and Cayley at regular n=4,6,8 and for the 4-by-6 cut at n=8. Ref07 helicity runs are separate vertex normalization controls. No CHY generation in this calculation.
-gap	eq:scalar-same-side-gap-sum	D045	Convention or definition	Exact leading kernel, fixed-gap row sums and divider sums on rank-6 and rank-8 Gram inputs at n=8,10. The half-residue proof remains separate.
-gap	eq:gd-cross-sum	D047	Not formalized	Exact leading kernel, fixed-gap row sums and divider sums on rank-6 and rank-8 Gram inputs at n=8,10. The half-residue proof remains separate.
-gap	eq:gd-source	D049	Not formalized	Exact leading kernel, fixed-gap row sums and divider sums on rank-6 and rank-8 Gram inputs at n=8,10. The half-residue proof remains separate.
-gap	eq:gd-half-zero	D054	Proved in Lean on a different domain	Exact leading kernel, fixed-gap row sums and divider sums on rank-6 and rank-8 Gram inputs at n=8,10. The half-residue proof remains separate.
-phase_soft	eq:disk-four-gluon-example	D006	Checked in both CAS	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:gd-cross-sum	D047	Not formalized	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:scalar-gap-amplitude-expansion	D048	Convention or definition	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:scalar-gap-normalization	D049	Not formalized	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:scalar-cut-phase	D043	Not formalized	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:chy-vector-matrix	D078	Literature input	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:dr-pfaffian-phase	D079	Not formalized	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:chy-scale	D080	Not formalized	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:chy-four-calibration	D082	Checked in both CAS	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:scalar-disk-conversion	D084	Not formalized	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-phase_soft	eq:parent-c-soft	D065	Proved in Lean	Exact reduced Pfaffian, signs at fixed normalization, contour and local collapse, and rational equal-split tree jets at n=6,8. The general two-soft operators and their identification with these jets are outside this check.
-qtds	eq:qtds-map	D070	Proved in Lean	Regular three-pion current and six-pion contact/exchange redistribution with exact monomial coefficients.
-qtds	eq:qtds-vertices	D073	Proved in Lean	Regular three-pion current and six-pion contact/exchange redistribution with exact monomial coefficients.
-qtds	eq:qtds-block-current	D108	Proved in Lean	Regular three-pion current and six-pion contact/exchange redistribution with exact monomial coefficients.
-qtds	eq:qtds-current-dictionary	D110	Proved in Lean	Regular three-pion current and six-pion contact/exchange redistribution with exact monomial coefficients.
-seed	eq:five-state-normalization	D030	Proved in Lean	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-seed	eq:cayley-current-rules	D085	Proved in Lean	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-seed	eq:vector	D087	Checked in both CAS	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-seed	eq:seed-absolute-normalization	D088	Checked in both CAS	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-seed	eq:seed-cubic-pair	D089	Checked in both CAS	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-seed	eq:seed-row-definitions	D090	Literature input	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-seed	eq:main	D091	Checked in both CAS	Six open slots, exact period matrix, signed Cayley word and five mixed-state seed. Checks use regular rational charts and cleared endpoint controls.
-general_soft	eq:double-soft-expansion	D060	Literature input	Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.
-general_soft	eq:double-soft-leading	D061	Literature input	Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.
-general_soft	eq:double-soft-subleading	D062	Literature input	Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.
-general_soft	eq:equal-split-cancellation	D063	Proved in Lean on a different domain	Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.
-general_soft	eq:soft-propagator-unit	D064	Proved in Lean	Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.
-general_soft	eq:parent-c-soft	D065	Proved in Lean	Finite rational jet checks of G1 and G2 with each internally consistent hard continuation, plus the collinear sample. Scope excludes an all-multiplicity formal proof.
+disk_bg		D015	Proved in Lean	BG matrices Z^(0) and Z^(2), the inverse kernel and the polynomial product P₂=Z^(2)S at four and five open-string points. The manuscript display is unnumbered.
+disk_bg	eq:open-four-period	D112	Checked in both CAS	The four-point beta-integral coefficient P₂=-st, including a comparison with the weight-two BG generator.
+disk_bg	eq:gd-z-normalization	D113	Convention	The weight-0, 1 and 2 raw BG matrices, the dual kernel and their period product under the displayed normalization at four and five open-string points.
+disk_bg	eq:klt-one-propagator	D118	Proved in Lean	The finite calculation checks a denominator-cleared five-point equal-split period endpoint with nonzero individual summand poles. The displayed adapted-basis propagator argument has separate evidence.
+disk_bg	eq:klt-product-residue	D119	Proved in Lean	The finite calculation checks the BG product and cancellation of its summand poles on one five-point equal-split path. The residue formula in the channel-adapted basis has separate evidence.
+dr_action	eq:chy-four-calibration	D109	Checked in both CAS	The independent Cayley and reduced Yang–Mills trees reproduce the common four-point value s+t. The CHY root and Jacobian are checked in phase_soft.
+dr_action	eq:chy-action-conversion	D110	Proved in Lean	Direct Yang–Mills and Cayley trees check the phase of the action-tree conversion on regular data at n=4,6,8. The CHY measure and Pfaffian factors have separate evidence.
+dr_action	eq:scalar-pure-pion-cut-coefficients	D047	Convention or definition	Direct reduced Yang–Mills and Cayley generators for the four- and six-point amplitudes on the eight-point physical cut.
+dr_action	eq:scalar-cut-phase	D049	Proved in Lean	Exact sign and residue comparison on the four-by-six cut at n=8, with both wrong sewing signs tested.
+gap	eq:scalar-same-side-gap-sum	D052	Convention or definition	Exact leading coefficient of the separated sum for each divider at n=8,10 on rank-6 and rank-8 Gram inputs.
+gap	eq:gd-cross-sum	D054	Literature input	Exact leading fixed-gap row sums and cross-divider sums at n=8,10 on rank-6 and rank-8 Gram inputs.
+gap	eq:gd-source	D056	Literature input	This calculation uses the separated gap weights at leading order. The cubic sine-series term is checked in phase_soft, and the n=6 period-corrected source in seed.
+gap	eq:gd-half-zero	D061	Physical input	The leading gap and divider checks supply context for the rearrangement. The physical half-parent residue has separate evidence.
+phase_soft	eq:disk-four-gluon-example	D006	Checked in both CAS	The four-gluon contour example fixes the two separated orderings and their sine weights.
+phase_soft	eq:gd-cross-sum	D054	Literature input	Adjacent-limit and gap-weight ingredients of the relation. The high-rank leading divider sums are indexed under gap.
+phase_soft	eq:scalar-gap-amplitude-expansion	D055	Convention or definition	The calculation uses the displayed leading and period-corrected terms to extract the cubic sine-weight contribution.
+phase_soft	eq:scalar-gap-normalization	D056	Literature input	Scalar separated-sum normalization, with the sine-phase coefficient and projection factors fixed in the input.
+phase_soft	eq:gd-source	D056	Literature input	Symbolic cubic expansion for one sine-weighted summand with independent leading and period coefficients.
+phase_soft	eq:scalar-cut-phase	D049	Proved in Lean	Exact parity tests for the displayed Cayley cut sign over the finite multiplicity sweep. An eight-point physical cut is checked in dr_action.
+phase_soft	eq:chy-vector-matrix	D105	Literature input	Reduced matrix/Pfaffian tests at n=4,6,8 on prescribed pair and puncture tables.
+phase_soft	eq:dr-pfaffian-phase	D106	Proved in Lean	Reduced Pfaffian and Cayley-phase comparison at n=4,6,8 for all deletion pairs of the prescribed tables.
+phase_soft	eq:chy-scale	D107	Convention	The powers of two from rescaling the Pfaffian minor and the Jacobian at n=4,6,8.
+phase_soft	eq:chy-four-calibration	D109	Checked in both CAS	Exact four-point scattering solution, Jacobian and amplitude in both dot-product conventions on the regular chart.
+phase_soft	eq:scalar-disk-conversion	D111	Convention	Algebraic check of the scalar normalization factor using the displayed projection and phase inputs.
+phase_soft	eq:parent-c-soft	D072	Proved in Lean	Exact constant and linear Cayley tree coefficients on prescribed rational n=6,8 collinear soft paths, with the exceptional-channel terms retained.
+qtds	eq:qtds-map	D077	Proved in Lean	The cubic coefficient of the current map supplies the length-three shift tested in D082.
+qtds	eq:qtds-vertices	D081	Proved in Lean	The exact six-pion contact difference uses the displayed vertex W₆.
+qtds	eq:qtds-three-pion-currents	D082	Checked in both CAS	The regular current shift J_Q^-=J_C-1, using s_ijk nonzero and a wrong-sign control.
+qtds	eq:qtds-six-pion-contact-shift	D083	Checked in both CAS	Exact monomial coefficients of W₆−V_{φ,6} and the three local terms whose exchange shifts cancel them.
+qtds	fig:qtds-contact-exchange	F006	Checked in both CAS	The cancellation follows from D082 and D083. The highlighted (2,3,4) block gives one of the three exact contact/exchange pairs, with the other two obtained by cyclic relabeling.
+qtds	eq:qtds-current-dictionary	D084	Proved in Lean	The regular three-pion specialization of the current dictionary. The arbitrary odd-word identity has separate evidence.
+seed	eq:five-state-normalization	D035	Proved in Lean	Exact n=6 contraction H₃C₆=∏ᵢtᵢ/12 and comparison with the published cubic-row normalization.
+seed	eq:cayley-current-rules	D044	Proved in Lean	The Cayley recursion generates the six regular six-point columns and the generic six-point amplitudes used in the seed checks.
+seed	eq:six-pion-seed-component	D031	Proved in Lean	All six equal-split Cayley columns against the displayed regular rational expression.
+seed	eq:five-state-cubic-weight	D032	Proved in Lean	The six cubic weights obtained from the contour and 36 period polynomials, compared exactly with the closed form and normalized Ref07 coefficients.
+seed	eq:five-state-cubic-row	D034	Proved in Lean	The exact pair cancellation for fixed first hard label after the cubic-row normalization conversion.
+seed	eq:scalar-source-coupling	D037	Proved in Lean	The n=6 seed fixes the coefficient 4c_φ=1/12 of the four-charge source vertex.
+seed	eq:period-constant-insertion	D115	Proved in Lean	The exact coefficient matrix of the displayed weight-two constant insertion relation has determinant one.
+general_soft	eq:double-soft-expansion	D067	Literature input	The constant and linear Cayley jets agree with G1 and G2 on eight rational n=6,8 samples and the stated choices of hard continuation.
+general_soft	eq:double-soft-leading	D068	Literature input	The leading coefficient on each of the same fixed rational n=6,8 samples.
+general_soft	eq:double-soft-subleading	D069	Literature input	The linear coefficient with each consistent hard continuation on the same finite samples.
+general_soft	eq:equal-split-cancellation	D070	Proved in Lean	The collinear fixtures check the vanishing leading and subleading jets on the prescribed slice.
+general_soft	eq:soft-propagator-unit	D071	Proved in Lean	The exact exceptional-channel and unit checks are performed before extracting the path jets.
+general_soft	eq:parent-c-soft	D072	Proved in Lean	The collinear fixtures compare the zero constant and linear jets for their fixed regular hard continuations.
