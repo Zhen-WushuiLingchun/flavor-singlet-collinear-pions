@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "final-93",
-  "companion_content_commit": "ee6c6baf40e0d7701afbeb3f27186b3504ed23a4",
+  "companion_content_commit": "94431dbdb652415d2547227752a54d949eb1e408",
   "lean_manifests": {
     "lean/batch2-manifest.json": "ded7c4ded11f7e4fb85eefe5eeef7f7ed91ff6e5aaa2da58b1cf7074eac1fe1d",
     "lean/double-soft-manifest.json": "0face7af3cfd3379f1b0dddce73066156ef874a488a34a235c4e8bbace5fcbd7",
@@ -12,11 +12,11 @@
     "lean/source-manifest.json": "49433c725187758e2e6c9ed3f81f2b59253099a63e083a9679b6b23b10e91cfb"
   },
   "concordance": {
-    "README.md": "68f32d988e618d52ffc60005f7cc07db658137d279d166056edb30f1dd0c0fad",
+    "README.md": "03ef54640725e428860edc1284d42abb912f9b323aaaedb35a9333649ce810ce",
     "cas/paper-equations.tsv": "4d00759403e6be24899259a4adcf31add8ffab3d375153b48ede96caaaabe91c",
     "cas/source-provenance.json": "6641eeef9661ee5696ec3c8206bc62b10f9dccdb43da38bde053016f252b5615",
     "docs/concordance-inputs.md": "eecf4ce3aa5be6c095ec2e208d0ad996bb293de94feb4759509c878bb78e6a7d",
-    "docs/paper-lean-cas.csv": "357f799ab239fcfa0e0c6fcceed666acc855268ebfa4d8b291cc13411ba99011"
+    "docs/paper-lean-cas.csv": "754cc61fd6bf84ef497e66dd0e3582d7eabdff2ddff23f2762277f079ce0cde0"
   },
   "export_sha256": "423e75b386437b292b4f518363c0918d02091500245825f532e013cda65157d2",
   "verification_receipt_sha256": "40e5b45b8579d348b68e808450a2bdea5b7d35f8955fe8fe8bcdf0aef1e9f077",
@@ -30,7 +30,7 @@
     "version": null,
     "status": "in preparation"
   },
-  "overleaf_commit": "577671487c932e760305cb6b0abc729148caf3dc",
+  "overleaf_commit": "94ca5622c61e22d71e68bf84fcd082ff19a3b5ea",
   "paper_inputs": {
     "JHEP.bst": "1853d514619385d348c4936d88617d664c764c3c5350ee3d765c71c0d4ac94ec",
     "biblio.bib": "f68609461e8e637da666ea2653f9521a84534e57f87ab21e60fe2aea78a21380",
@@ -48,7 +48,7 @@
     "docs/contracts/dr-statements.lean.txt": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c",
     "docs/contracts/scalar-eight.lean.txt": "90e49c010ab510dc36b1fbd6ef56254c323312b5f7a6cb58390d6ddbc84e79f5"
   },
-  "overleaf_binding_sha256": "68d64dad693414df88d3bbd0b7d277dcf02a9d090e65af1667d8cf2f0557fd75",
+  "overleaf_binding_sha256": "213382389102c0bd0ab6e8633b461d4711be48c656fc053dcbcbc87c6c2aad09",
   "printed_numbers": {
     "Ref30": 1,
     "Ref08": 2,
