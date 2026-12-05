@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "final-93",
-  "companion_content_commit": "8bcd532f09a43a6f37bc16e9e9d7ea90f1152e5d",
+  "companion_content_commit": "0de51efff7dab7addd9b8e0e541f8efb3a261671",
   "lean_manifests": {
     "lean/batch2-manifest.json": "ded7c4ded11f7e4fb85eefe5eeef7f7ed91ff6e5aaa2da58b1cf7074eac1fe1d",
     "lean/double-soft-manifest.json": "0face7af3cfd3379f1b0dddce73066156ef874a488a34a235c4e8bbace5fcbd7",
@@ -12,7 +12,7 @@
     "lean/source-manifest.json": "49433c725187758e2e6c9ed3f81f2b59253099a63e083a9679b6b23b10e91cfb"
   },
   "concordance": {
-    "README.md": "03ef54640725e428860edc1284d42abb912f9b323aaaedb35a9333649ce810ce",
+    "README.md": "b378962410b5ee9a7753d5d910266f367590f631fb6120fb65baaea6a7579ea8",
     "cas/paper-equations.tsv": "4d00759403e6be24899259a4adcf31add8ffab3d375153b48ede96caaaabe91c",
     "cas/source-provenance.json": "6641eeef9661ee5696ec3c8206bc62b10f9dccdb43da38bde053016f252b5615",
     "docs/concordance-inputs.md": "eecf4ce3aa5be6c095ec2e208d0ad996bb293de94feb4759509c878bb78e6a7d",
@@ -30,7 +30,7 @@
     "version": null,
     "status": "in preparation"
   },
-  "overleaf_commit": "e549b7d9a2bf2fe05f649b87243b5ca2c4a85de5",
+  "overleaf_commit": "795cfda314af51a4d38951ed496281dfde0cc284",
   "paper_inputs": {
     "JHEP.bst": "1853d514619385d348c4936d88617d664c764c3c5350ee3d765c71c0d4ac94ec",
     "biblio.bib": "f68609461e8e637da666ea2653f9521a84534e57f87ab21e60fe2aea78a21380",
@@ -48,7 +48,7 @@
     "docs/contracts/dr-statements.lean.txt": "5d1758f81aa3f7e9e556576315d572e0f2105157a718d6922f48bd8e08e0730c",
     "docs/contracts/scalar-eight.lean.txt": "90e49c010ab510dc36b1fbd6ef56254c323312b5f7a6cb58390d6ddbc84e79f5"
   },
-  "overleaf_binding_sha256": "8660c7d81ec9f873d35f8583556aa1a53e57c3d699eaae6ada204808af909302",
+  "overleaf_binding_sha256": "582b0805879edc845a7b71b767d63cfac67e47e0f2e2216584bbb27e9319e14a",
   "printed_numbers": {
     "Ref30": 1,
     "Ref08": 2,
