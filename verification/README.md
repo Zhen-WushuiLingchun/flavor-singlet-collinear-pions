@@ -1,5 +1,7 @@
 # Exporting the mathematical library for kernel replay
 
+The [93-target release replay](replay/README.md) includes the module roster, explicit roots, challenge sources and Comparator settings used for the published verification record.
+
 Run the exporter with the pinned compiler in a Lake environment containing the compiled library. The module file has one project module name per line. Include the complete roster of project modules. The extra-roots file has one Lean name per line as a JSON array, with string and numeric name components preserved. For the theorem on the projection at regular points, the entry is `["PionProjection","regularContract"]`. Supply any standard primitive roots required by the Comparator configuration alongside the theorem roots.
 
 ~~~~sh

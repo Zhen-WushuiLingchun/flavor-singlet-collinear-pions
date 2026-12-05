@@ -1,0 +1,12 @@
+{
+  "challenge_sha256": "01059e3cf94c5ca04fd95d26d28ae9005d3d3551990b3497e7e30de88c9e355c",
+  "challenge_bytes": 1846562758,
+  "historical_export_matched": true,
+  "frozen_object_count": 8,
+  "matching_historical_object_hashes": 8,
+  "inherited_object_count": 4,
+  "matching_historical_inherited_hashes": 3,
+  "compiler_version": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "compiler_sha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "exporter_sha256": "05824a35ebd153603325242bd463e89ab137ed442074db2f4535c4ffa81827ee"
+}

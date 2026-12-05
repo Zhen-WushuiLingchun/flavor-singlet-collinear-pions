@@ -5,8 +5,10 @@ title: "Flavor-Singlet Amplitudes from Collinear Pions: Companion Software"
 authors:
   - family-names: Wang
     given-names: Sirui
+    orcid: "https://orcid.org/0009-0008-4727-462X"
   - family-names: Zhu
     given-names: Bin
+    orcid: "https://orcid.org/0000-0002-5141-9683"
 version: "1.0.0"
 doi: 10.5281/zenodo.24852290
 license: Apache-2.0

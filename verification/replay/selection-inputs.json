@@ -1,0 +1,9 @@
+{
+  "snapshot_sha256": "32d8ce31adbcc6da208a36c207be8c3246cc45dc261027ba0084ef7ddc36caf3",
+  "cold_receipt_sha256": "e46df64f9ab4d0145a3df9b9a0a46c812dce653b215f1b553277f0e6cabc7cd0",
+  "export_program_sha256": "5381a941bb918f68248011879a021d7cfd07b9cff3068d47087c9228454cdca3",
+  "module_names_sha256": "d717251ca150bf100dd3f6e06433be725a458c8d109e968f94cbdd81bf8abdfd",
+  "required_roots_sha256": "2e7f23c667878912fe913b42751de15c9761e0a2af1b994bfe562f9d3ab0ac35",
+  "challenge_sha256": "01059e3cf94c5ca04fd95d26d28ae9005d3d3551990b3497e7e30de88c9e355c",
+  "executing_driver_sha256": "80a1070fad40f7b577296bcc4f72aa41540258a10519eeed9bc4be4603acc0ee"
+}
