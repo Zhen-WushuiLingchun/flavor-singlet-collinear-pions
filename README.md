@@ -12,6 +12,10 @@ This companion contains a Lean library and exact calculations in SymPy and Wolfr
 
 The table above groups 189 rows by their role in the argument. The CSV also classifies them by source, with 76 literature inputs, 26 physical inputs, and 87 conventions or definitions (73 labeled `Convention or definition` and 14 labeled `Convention`). All 26 physical inputs belong to alternative derivations. A further 44 rows record exact comparisons between the two computer algebra systems.
 
+## Software release
+
+The persistent identifier for software version 1.0.0 is [10.5281/zenodo.24852290](https://doi.org/10.5281/zenodo.24852290). The release includes the Lean library, the SymPy and Wolfram Language calculations, the verification records, and the paper–Lean–CAS concordance. The authors’ original software is licensed under the [Apache License 2.0](LICENSE). Third-party dependencies retain their own licenses. The manuscript is licensed separately. See [CITATION.cff](CITATION.cff) for the recommended software citation.
+
 ## Lean
 
 The manuscript proofs form one Lake library, `FlavorSingletCollinearPions`. Its main import exposes eight declarations in `YMEYM.V118TrustedContracts` with their original names and source bytes. `t1_disk_source` and `qtds_finite_source` cover the scalar source equality and the finite-vertex dictionary. `worldsheet_BG_polynomial`, `worldsheet_BG_regular`, and `worldsheet_Peano` cover the worldsheet Berends–Giele (BG) coefficients and regular expansion. `klt_half_endpoint`, `klt_full_endpoint`, and `klt_alpha_dictionary` cover the Kawai–Lewellen–Tye (KLT) endpoint and the conversion between parameters.

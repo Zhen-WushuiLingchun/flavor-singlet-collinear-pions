@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its proofs, calculations, or verification records."
+type: software
+title: "Flavor-Singlet Amplitudes from Collinear Pions: Companion Software"
+authors:
+  - family-names: Wang
+    given-names: Sirui
+  - family-names: Zhu
+    given-names: Bin
+version: "1.0.0"
+doi: 10.5281/zenodo.24852290
+license: Apache-2.0
+repository-code: "https://github.com/Zhen-WushuiLingchun/flavor-singlet-collinear-pions"
